@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>人教版八年级下册 · 第十七章 勾股定理</title>
+    <!-- MathJax 公式渲染 -->
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+    <style>
+        body {
+            background: #fff;
+            color: #222;
+            font-family: "PingFang SC", "Microsoft YaHei", "STSong", serif;
+            line-height: 1.8;
+            margin: 0;
+            padding: 0;
+        }
+        .page {
+            width: 210mm;
+            min-height: 297mm;
+            padding: 25mm;
+            margin: 20px auto;
+            box-shadow: 0 0 10px rgba(0,0,0,.15);
+            background: #fff;
+            page-break-after: always;
+        }
+        h1 {
+            text-align: center;
+            font-size: 26px;
+            margin-bottom: 10px;
+        }
+        h2 {
+            font-size: 20px;
+            margin-top: 30px;
+            border-left: 5px solid #4CAF50;
+            padding-left: 10px;
+        }
+        h3 {
+            font-size: 17px;
+            margin-top: 20px;
+            color: #1565C0;
+        }
+        p {
+            margin: 8px 0;
+            text-align: justify;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 12px 0;
+            font-size: 14px;
+        }
+        table th, table td {
+            border: 1px solid #555;
+            padding: 6px 8px;
+            text-align: center;
+        }
+        table th {
+            background-color: #f0f0f0;
+        }
+        ul, ol {
+            margin: 8px 0 8px 25px;
+        }
+        li {
+            margin: 4px 0;
+        }
+        .box {
+            border: 1px dashed #999;
+            padding: 10px;
+            margin: 10px 0;
+            background: #fafafa;
+        }
+        .warn {
+            color: #d32f2f;
+            font-weight: bold;
+        }
+        .center {
+            text-align: center;
+        }
+        @media print {
+            .page {
+                box-shadow: none;
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="page">
+    <h1>人教版八年级下册 · 第十七章</h1>
+    <h1>勾股定理</h1>
+
+    <h2>17.1 勾股定理</h2>
+
+    <h3>一、定理内容</h3>
+    <p>在直角三角形中，两条直角边的平方和等于斜边的平方。</p>
+    <div class="center">
+        \[
+        a^2 + b^2 = c^2
+        \]
+    </div>
+    <ul>
+        <li>\(a, b\)：直角边</li>
+        <li>\(c\)：斜边（直角所对的边）</li>
+    </ul>
+    <p class="warn">⚠️ 勾股定理只适用于直角三角形！</p>
+
+    <h3>二、公式变形（知二求一）</h3>
+    <table>
+        <tr>
+            <th>已知条件</th>
+            <th>求</th>
+            <th>公式</th>
+        </tr>
+        <tr>
+            <td>\(a,b\)</td>
+            <td>\(c\)</td>
+            <td>\(c = \sqrt{a^2 + b^2}\)</td>
+        </tr>
+        <tr>
+            <td>\(a,c\)</td>
+            <td>\(b\)</td>
+            <td>\(b = \sqrt{c^2 - a^2}\)</td>
+        </tr>
+        <tr>
+            <td>\(b,c\)</td>
+            <td>\(a\)</td>
+            <td>\(a = \sqrt{c^2 - b^2}\)</td>
+        </tr>
+    </table>
+
+    <h3>三、常见勾股数</h3>
+    <div class="box">
+        \( (3,4,5),\ (5,12,13),\ (6,8,10),\ (8,15,17),\ (7,24,25) \)
+    </div>
+    <p>若 \((a,b,c)\) 是一组勾股数，则 \((ka,kb,kc)\;(k>0)\) 也是勾股数。</p>
+</div>
+
+<div class="page">
+    <h2>17.1 勾股定理（续）</h2>
+
+    <h3>四、典型应用</h3>
+    <ul>
+        <li>直接求边长（直角三角形、矩形对角线、菱形对角线）</li>
+        <li>实际问题：梯子滑动、航行距离、最短路径</li>
+        <li>折叠问题：利用轴对称构造直角三角形</li>
+        <li>面积法：用不同方式表示同一图形面积</li>
+    </ul>
+
+    <h2>阅读与思考：勾股定理的证明</h2>
+
+    <h3>1. 赵爽弦图（中国古代证法）</h3>
+    <p>四个全等的直角三角形拼成一个大正方形，中间留出小正方形。</p>
+    <div class="center">
+        \[
+        c^2 = 4 \times \frac{1}{2}ab + (b-a)^2 = a^2 + b^2
+        \]
+    </div>
+
+    <h3>2. 毕达哥拉斯证法</h3>
+    <p>通过两个等大正方形内部重组直角三角形，剩余面积相等，得出勾股定理。</p>
+
+    <h3>3. 总统证法（Garfield）</h3>
+    <p>利用梯形面积等于三个直角三角形面积之和进行推导。</p>
+    <p>勾股定理是数学史上证明方法最多的定理，已有 <strong>400 多种证法</strong>。</p>
+</div>
+
+<div class="page">
+    <h2>17.2 勾股定理的逆定理</h2>
+
+    <h3>一、逆定理内容</h3>
+    <p>如果三角形的三边长 \(a,b,c\) 满足：</p>
+    <div class="center">
+        \[
+        a^2 + b^2 = c^2
+        \]
+    </div>
+    <p>那么这个三角形是<strong>直角三角形</strong>，且最长边 \(c\) 所对的角为直角。</p>
+
+    <h3>二、判定步骤</h3>
+    <ol>
+        <li>找出最长边 \(c\)</li>
+        <li>计算 \(a^2 + b^2\) 与 \(c^2\)</li>
+        <li>若相等 → 直角三角形</li>
+    </ol>
+
+    <h3>三、三角形形状判别</h3>
+    <p>设 \(c\) 为最长边：</p>
+    <ul>
+        <li>\(a^2 + b^2 = c^2\) → 直角三角形</li>
+        <li>\(a^2 + b^2 > c^2\) → 锐角三角形</li>
+        <li>\(a^2 + b^2 < c^2\) → 钝角三角形</li>
+    </ul>
+
+    <h2>阅读与思考：费马大定理</h2>
+    <p>当整数 \(n>2\) 时，方程</p>
+    <div class="center">
+        \[
+        x^n + y^n = z^n
+        \]
+    </div>
+    <p>没有正整数解。</p>
+    <p>由法国数学家费马于 1637 年提出，历经 358 年，1994 年由英国数学家 <strong>安德鲁·怀尔斯</strong> 完成证明。</p>
+</div>
+
+<div class="page">
+    <h2>小结与易错点</h2>
+
+    <h3>知识结构</h3>
+<pre>
+勾股定理
+├─ 勾股定理（性质）
+│  ├─ a²+b²=c²
+│  ├─ 公式变形
+│  └─ 勾股数
+├─ 勾股定理证明
+│  ├─ 赵爽弦图
+│  ├─ 毕达哥拉斯证法
+│  └─ 总统证法
+└─ 逆定理（判定）
+   ├─ a²+b²=c² → 直角三角形
+   └─ 锐角 / 钝角判别
+</pre>
+
+    <h3>常考易错点</h3>
+    <ul>
+        <li class="warn">非直角三角形中不能直接使用 \(a^2+b^2=c^2\)</li>
+        <li>混淆原命题与逆命题</li>
+        <li>求边长忘记开平方</li>
+        <li>折叠问题未识别全等或对称关系</li>
+        <li>实际问题中单位不统一</li>
+        <li>逆定理中未先确定最长边</li>
+    </ul>
+
+    <p class="center" style="margin-top:40px;">
+        —— 人教版八年级下册数学 · 勾股定理 ——
+    </p>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>人教版九年级上册数学知识点（青海中考版）</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- MathJax 公式渲染 -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async
+        src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+    </script>
+    <style>
+        body {
+            background: #ffffff;
+            color: #000;
+            font-family: "PingFang SC", "Microsoft YaHei", "SimSun", serif;
+            line-height: 1.8;
+            margin: 40px;
+        }
+        h1 {
+            text-align: center;
+            font-size: 26px;
+            margin-bottom: 10px;
+        }
+        h2 {
+            font-size: 20px;
+            margin-top: 40px;
+            border-left: 6px solid #2f7ed8;
+            padding-left: 10px;
+            background: #f4f8fb;
+            padding-top: 6px;
+            padding-bottom: 6px;
+        }
+        h3 {
+            font-size: 17px;
+            margin-top: 25px;
+            color: #1f4e79;
+        }
+        h4 {
+            font-size: 15px;
+            margin-top: 15px;
+            color: #2f7ed8;
+        }
+        p {
+            margin: 6px 0;
+            text-align: justify;
+        }
+        ul, ol {
+            margin: 6px 0 6px 25px;
+        }
+        li {
+            margin: 4px 0;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 12px 0;
+            font-size: 14px;
+        }
+        table th, table td {
+            border: 1px solid #444;
+            padding: 8px;
+            text-align: center;
+        }
+        table th {
+            background: #f0f5ff;
+        }
+        .box {
+            border: 1px dashed #2f7ed8;
+            background: #f9fbff;
+            padding: 10px 15px;
+            margin: 15px 0;
+        }
+        .warn {
+            border-left: 4px solid #e67e22;
+            background: #fff8ee;
+            padding: 8px 12px;
+            margin: 10px 0;
+            font-size: 14px;
+        }
+        .center {
+            text-align: center;
+        }
+        hr {
+            border: none;
+            border-top: 1px solid #ccc;
+            margin: 40px 0;
+        }
+        @media print {
+            body {
+                margin: 20mm;
+            }
+            h1 {
+                page-break-after: avoid;
+            }
+            h2 {
+                page-break-after: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<h1>人教版九年级上册数学知识点总结（青海中考适用）</h1>
+<p class="center">依据：人教版九年级上册 · 一元二次方程 / 二次函数 / 圆</p>
+
+<hr>
+
+<!-- 第二十一章 -->
+<h2>第二十一章 一元二次方程</h2>
+
+<h3>21.1 一元二次方程</h3>
+
+<h4>1. 定义</h4>
+<ul>
+    <li>只含一个未知数 \(x\)；</li>
+    <li>未知数的最高次数是 2；</li>
+    <li>整式方程。</li>
+</ul>
+
+<p><strong>一般形式：</strong></p>
+\[
+ax^2 + bx + c = 0 \quad (a \neq 0)
+\]
+
+<ul>
+    <li>\(ax^2\)：二次项，系数 \(a\)；</li>
+    <li>\(bx\)：一次项，系数 \(b\)；</li>
+    <li>\(c\)：常数项。</li>
+</ul>
+
+<h4>2. 判定要点</h4>
+<ul>
+    <li>先化为整式方程；</li>
+    <li>化简后最高次数为 2，且 \(a \neq 0\)。</li>
+</ul>
+
+<hr>
+
+<h3>21.2 解一元二次方程</h3>
+
+<h4>（1）直接开平方法</h4>
+<p>适用于：\((x+m)^2 = n\;(n \ge 0)\)</p>
+\[
+x + m = \pm \sqrt{n} \quad\Rightarrow\quad x = -m \pm \sqrt{n}
+\]
+
+<h4>（2）因式分解法</h4>
+<ul>
+    <li>移项，使方程右边为 0；</li>
+    <li>左边因式分解；</li>
+    <li>化为 \(A \cdot B = 0\)，则 \(A=0\) 或 \(B=0\)。</li>
+</ul>
+
+<p><strong>常用乘法公式：</strong></p>
+\[
+a^2 - b^2 = (a-b)(a+b)
+\]
+\[
+a^2 \pm 2ab + b^2 = (a \pm b)^2
+\]
+
+<h4>（3）配方法（必考推导）</h4>
+<p>以 \(ax^2 + bx + c = 0\;(a\neq0)\) 为例：</p>
+<ol>
+    <li>两边同除以 \(a\)：
+        \[
+        x^2 + \frac{b}{a}x + \frac{c}{a} = 0
+        \]
+    </li>
+    <li>移常数项：
+        \[
+        x^2 + \frac{b}{a}x = -\frac{c}{a}
+        \]
+    </li>
+    <li>配方：两边加 \(\left(\frac{b}{2a}\right)^2\)
+        \[
+        x^2 + \frac{b}{a}x + \left(\frac{b}{2a}\right)^2 = -\frac{c}{a} + \left(\frac{b}{2a}\right)^2
+        \]
+    </li>
+    <li>写成完全平方：
+        \[
+        \left(x + \frac{b}{2a}\right)^2 = \frac{b^2 - 4ac}{4a^2}
+        \]
+    </li>
+    <li>开平方求解。</li>
+</ol>
+
+<h4>（4）公式法（求根公式）</h4>
+<p><strong>判别式：</strong></p>
+\[
+\Delta = b^2 - 4ac
+\]
+
+<p><strong>求根公式：</strong></p>
+\[
+x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+\]
+
+<p><strong>根的情况：</strong></p>
+<ul>
+    <li>\(\Delta > 0\)：两个不相等的实数根；</li>
+    <li>\(\Delta = 0\)：两个相等的实数根；</li>
+    <li>\(\Delta < 0\)：无实数根。</li>
+</ul>
+
+<h4>（5）根与系数的关系（韦达定理）</h4>
+<p>对 \(ax^2 + bx + c = 0\;(a\neq0)\)，两根为 \(x_1,x_2\)：</p>
+\[
+x_1 + x_2 = -\frac{b}{a},\qquad x_1x_2 = \frac{c}{a}
+\]
+
+<p><strong>作业高频变形：</strong></p>
+\[
+(x_1 - x_2)^2 = (x_1 + x_2)^2 - 4x_1x_2
+\]
+\[
+\frac{1}{x_1} + \frac{1}{x_2} = \frac{x_1 + x_2}{x_1x_2}
+\]
+\[
+|x_1 - x_2| = \frac{\sqrt{b^2 - 4ac}}{|a|}
+\]
+
+<h4>（6）换元法</h4>
+<p>典型形式：</p>
+\[
+a[f(x)]^2 + b[f(x)] + c = 0
+\]
+<p>令 \(t = f(x)\)，先解关于 \(t\) 的方程，再回代解 \(x\)。</p>
+
+<hr>
+
+<h3>21.3 实际问题与一元二次方程</h3>
+
+<h4>1. 增长率问题</h4>
+<p>平均增长率 \(x\)，基数为 \(a\)，经过 \(n\) 期后：</p>
+\[
+a(1+x)^n
+\]
+
+<h4>2. 利润问题</h4>
+<ul>
+    <li>单件利润 × 销售量 = 总利润；</li>
+    <li>常设涨价/降价为 \(x\)，列一元二次方程。</li>
+</ul>
+
+<h4>3. 面积问题</h4>
+<p>矩形中挖去小路（宽 \(x\)）：</p>
+\[
+(a - x)(b - x)
+\]
+
+<h4>4. 动点问题</h4>
+<p>用时间 \(t\) 表示边长，结合勾股定理列方程。</p>
+
+<hr>
+
+<!-- 第二十二章 -->
+<h2>第二十二章 二次函数</h2>
+
+<h3>22.1 二次函数的图象和性质</h3>
+
+<p><strong>一般形式：</strong></p>
+\[
+y = ax^2 + bx + c \quad (a \neq 0)
+\]
+
+<h4>三种解析式</h4>
+<table>
+    <tr>
+        <th>形式</th>
+        <th>表达式</th>
+        <th>关键信息</th>
+    </tr>
+    <tr>
+        <td>一般式</td>
+        <td>\(y = ax^2 + bx + c\)</td>
+        <td>代入三点求 \(a,b,c\)</td>
+    </tr>
+    <tr>
+        <td>顶点式</td>
+        <td>\(y = a(x-h)^2 + k\)</td>
+        <td>顶点 \((h,k)\)，对称轴 \(x = h\)</td>
+    </tr>
+    <tr>
+        <td>交点式</td>
+        <td>\(y = a(x-x_1)(x-x_2)\)</td>
+        <td>与 x 轴交点 \((x_1,0),(x_2,0)\)</td>
+    </tr>
+</table>
+
+<p><strong>顶点公式：</strong></p>
+\[
+h = -\frac{b}{2a},\qquad k = \frac{4ac - b^2}{4a}
+\]
+
+<h4>图象性质</h4>
+<ul>
+    <li>\(a>0\)：开口向上，有最小值 \(k\)；</li>
+    <li>\(-a<0\)：开口向下，有最大值 \(k\)；</li>
+    <li>对称轴：\(x = -\dfrac{b}{2a}\)；</li>
+    <li>顶点：\(\left(-\dfrac{b}{2a},\; \dfrac{4ac-b^2}{4a}\right)\)。</li>
+</ul>
+
+<h4>平移规律</h4>
+<p>口诀：<strong>左加右减，上加下减</strong></p>
+
+<h4>系数符号判断（选择题高频）</h4>
+<ul>
+    <li>\(a\)：开口方向；</li>
+    <li>\(b\)：与对称轴位置有关；</li>
+    <li>\(c\)：与 y 轴交点；</li>
+    <li>\(\Delta\)：与 x 轴交点个数。</li>
+</ul>
+
+<hr>
+
+<h3>22.2 二次函数与一元二次方程</h3>
+<ul>
+    <li>函数 \(y = ax^2 + bx + c\) 与 x 轴交点的横坐标 ⇔ 方程 \(ax^2 + bx + c = 0\) 的实根；</li>
+    <li>\(\Delta > 0\)：两个交点；</li>
+    <li>\(\Delta = 0\)：一个交点（顶点在 x 轴上）；</li>
+    <li>\(\Delta < 0\)：无交点。</li>
+</ul>
+
+<hr>
+
+<h3>22.3 实际问题与二次函数</h3>
+<ul>
+    <li>利润、面积、抛物线形建筑 → 列二次函数 → 求顶点坐标 → 得最值；</li>
+    <li>拱桥、喷泉、投篮轨迹 → 常设顶点式；</li>
+    <li>运动问题：水平位移 \(x = vt\)，竖直位移为二次函数。</li>
+</ul>
+
+<hr>
+
+<!-- 第二十四章 -->
+<h2>第二十四章 圆</h2>
+
+<h3>24.1 圆的有关性质</h3>
+
+<h4>1. 定义</h4>
+<p>平面内到定点（圆心）距离等于定长（半径 \(r\)）的点的集合。</p>
+
+<h4>2. 垂径定理</h4>
+<p>垂直于弦的直径平分这条弦，并且平分弦所对的两条弧。</p>
+
+<div class="warn">
+<strong>常作辅助线：</strong>过圆心作弦的垂线，构造直角三角形。
+</div>
+
+<h4>3. 圆周角定理</h4>
+<ul>
+    <li>一条弧所对的圆周角等于它所对圆心角的一半；</li>
+    <li>直径所对的圆周角是直角；</li>
+    <li>90° 的圆周角所对的弦是直径。</li>
+</ul>
+
+<p><strong>圆中常用勾股关系：</strong></p>
+\[
+r^2 = d^2 + \left(\frac{a}{2}\right)^2
+\]
+<p>（\(d\)：弦心距，\(a\)：弦长）</p>
+
+<hr>
+
+<h3>24.2 点和圆、直线和圆的位置关系</h3>
+
+<h4>1. 点与圆的位置</h4>
+<ul>
+    <li>\(d < r\)：点在圆内；</li>
+    <li>\(d = r\)：点在圆上；</li>
+    <li>\(d > r\)：点在圆外。</li>
+</ul>
+
+<h4>2. 直线与圆的位置</h4>
+<ul>
+    <li>\(d < r\)：相交；</li>
+    <li>\(d = r\)：相切；</li>
+    <li>\(d > r\)：相离。</li>
+</ul>
+
+<h4>3. 切线性质与判定</h4>
+<ul>
+    <li>切线垂直于过切点的半径；</li>
+    <li>经过半径外端且垂直于这条半径的直线是圆的切线。</li>
+</ul>
+
+<h4>4. 切线长定理</h4>
+<p>从圆外一点引两条切线，切线长相等，且该点与圆心的连线平分两切线的夹角。</p>
+
+<hr>
+
+<h3>24.3 正多边形和圆</h3>
+<p>正 \(n\) 边形的中心角：</p>
+\[
+\alpha = \frac{360^\circ}{n}
+\]
+
+<p>边长与半径关系：</p>
+\[
+a_n = 2R\sin\frac{180^\circ}{n},\quad r = R\cos\frac{180^\circ}{n}
+\]
+
+<hr>
+
+<h3>24.4 弧长和扇形面积</h3>
+
+<p><strong>弧长公式：</strong></p>
+\[
+l = \frac{n\pi r}{180}
+\]
+
+<p><strong>扇形面积公式：</strong></p>
+\[
+S = \frac{n\pi r^2}{360} = \frac{1}{2}lr
+\]
+
+<h4>圆锥计算（常考）</h4>
+<ul>
+    <li>侧面展开图是扇形；</li>
+    <li>扇形半径 = 母线长 \(l\)；</li>
+    <li>扇形弧长 = 底面周长 \(2\pi r\)。</li>
+</ul>
+
+<p><strong>圆锥公式汇总：</strong></p>
+\[
+2\pi r = \frac{n\pi l}{180} \quad\Rightarrow\quad n = \frac{360r}{l}
+\]
+\[
+S_{\text{侧}} = \pi r l,\qquad S_{\text{全}} = \pi r l + \pi r^2
+\]
+\[
+h^2 + r^2 = l^2
+\]
+
+<hr>
+
+<div class="box">
+<p class="center"><strong>说明：</strong>本文件公式全部由 MathJax 渲染，打印为 PDF 后公式仍为矢量字体，不会模糊或乱码，适合作为青海中考复习资料使用。</p>
+</div>
+
+</body>
+</html>

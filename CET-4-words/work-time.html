@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>30 天英语单词打卡</title>
+    <style>
+        :root {
+            --bg: #ffffff;
+            --text: #1f2937;
+            --muted: #6b7280;
+            --border: #e5e7eb;
+            --primary: #4f46e5;
+            --done: #f0fdf4;
+        }
+
+        body {
+            margin: 0;
+            padding: 16px;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                         Roboto, "Helvetica Neue", Arial, "Noto Sans SC", sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+
+        header {
+            margin-bottom: 24px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 22px;
+            font-weight: 600;
+        }
+
+        .subtitle {
+            margin-top: 4px;
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .stat {
+            background: #f9fafb;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 12px;
+            text-align: center;
+        }
+
+        .stat-value {
+            font-size: 20px;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .stat-label {
+            font-size: 12px;
+            color: var(--muted);
+            margin-top: 4px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        th {
+            text-align: left;
+            padding: 10px 8px;
+            border-bottom: 2px solid var(--border);
+            font-weight: 600;
+            color: var(--muted);
+        }
+
+        td {
+            padding: 10px 8px;
+            border-bottom: 1px solid var(--border);
+        }
+
+        tr.done td {
+            background: var(--done);
+        }
+
+        tr.today td {
+            background: #eef2ff;
+        }
+
+        input[type="number"] {
+            width: 72px;
+            padding: 6px;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            font-size: 14px;
+        }
+
+        input[type="checkbox"] {
+            transform: scale(1.2);
+        }
+
+        input:focus {
+            outline: none;
+            border-color: var(--primary);
+        }
+
+        .note {
+            width: 100%;
+            padding: 6px;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        footer {
+            margin-top: 32px;
+            text-align: center;
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        @media (max-width: 480px) {
+            .stats {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <h1>30 天单词冲刺打卡</h1>
+        <div class="subtitle">只记录日期与背诵时长，不背单词，不查词</div>
+    </header>
+
+    <div class="stats">
+        <div class="stat">
+            <div class="stat-value" id="doneDays">0</div>
+            <div class="stat-label">已打卡天数</div>
+        </div>
+        <div class="stat">
+            <div class="stat-value" id="totalMinutes">0</div>
+            <div class="stat-label">总时长（分钟）</div>
+        </div>
+        <div class="stat">
+            <div class="stat-value" id="totalHours">0.0</div>
+            <div class="stat-label">总时长（小时）</div>
+        </div>
+        <div class="stat">
+            <div class="stat-value" id="streak">0</div>
+            <div class="stat-label">连续打卡天数</div>
+        </div>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>日期</th>
+                <th>完成</th>
+                <th>时长(min)</th>
+                <th>备注</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody">
+        </tbody>
+    </table>
+
+    <footer>
+        数据保存在本机 · 刷新不会丢失 · 仅用于自我监督
+    </footer>
+</div>
+
+<script>
+    const START_DATE = new Date("2026-08-24");
+    const DAYS = 30;
+    const STORAGE_KEY = "cet4_30day_checkin";
+
+    const data = JSON.parse(localStorage.getItem(STORAGE_KEY) || "{}");
+
+    const tableBody = document.getElementById("tableBody");
+
+    let todayIndex = -1;
+
+    for (let i = 0; i < DAYS; i++) {
+        const date = new Date(START_DATE);
+        date.setDate(START_DATE.getDate() + i);
+
+        const dateStr = date.toISOString().split("T")[0];
+        const dayData = data[dateStr] || {};
+
+        const tr = document.createElement("tr");
+
+        if (dayData.done) tr.classList.add("done");
+
+        const isToday = dateStr === new Date().toISOString().split("T")[0];
+        if (isToday) {
+            todayIndex = i;
+            tr.classList.add("today");
+        }
+
+        tr.innerHTML = `
+            <td>${date.getMonth() + 1}-${date.getDate()}</td>
+            <td>
+                <input type="checkbox" ${dayData.done ? "checked" : ""}
+                    onchange="saveRow('${dateStr}', this.checked, this.closest('tr'))">
+            </td>
+            <td>
+                <input type="number" min="0" max="600"
+                    value="${dayData.minutes || ""}"
+                    onchange="saveRow('${dateStr}', this.closest('tr').querySelector('input[type=checkbox]').checked, this.closest('tr'))">
+            </td>
+            <td>
+                <input class="note" placeholder="可选"
+                    value="${dayData.note || ""}"
+                    onchange="saveRow('${dateStr}', this.closest('tr').querySelector('input[type=checkbox]').checked, this.closest('tr'))">
+            </td>
+        `;
+
+        tableBody.appendChild(tr);
+    }
+
+    if (todayIndex !== -1) {
+        tableBody.children[todayIndex].scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+
+    function saveRow(dateStr, done, tr) {
+        const minutes = parseInt(tr.querySelector('input[type=number]').value) || 0;
+        const note = tr.querySelector('.note').value;
+
+        data[dateStr] = { done, minutes, note };
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
+
+        tr.classList.toggle("done", done);
+        updateStats();
+    }
+
+    function updateStats() {
+        let doneDays = 0;
+        let totalMinutes = 0;
+        let streak = 0;
+        let lastDone = true;
+
+        for (let i = 0; i < DAYS; i++) {
+            const date = new Date(START_DATE);
+            date.setDate(START_DATE.getDate() + i);
+            const dateStr = date.toISOString().split("T")[0];
+            const day = data[dateStr];
+
+            if (day && day.done) {
+                doneDays++;
+                totalMinutes += day.minutes || 0;
+
+                if (lastDone) {
+                    streak++;
+                } else {
+                    streak = 1;
+                }
+                lastDone = true;
+            } else {
+                lastDone = false;
+            }
+        }
+
+        document.getElementById("doneDays").textContent = doneDays;
+        document.getElementById("totalMinutes").textContent = totalMinutes;
+        document.getElementById("totalHours").textContent = (totalMinutes / 60).toFixed(1);
+        document.getElementById("streak").textContent = streak;
+    }
+
+    updateStats();
+</script>
+</body>
+</html>

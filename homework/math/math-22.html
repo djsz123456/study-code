@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>第十六章 二次根式 · 提高型填空题（50道）</title>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", "SimSun", sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+            line-height: 1.8;
+            color: #333;
+        }
+        
+        .pdf-container {
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            padding: 25mm 20mm;
+        }
+        
+        /* 封面样式 */
+        .cover {
+            text-align: center;
+            padding: 50mm 0;
+            page-break-after: always;
+        }
+        
+        .cover h1 {
+            font-size: 32px;
+            color: #1a5fb4;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        
+        .cover h2 {
+            font-size: 22px;
+            color: #666;
+            margin-bottom: 40px;
+            font-weight: normal;
+        }
+        
+        .cover .subtitle {
+            font-size: 18px;
+            color: #888;
+            margin-top: 30px;
+        }
+        
+        .cover .note {
+            font-size: 14px;
+            color: #aaa;
+            margin-top: 60px;
+        }
+        
+        /* 章节标题 */
+        .chapter-title {
+            font-size: 20px;
+            color: #1a5fb4;
+            border-left: 5px solid #1a5fb4;
+            padding-left: 15px;
+            margin: 35px 0 20px 0;
+            font-weight: bold;
+            page-break-after: avoid;
+        }
+        
+        /* 题型分组标题 */
+        .group-title {
+            font-size: 16px;
+            color: #26a269;
+            margin: 25px 0 15px 0;
+            font-weight: bold;
+            page-break-after: avoid;
+        }
+        
+        /* 题目容器 */
+        .question-list {
+            margin: 15px 0;
+        }
+        
+        .question-item {
+            margin: 14px 0;
+            font-size: 14px;
+            display: flex;
+            align-items: flex-start;
+            page-break-inside: avoid;
+        }
+        
+        .question-number {
+            min-width: 42px;
+            font-weight: bold;
+            color: #1a5fb4;
+            flex-shrink: 0;
+        }
+        
+        .question-content {
+            flex: 1;
+        }
+        
+        /* 填空下划线 */
+        .blank {
+            display: inline-block;
+            min-width: 80px;
+            border-bottom: 1.5px solid #333;
+            margin: 0 4px;
+            vertical-align: middle;
+            height: 1.4em;
+        }
+        
+        /* 答题区 */
+        .answer-section {
+            margin-top: 40px;
+            page-break-before: always;
+        }
+        
+        .answer-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 12px;
+            margin-top: 20px;
+        }
+        
+        .answer-cell {
+            border: 1px solid #ddd;
+            padding: 8px 10px;
+            font-size: 12px;
+            text-align: center;
+            min-height: 36px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .answer-cell .num {
+            font-weight: bold;
+            color: #1a5fb4;
+            margin-right: 6px;
+            font-size: 11px;
+        }
+        
+        /* 页眉 */
+        .page-header {
+            position: fixed;
+            top: 10mm;
+            left: 20mm;
+            right: 20mm;
+            font-size: 11px;
+            color: #999;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 5px;
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        /* 页脚 */
+        .page-footer {
+            position: fixed;
+            bottom: 10mm;
+            left: 20mm;
+            right: 20mm;
+            font-size: 11px;
+            color: #999;
+            border-top: 1px solid #eee;
+            padding-top: 5px;
+            text-align: center;
+        }
+        
+        /* 分页 */
+        .page-break {
+            page-break-before: always;
+        }
+        
+        /* 提示栏 */
+        .info-bar {
+            background: #f0f7ff;
+            border-left: 4px solid #1a5fb4;
+            padding: 12px 18px;
+            margin: 20px 0;
+            font-size: 13px;
+            page-break-inside: avoid;
+        }
+        
+        /* 打印按钮 */
+        .no-print {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1000;
+        }
+        
+        .no-print button {
+            background: #1a5fb4;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-size: 14px;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+        
+        .no-print button:hover {
+            background: #155a9c;
+        }
+        
+        /* 打印样式 */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .pdf-container {
+                box-shadow: none;
+                margin: 0;
+                padding: 0;
+                max-width: 100%;
+            }
+            
+            .no-print {
+                display: none;
+            }
+            
+            .page-header, .page-footer {
+                position: static;
+                border: none;
+            }
+        }
+        
+        /* MathJax 微调 */
+        mjx-container {
+            margin: 0 2px;
+        }
+        
+        mjx-container[display="true"] {
+            margin: 10px auto !important;
+        }
+    </style>
+</head>
+<body>
+
+<div class="pdf-container">
+
+    <!-- 封面 -->
+    <div class="cover">
+        <h1>第十六章 二次根式</h1>
+        <h2>提高型填空题（50道）</h2>
+        <div class="subtitle">人教版 · 八年级下册</div>
+        <div class="note">⏱ 建议用时：60分钟　｜　难度：★★★～★★★★</div>
+    </div>
+
+    <!-- 说明栏 -->
+    <div class="info-bar">
+        📌 <strong>说明：</strong>本套试题共50道填空题，覆盖二次根式概念、性质、乘除、加减、分母有理化、规律探究及综合应用等全部核心考点。难度由浅入深，第6、27、35、38、50题为压轴级综合题。
+    </div>
+
+    <!-- 第1组：概念与性质 -->
+    <div class="chapter-title">一、概念与性质</div>
+
+    <div class="question-list">
+        <div class="question-item">
+            <span class="question-number">1.</span>
+            <span class="question-content">若 <mjx-container inline="true">\(\sqrt{(x-3)^2}=3-x\)</mjx-container>，则 <mjx-container inline="true">\(x\)</mjx-container> 的取值范围是<u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">2.</span>
+            <span class="question-content">已知 <mjx-container inline="true">\(\sqrt{a-2}+(b+3)^2=0\)</mjx-container>，则 <mjx-container inline="true">\((a+b)^{2024}=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">3.</span>
+            <span class="question-content">若 <mjx-container inline="true">\(\sqrt{x^2-4}\)</mjx-container> 有意义，则 <mjx-container inline="true">\(x\)</mjx-container> 的取值范围是<u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">4.</span>
+            <span class="question-content">当 <mjx-container inline="true">\(x\)</mjx-container> 满足<u class="blank"></u>时，<mjx-container inline="true">\(\sqrt{-\dfrac{1}{x+2}}\)</mjx-container> 有意义．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">5.</span>
+            <span class="question-content">若 <mjx-container inline="true">\(\sqrt{a^2b}=-a\sqrt{b}\)</mjx-container> 成立，则 <mjx-container inline="true">\(a\)</mjx-container>、<mjx-container inline="true">\(b\)</mjx-container> 的取值范围是<u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">6.</span>
+            <span class="question-content">已知 <mjx-container inline="true">\(|2024-a|+\sqrt{a-2025}=a\)</mjx-container>，则 <mjx-container inline="true">\(a-2024^2=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">7.</span>
+            <span class="question-content">若 <mjx-container inline="true">\(\sqrt{(m-5)^2}+\sqrt{(3-m)^2}=2\)</mjx-container>，则整数 <mjx-container inline="true">\(m\)</mjx-container> 的个数为<u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">8.</span>
+            <span class="question-content">当 <mjx-container inline="true">\(x<0\)</mjx-container> 时，化简 <mjx-container inline="true">\(\dfrac{\sqrt{x^2}-\sqrt{(-x)^2}}{x}=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">9.</span>
+            <span class="question-content">若 <mjx-container inline="true">\(\sqrt{9-6x+x^2}=x-3\)</mjx-container>，则 <mjx-container inline="true">\(x\)</mjx-container> 的取值范围是<u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">10.</span>
+            <span class="question-content">已知 <mjx-container inline="true">\(y=\sqrt{x-4}+\sqrt{4-x}+5\)</mjx-container>，则 <mjx-container inline="true">\(x+y=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+    </div>
+
+    <!-- 第2组：乘除与最简二次根式 -->
+    <div class="page-break"></div>
+    <div class="chapter-title">二、乘除与最简二次根式</div>
+
+    <div class="question-list">
+        <div class="question-item">
+            <span class="question-number">11.</span>
+            <span class="question-content">若 <mjx-container inline="true">\(\sqrt{128a}\)</mjx-container> 是整数，则正整数 <mjx-container inline="true">\(a\)</mjx-container> 的最小值为<u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">12.</span>
+            <span class="question-content">若 <mjx-container inline="true">\(\sqrt{\dfrac{48}{x}}\)</mjx-container> 是最简二次根式，则正整数 <mjx-container inline="true">\(x\)</mjx-container> 的值为<u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">13.</span>
+            <span class="question-content">分母有理化：<mjx-container inline="true">\(\dfrac{1}{\sqrt{7}-\sqrt{5}}=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">14.</span>
+            <span class="question-content">若 <mjx-container inline="true">\(\sqrt{12n}\)</mjx-container> 是正整数，则满足条件的最小整数 <mjx-container inline="true">\(n=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">15.</span>
+            <span class="question-content">化简：<mjx-container inline="true">\(\sqrt{27a^3b^4}\ (a\geq0)=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">16.</span>
+            <span class="question-content">若 <mjx-container inline="true">\(\dfrac{\sqrt{x-1}}{x-2}\)</mjx-container> 有意义，则 <mjx-container inline="true">\(x\)</mjx-container> 的取值范围是<u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">17.</span>
+            <span class="question-content">若 <mjx-container inline="true">\(\sqrt{a}\cdot\sqrt{b}=\sqrt{ab}\)</mjx-container> 成立，且 <mjx-container inline="true">\(a\)</mjx-container>、<mjx-container inline="true">\(b\)</mjx-container> 为整数，<mjx-container inline="true">\(a+b=12\)</mjx-container>，则满足条件的 <mjx-container inline="true">\((a,b)\)</mjx-container> 共有<u class="blank"></u>组．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">18.</span>
+            <span class="question-content">分母有理化：<mjx-container inline="true">\(\dfrac{2\sqrt{3}-3\sqrt{2}}{2\sqrt{3}+3\sqrt{2}}=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">19.</span>
+            <span class="question-content">若 <mjx-container inline="true">\(\sqrt{x}\cdot\sqrt{x-3}=\sqrt{x(x-3)}\)</mjx-container> 成立，则 <mjx-container inline="true">\(x\)</mjx-container> 的取值范围是<u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">20.</span>
+            <span class="question-content">已知 <mjx-container inline="true">\(\sqrt{20a}=2\sqrt{5a}\)</mjx-container>，则 <mjx-container inline="true">\(\sqrt{20a}\cdot\sqrt{\dfrac{1}{a}}=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+    </div>
+
+    <!-- 第3组：加减与混合运算 -->
+    <div class="page-break"></div>
+    <div class="chapter-title">三、加减与混合运算</div>
+
+    <div class="question-list">
+        <div class="question-item">
+            <span class="question-number">21.</span>
+            <span class="question-content">若最简二次根式 <mjx-container inline="true">\(\sqrt[3a-1]{2a+5}\)</mjx-container> 与 <mjx-container inline="true">\(\sqrt{3a+2b}\)</mjx-container> 是同类二次根式，则 <mjx-container inline="true">\(a^b=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">22.</span>
+            <span class="question-content">若 <mjx-container inline="true">\(\sqrt{a}+\sqrt{b}=\sqrt{75}\)</mjx-container>，<mjx-container inline="true">\(\sqrt{a}-\sqrt{b}=\sqrt{3}\)</mjx-container>，则 <mjx-container inline="true">\(ab=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">23.</span>
+            <span class="question-content">计算：<mjx-container inline="true">\(\sqrt{12}-\sqrt{27}+\sqrt{48}-\sqrt{75}=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">24.</span>
+            <span class="question-content">若 <mjx-container inline="true">\(\sqrt{m+n-5}+\sqrt{2m-n+1}=0\)</mjx-container>，则 <mjx-container inline="true">\(m^n=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">25.</span>
+            <span class="question-content">已知 <mjx-container inline="true">\(a=\sqrt{3}+1\)</mjx-container>，<mjx-container inline="true">\(b=\sqrt{3}-1\)</mjx-container>，则 <mjx-container inline="true">\(a^2+b^2=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">26.</span>
+            <span class="question-content">若 <mjx-container inline="true">\(\sqrt{2x-1}+\sqrt{1-2x}+y=4\)</mjx-container>，则 <mjx-container inline="true">\(xy=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">27.</span>
+            <span class="question-content">计算：<mjx-container inline="true">\((\sqrt{5}+2)^{2024}(\sqrt{5}-2)^{2025}=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">28.</span>
+            <span class="question-content">若 <mjx-container inline="true">\(x=\sqrt{3}+\sqrt{2}\)</mjx-container>，<mjx-container inline="true">\(y=\sqrt{3}-\sqrt{2}\)</mjx-container>，则 <mjx-container inline="true">\(x^3y+xy^3=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">29.</span>
+            <span class="question-content">已知 <mjx-container inline="true">\(a-b=2\sqrt{3}\)</mjx-container>，<mjx-container inline="true">\(ab=1\)</mjx-container>，则 <mjx-container inline="true">\(a^2+b^2=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">30.</span>
+            <span class="question-content">若 <mjx-container inline="true">\(\sqrt{a-1}+\sqrt{1-a}+b=5\)</mjx-container>，则 <mjx-container inline="true">\(\sqrt{b^2-16}=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+    </div>
+
+    <!-- 第4组：规律探究与代数变形 -->
+    <div class="page-break"></div>
+    <div class="chapter-title">四、规律探究与代数变形</div>
+
+    <div class="question-list">
+        <div class="question-item">
+            <span class="question-number">31.</span>
+            <span class="question-content">观察规律：<mjx-container inline="true">\(\sqrt{1+\dfrac{1}{3}}=2\sqrt{\dfrac{1}{3}}\)</mjx-container>，<mjx-container inline="true">\(\sqrt{2+\dfrac{1}{4}}=3\sqrt{\dfrac{1}{4}}\)</mjx-container>，<mjx-container inline="true">\(\sqrt{3+\dfrac{1}{5}}=4\sqrt{\dfrac{1}{5}}\)</mjx-container>，…，若 <mjx-container inline="true">\(\sqrt{n+\dfrac{1}{k}}=(n+1)\sqrt{\dfrac{1}{k}}\)</mjx-container>（<mjx-container inline="true">\(n\)</mjx-container> 为正整数），则 <mjx-container inline="true">\(k=\)</mjx-container><u class="blank"></u>（用含 <mjx-container inline="true">\(n\)</mjx-container> 的代数式表示）．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">32.</span>
+            <span class="question-content">已知 <mjx-container inline="true">\(\sqrt{2025}=45\)</mjx-container>，则 <mjx-container inline="true">\(\sqrt{20.25}=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">33.</span>
+            <span class="question-content">若 <mjx-container inline="true">\(x=\dfrac{1}{\sqrt{3}-\sqrt{2}}\)</mjx-container>，则 <mjx-container inline="true">\(x^2-2\sqrt{6}x+5=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">34.</span>
+            <span class="question-content">观察：<mjx-container inline="true">\(\dfrac{1}{\sqrt{2}+1}=\sqrt{2}-1\)</mjx-container>，<mjx-container inline="true">\(\dfrac{1}{\sqrt{3}+\sqrt{2}}=\sqrt{3}-\sqrt{2}\)</mjx-container>，…，则 <mjx-container inline="true">\(\dfrac{1}{\sqrt{100}+\sqrt{99}}=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">35.</span>
+            <span class="question-content">若 <mjx-container inline="true">\(a_n=\sqrt{1+\dfrac{1}{n^2}+\dfrac{1}{(n+1)^2}}\)</mjx-container>（<mjx-container inline="true">\(n\)</mjx-container> 为正整数），则 <mjx-container inline="true">\(a_1+a_2+\cdots+a_{99}=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">36.</span>
+            <span class="question-content">已知 <mjx-container inline="true">\(\sqrt{n+\dfrac{n}{n^2-1}}=n\sqrt{\dfrac{n}{n^2-1}}\)</mjx-container>（<mjx-container inline="true">\(n>1\)</mjx-container> 的整数），则当 <mjx-container inline="true">\(n=10\)</mjx-container> 时，等式右边的值为<u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">37.</span>
+            <span class="question-content">若 <mjx-container inline="true">\(\sqrt{a+\dfrac{1}{b}}=\sqrt{a}+\sqrt{\dfrac{1}{b}}\)</mjx-container>（<mjx-container inline="true">\(a>0,b>0\)</mjx-container>），则 <mjx-container inline="true">\(a\)</mjx-container> 与 <mjx-container inline="true">\(b\)</mjx-container> 满足的关系式为<u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">38.</span>
+            <span class="question-content">计算：<mjx-container inline="true">\(\dfrac{1}{1+\sqrt{2}}+\dfrac{1}{\sqrt{2}+\sqrt{3}}+\dfrac{1}{\sqrt{3}+\sqrt{4}}+\cdots+\dfrac{1}{\sqrt{99}+\sqrt{100}}=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">39.</span>
+            <span class="question-content">已知 <mjx-container inline="true">\(x=\sqrt{7-4\sqrt{3}}\)</mjx-container>，则 <mjx-container inline="true">\(x+\dfrac{1}{x}=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">40.</span>
+            <span class="question-content">若 <mjx-container inline="true">\(\sqrt{11}\)</mjx-container> 的小数部分为 <mjx-container inline="true">\(a\)</mjx-container>，<mjx-container inline="true">\(\sqrt{5}\)</mjx-container> 的小数部分为 <mjx-container inline="true">\(b\)</mjx-container>，则 <mjx-container inline="true">\(a+b=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+    </div>
+
+    <!-- 第5组：综合与应用 -->
+    <div class="page-break"></div>
+    <div class="chapter-title">五、综合与应用</div>
+
+    <div class="question-list">
+        <div class="question-item">
+            <span class="question-number">41.</span>
+            <span class="question-content">三角形的三边长分别为 <mjx-container inline="true">\(\sqrt{18}\ \text{cm}\)</mjx-container>，<mjx-container inline="true">\(\sqrt{32}\ \text{cm}\)</mjx-container>，<mjx-container inline="true">\(\sqrt{50}\ \text{cm}\)</mjx-container>，则该三角形的周长为<u class="blank"></u>cm．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">42.</span>
+            <span class="question-content">用海伦公式求三边长为 <mjx-container inline="true">\(13\)</mjx-container>、<mjx-container inline="true">\(14\)</mjx-container>、<mjx-container inline="true">\(15\)</mjx-container> 的三角形的面积，结果为<u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">43.</span>
+            <span class="question-content">若长方形的长为 <mjx-container inline="true">\(\sqrt{27}\ \text{cm}\)</mjx-container>，宽为 <mjx-container inline="true">\(\sqrt{12}\ \text{cm}\)</mjx-container>，则其对角线长为<u class="blank"></u>cm．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">44.</span>
+            <span class="question-content">已知 <mjx-container inline="true">\(x=\sqrt{5}+2\)</mjx-container>，则代数式 <mjx-container inline="true">\(x^3-4x^2+4x+3=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">45.</span>
+            <span class="question-content">若 <mjx-container inline="true">\(\sqrt{a^2-6a+9}+\sqrt{b^2-10b+25}=0\)</mjx-container>，则以 <mjx-container inline="true">\(a\)</mjx-container>、<mjx-container inline="true">\(b\)</mjx-container> 为直角边的直角三角形的斜边长为<u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">46.</span>
+            <span class="question-content">已知 <mjx-container inline="true">\(a=\dfrac{1}{2+\sqrt{3}}\)</mjx-container>，<mjx-container inline="true">\(b=\dfrac{1}{2-\sqrt{3}}\)</mjx-container>，则 <mjx-container inline="true">\(\sqrt{a^2+b^2-2}=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">47.</span>
+            <span class="question-content">若 <mjx-container inline="true">\(\sqrt{x^2-8x+16}+|y-3|=0\)</mjx-container>，则以 <mjx-container inline="true">\(x\)</mjx-container>、<mjx-container inline="true">\(y\)</mjx-container> 为边的等腰三角形的周长为<u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">48.</span>
+            <span class="question-content">已知 <mjx-container inline="true">\(n\)</mjx-container> 为正整数，且 <mjx-container inline="true">\(\sqrt{72n}\)</mjx-container> 是整数，则 <mjx-container inline="true">\(n\)</mjx-container> 的最小值为<u class="blank"></u>．</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">49.</span>
+            <span class="question-content">若 <mjx-container inline="true">\(\sqrt{3}=1.732\)</mjx-container>，则 <mjx-container inline="true">\(\sqrt{\dfrac{1}{3}}+\sqrt{27}=\)</mjx-container><u class="blank"></u>．（精确到 <mjx-container inline="true">\(0.01\)</mjx-container>）</span>
+        </div>
+        <div class="question-item">
+            <span class="question-number">50.</span>
+            <span class="question-content">已知 <mjx-container inline="true">\(a\)</mjx-container>、<mjx-container inline="true">\(b\)</mjx-container> 均为正数，且 <mjx-container inline="true">\(\sqrt{a}(\sqrt{a}+\sqrt{b})=3\sqrt{b}(\sqrt{a}+5\sqrt{b})\)</mjx-container>，则 <mjx-container inline="true">\(\dfrac{a-b+\sqrt{ab}}{a+b-\sqrt{ab}}=\)</mjx-container><u class="blank"></u>．</span>
+        </div>
+    </div>
+
+    <!-- 答题卡 -->
+    <div class="page-break"></div>
+    <div class="chapter-title">答题卡</div>
+    
+    <div class="info-bar">
+        📝 请将答案填写在下方对应位置，注意字迹工整。
+    </div>
+
+    <div class="answer-grid">
+        <div class="answer-cell"><span class="num">1</span></div>
+        <div class="answer-cell"><span class="num">2</span></div>
+        <div class="answer-cell"><span class="num">3</span></div>
+        <div class="answer-cell"><span class="num">4</span></div>
+        <div class="answer-cell"><span class="num">5</span></div>
+        <div class="answer-cell"><span class="num">6</span></div>
+        <div class="answer-cell"><span class="num">7</span></div>
+        <div class="answer-cell"><span class="num">8</span></div>
+        <div class="answer-cell"><span class="num">9</span></div>
+        <div class="answer-cell"><span class="num">10</span></div>
+        <div class="answer-cell"><span class="num">11</span></div>
+        <div class="answer-cell"><span class="num">12</span></div>
+        <div class="answer-cell"><span class="num">13</span></div>
+        <div class="answer-cell"><span class="num">14</span></div>
+        <div class="answer-cell"><span class="num">15</span></div>
+        <div class="answer-cell"><span class="num">16</span></div>
+        <div class="answer-cell"><span class="num">17</span></div>
+        <div class="answer-cell"><span class="num">18</span></div>
+        <div class="answer-cell"><span class="num">19</span></div>
+        <div class="answer-cell"><span class="num">20</span></div>
+        <div class="answer-cell"><span class="num">21</span></div>
+        <div class="answer-cell"><span class="num">22</span></div>
+        <div class="answer-cell"><span class="num">23</span></div>
+        <div class="answer-cell"><span class="num">24</span></div>
+        <div class="answer-cell"><span class="num">25</span></div>
+        <div class="answer-cell"><span class="num">26</span></div>
+        <div class="answer-cell"><span class="num">27</span></div>
+        <div class="answer-cell"><span class="num">28</span></div>
+        <div class="answer-cell"><span class="num">29</span></div>
+        <div class="answer-cell"><span class="num">30</span></div>
+        <div class="answer-cell"><span class="num">31</span></div>
+        <div class="answer-cell"><span class="num">32</span></div>
+        <div class="answer-cell"><span class="num">33</span></div>
+        <div class="answer-cell"><span class="num">34</span></div>
+        <div class="answer-cell"><span class="num">35</span></div>
+        <div class="answer-cell"><span class="num">36</span></div>
+        <div class="answer-cell"><span class="num">37</span></div>
+        <div class="answer-cell"><span class="num">38</span></div>
+        <div class="answer-cell"><span class="num">39</span></div>
+        <div class="answer-cell"><span class="num">40</span></div>
+        <div class="answer-cell"><span class="num">41</span></div>
+        <div class="answer-cell"><span class="num">42</span></div>
+        <div class="answer-cell"><span class="num">43</span></div>
+        <div class="answer-cell"><span class="num">44</span></div>
+        <div class="answer-cell"><span class="num">45</span></div>
+        <div class="answer-cell"><span class="num">46</span></div>
+        <div class="answer-cell"><span class="num">47</span></div>
+        <div class="answer-cell"><span class="num">48</span></div>
+        <div class="answer-cell"><span class="num">49</span></div>
+        <div class="answer-cell"><span class="num">50</span></div>
+    </div>
+
+    <div style="margin-top: 40px; text-align: center; color: #aaa; font-size: 12px;">
+        —— 答题卡结束 ——
+    </div>
+
+</div>
+
+<!-- 打印按钮 -->
+<div class="no-print">
+    <button onclick="window.print()">🖨️ 打印 / 保存为PDF</button>
+</div>
+
+</body>
+</html>

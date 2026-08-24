@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>14. 整式的乘法与因式分解 - 知识点总结与练习题</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+            line-height: 1.8;
+            color: #333;
+        }
+        
+        .page {
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto 20px;
+            background: white;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            padding: 25mm 20mm;
+            position: relative;
+        }
+        
+        /* 页眉装饰 */
+        .header-bar {
+            height: 6px;
+            background: linear-gradient(90deg, #1a73e8, #4285f4, #34a853, #fbbc05);
+            border-radius: 3px;
+            margin-bottom: 15px;
+        }
+        
+        h1 {
+            text-align: center;
+            font-size: 28px;
+            font-weight: 700;
+            color: #1a237e;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #e0e0e0;
+            margin-bottom: 25px;
+            letter-spacing: 2px;
+        }
+        
+        h2 {
+            font-size: 20px;
+            font-weight: 700;
+            color: #1565c0;
+            margin-top: 25px;
+            margin-bottom: 12px;
+            padding-left: 12px;
+            border-left: 4px solid #1a73e8;
+            background: linear-gradient(to right, #e8f0fe, transparent);
+            padding-top: 6px;
+            padding-bottom: 6px;
+        }
+        
+        h3 {
+            font-size: 16px;
+            font-weight: 600;
+            color: #1976d2;
+            margin-top: 15px;
+            margin-bottom: 8px;
+        }
+        
+        .section {
+            margin-bottom: 20px;
+        }
+        
+        .rule-box {
+            background: #f8f9fa;
+            border: 1px solid #dadce0;
+            border-left: 4px solid #4285f4;
+            border-radius: 6px;
+            padding: 12px 16px;
+            margin: 10px 0;
+        }
+        
+        .rule-title {
+            font-weight: 600;
+            color: #1a73e8;
+            margin-bottom: 6px;
+        }
+        
+        .formula {
+            text-align: center;
+            font-size: 18px;
+            padding: 10px;
+            background: #fff8e1;
+            border-radius: 6px;
+            margin: 8px 0;
+            border: 1px dashed #ffb74d;
+        }
+        
+        ul {
+            padding-left: 24px;
+            margin: 8px 0;
+        }
+        
+        li {
+            margin-bottom: 6px;
+        }
+        
+        .note {
+            background: #e8f5e9;
+            border-left: 3px solid #4caf50;
+            padding: 8px 12px;
+            margin: 8px 0;
+            font-size: 14px;
+            color: #2e7d32;
+        }
+        
+        .variation-list {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 6px;
+            margin: 10px 0;
+        }
+        
+        .variation-item {
+            background: #f3e5f5;
+            padding: 6px 12px;
+            border-radius: 4px;
+            font-size: 14px;
+            border-left: 3px solid #9c27b0;
+        }
+        
+        /* 练习题部分 */
+        .exercise-section {
+            margin-top: 30px;
+        }
+        
+        .exercise-group {
+            margin-bottom: 25px;
+        }
+        
+        .group-title {
+            font-size: 17px;
+            font-weight: 600;
+            color: #d84315;
+            background: linear-gradient(to right, #fff3e0, transparent);
+            padding: 8px 12px;
+            border-radius: 6px;
+            margin-bottom: 12px;
+            border-left: 4px solid #ff9800;
+        }
+        
+        .exercise-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px 20px;
+        }
+        
+        .exercise-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px 12px;
+            background: #fafafa;
+            border-radius: 4px;
+            border: 1px solid #eee;
+            transition: background 0.2s;
+        }
+        
+        .exercise-item:hover {
+            background: #f0f7ff;
+        }
+        
+        .question {
+            font-weight: 400;
+            color: #333;
+        }
+        
+        .answer {
+            font-weight: 600;
+            color: #388e3c;
+            white-space: nowrap;
+            margin-left: 15px;
+        }
+        
+        .answers-section {
+            margin-top: 15px;
+            padding: 12px 16px;
+            background: #e8f5e9;
+            border-radius: 6px;
+            border: 1px solid #c8e6c9;
+        }
+        
+        .answers-title {
+            font-weight: 600;
+            color: #2e7d32;
+            margin-bottom: 8px;
+        }
+        
+        .answers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 4px 15px;
+            font-size: 14px;
+        }
+        
+        .answer-pair {
+            display: flex;
+            gap: 6px;
+        }
+        
+        .ans-num {
+            color: #666;
+            min-width: 30px;
+        }
+        
+        .ans-val {
+            color: #1b5e20;
+            font-weight: 500;
+        }
+        
+        /* 页脚 */
+        .footer {
+            position: absolute;
+            bottom: 15mm;
+            left: 20mm;
+            right: 20mm;
+            text-align: center;
+            font-size: 12px;
+            color: #999;
+            border-top: 1px solid #eee;
+            padding-top: 10px;
+        }
+        
+        /* 打印样式 */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .page {
+                box-shadow: none;
+                margin: 0;
+                page-break-after: always;
+            }
+            .page:last-child {
+                page-break-after: avoid;
+            }
+        }
+        
+        /* 数学公式样式 */
+        .math {
+            font-family: 'Cambria Math', 'STIX Two Math', serif;
+        }
+        
+        .indent {
+            padding-left: 1.5em;
+        }
+        
+        .bullet {
+            color: #1a73e8;
+            font-weight: bold;
+            margin-right: 6px;
+        }
+        
+        /* 知识点卡片 */
+        .knowledge-card {
+            background: #fff;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 15px;
+            margin: 12px 0;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        
+        .card-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        
+        .card-number {
+            background: #1a73e8;
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 14px;
+            margin-right: 10px;
+        }
+        
+        .card-title {
+            font-weight: 600;
+            color: #1a237e;
+            font-size: 16px;
+        }
+        
+        .step-list {
+            counter-reset: step-counter;
+            list-style: none;
+            padding-left: 0;
+        }
+        
+        .step-list li {
+            counter-increment: step-counter;
+            position: relative;
+            padding-left: 32px;
+            margin-bottom: 8px;
+        }
+        
+        .step-list li::before {
+            content: counter(step-counter);
+            position: absolute;
+            left: 0;
+            top: 2px;
+            background: #34a853;
+            color: white;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 600;
+        }
+        
+        /* 分隔线 */
+        .divider {
+            height: 1px;
+            background: linear-gradient(to right, transparent, #ddd, transparent);
+            margin: 20px 0;
+        }
+        
+        /* 综合题特殊样式 */
+        .comprehensive-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 8px;
+        }
+        
+        .highlight-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+        
+        .highlight-box h3 {
+            color: white;
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+
+<!-- 第一页：知识点 -->
+<div class="page">
+    <div class="header-bar"></div>
+    <h1>第十四章 整式的乘法与因式分解</h1>
+    
+    <div class="section">
+        <h2>14.1 整式的乘法</h2>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <div class="card-number">1</div>
+                <div class="card-title">同底数幂的乘法</div>
+            </div>
+            <div class="rule-box">
+                <div class="rule-title">法则：</div>
+                <div class="formula math">a<sup>m</sup> · a<sup>n</sup> = a<sup>m+n</sup>　（m, n 为正整数）</div>
+            </div>
+            <div class="rule-box">
+                <div class="rule-title">逆用：</div>
+                <div class="formula math">a<sup>m+n</sup> = a<sup>m</sup> · a<sup>n</sup></div>
+            </div>
+        </div>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <div class="card-number">2</div>
+                <div class="card-title">幂的乘方</div>
+            </div>
+            <div class="rule-box">
+                <div class="rule-title">法则：</div>
+                <div class="formula math">(a<sup>m</sup>)<sup>n</sup> = a<sup>mn</sup></div>
+            </div>
+            <div class="rule-box">
+                <div class="rule-title">逆用：</div>
+                <div class="formula math">a<sup>mn</sup> = (a<sup>m</sup>)<sup>n</sup></div>
+            </div>
+        </div>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <div class="card-number">3</div>
+                <div class="card-title">积的乘方</div>
+            </div>
+            <div class="rule-box">
+                <div class="rule-title">法则：</div>
+                <div class="formula math">(ab)<sup>n</sup> = a<sup>n</sup>b<sup>n</sup></div>
+            </div>
+            <div class="note">
+                <strong>推广：</strong><span class="math">(abc)<sup>n</sup> = a<sup>n</sup>b<sup>n</sup>c<sup>n</sup></span>
+            </div>
+        </div>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <div class="card-number">4</div>
+                <div class="card-title">单项式 × 单项式</div>
+            </div>
+            <ul>
+                <li><span class="bullet">•</span> 系数相乘</li>
+                <li><span class="bullet">•</span> 同底数幂分别相乘</li>
+                <li><span class="bullet">•</span> 只在一个单项式里含有的字母，连同指数一起作为积的一个因式</li>
+            </ul>
+        </div>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <div class="card-number">5</div>
+                <div class="card-title">单项式 × 多项式</div>
+            </div>
+            <div class="rule-box">
+                <div class="rule-title">法则（乘法分配律）：</div>
+                <div class="formula math">a(b + c) = ab + ac</div>
+            </div>
+        </div>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <div class="card-number">6</div>
+                <div class="card-title">多项式 × 多项式</div>
+            </div>
+            <div class="rule-box">
+                <div class="rule-title">法则：</div>
+                <div class="formula math">(a + b)(c + d) = ac + ad + bc + bd</div>
+            </div>
+        </div>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <div class="card-number">7</div>
+                <div class="card-title">整式除法</div>
+            </div>
+            <ul>
+                <li><strong>同底数幂相除：</strong><span class="math">a<sup>m</sup> ÷ a<sup>n</sup> = a<sup>m-n</sup>　(a ≠ 0, m > n)</span></li>
+                <li><strong>零指数幂：</strong><span class="math">a<sup>0</sup> = 1　(a ≠ 0)</span></li>
+                <li><strong>负整数指数幂：</strong><span class="math">a<sup>-p</sup> = 1/a<sup>p</sup>　(a ≠ 0, p 为正整数)</span></li>
+                <li><strong>单项式除以单项式：</strong>系数相除，同底数幂相除，只在被除式里的字母连同指数一起写在商中</li>
+                <li><strong>多项式除以单项式：</strong>先每一项除以单项式，再把结果相加</li>
+            </ul>
+        </div>
+    </div>
+    
+    <div class="footer">第 1 页 / 共 3 页</div>
+</div>
+
+<!-- 第二页：乘法公式 + 因式分解 -->
+<div class="page">
+    <div class="header-bar"></div>
+    <h1>第十四章 整式的乘法与因式分解</h1>
+    
+    <div class="section">
+        <h2>14.2 乘法公式</h2>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <div class="card-number">1</div>
+                <div class="card-title">平方差公式</div>
+            </div>
+            <div class="rule-box">
+                <div class="formula math">(a + b)(a - b) = a<sup>2</sup> - b<sup>2</sup></div>
+            </div>
+            <div class="note">
+                <strong>特征：</strong>左边是「两数和 × 两数差」，右边是「平方差」
+            </div>
+        </div>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <div class="card-number">2</div>
+                <div class="card-title">完全平方公式</div>
+            </div>
+            <div class="rule-box">
+                <div class="formula math">(a ± b)<sup>2</sup> = a<sup>2</sup> ± 2ab + b<sup>2</sup></div>
+            </div>
+            <div class="rule-title" style="margin-top: 12px;">常用变形：</div>
+            <div class="variation-list">
+                <div class="variation-item math">a<sup>2</sup> + b<sup>2</sup> = (a + b)<sup>2</sup> - 2ab</div>
+                <div class="variation-item math">a<sup>2</sup> + b<sup>2</sup> = (a - b)<sup>2</sup> + 2ab</div>
+                <div class="variation-item math">(a + b)<sup>2</sup> + (a - b)<sup>2</sup> = 2(a<sup>2</sup> + b<sup>2</sup>)</div>
+                <div class="variation-item math">(a + b)<sup>2</sup> - (a - b)<sup>2</sup> = 4ab</div>
+            </div>
+        </div>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <div class="card-number">3</div>
+                <div class="card-title">杨辉三角（阅读与思考）</div>
+            </div>
+            <p>反映 <span class="math">(a + b)<sup>n</sup></span> 展开式的系数规律，第 n 行对应 n 次二项式系数。</p>
+        </div>
+    </div>
+    
+    <div class="divider"></div>
+    
+    <div class="section">
+        <h2>14.3 因式分解</h2>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <div class="card-number">1</div>
+                <div class="card-title">概念</div>
+            </div>
+            <ul>
+                <li>把一个多项式化成<strong>几个整式乘积</strong>的形式，叫做因式分解（分解因式）。</li>
+                <li>因式分解与整式乘法互为<strong>逆运算</strong>。</li>
+            </ul>
+        </div>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <div class="card-number">2</div>
+                <div class="card-title">基本方法</div>
+            </div>
+            
+            <h3>① 提公因式法</h3>
+            <div class="formula math">ma + mb + mc = m(a + b + c)</div>
+            
+            <h3 style="margin-top: 15px;">② 公式法</h3>
+            <div class="indent">
+                <strong>平方差公式：</strong><span class="math">a<sup>2</sup> - b<sup>2</sup> = (a + b)(a - b)</span>
+            </div>
+            <div class="indent">
+                <strong>完全平方公式：</strong><span class="math">a<sup>2</sup> ± 2ab + b<sup>2</sup> = (a ± b)<sup>2</sup></span>
+            </div>
+            
+            <h3 style="margin-top: 15px;">③ 十字相乘法（阅读与思考重点）</h3>
+            <div class="formula math">x<sup>2</sup> + (p + q)x + pq = (x + p)(x + q)</div>
+        </div>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <div class="card-number">3</div>
+                <div class="card-title">一般分解步骤</div>
+            </div>
+            <ol class="step-list">
+                <li><strong>一提</strong>：提取公因式</li>
+                <li><strong>二套</strong>：套用公式 / 十字相乘</li>
+                <li><strong>三检查</strong>：是否分解到不能再分</li>
+            </ol>
+        </div>
+    </div>
+    
+    <div class="footer">第 2 页 / 共 3 页</div>
+</div>
+
+<!-- 第三页：练习题 -->
+<div class="page">
+    <div class="header-bar"></div>
+    <h1>第十四章 整式乘法与因式分解 · 50道填空题</h1>
+    
+    <div class="exercise-section">
+        
+        <!-- 幂的运算 -->
+        <div class="exercise-group">
+            <div class="group-title">【幂的运算】（1–10）</div>
+            <div class="exercise-grid">
+                <div class="exercise-item"><span class="question">1. a<sup>3</sup> · a<sup>5</sup> = _____</span><span class="answer">a<sup>8</sup></span></div>
+                <div class="exercise-item"><span class="question">2. (x<sup>2</sup>)<sup>4</sup> = _____</span><span class="answer">x<sup>8</sup></span></div>
+                <div class="exercise-item"><span class="question">3. (2xy)<sup>3</sup> = _____</span><span class="answer">8x<sup>3</sup>y<sup>3</sup></span></div>
+                <div class="exercise-item"><span class="question">4. a<sup>7</sup> ÷ a<sup>4</sup> = _____</span><span class="answer">a<sup>3</sup></span></div>
+                <div class="exercise-item"><span class="question">5. (-a)<sup>6</sup> ÷ (-a)<sup>2</sup> = _____</span><span class="answer">a<sup>4</sup></span></div>
+                <div class="exercise-item"><span class="question">6. x<sup>2</sup> · x<sup>3</sup> · x<sup>4</sup> = _____</span><span class="answer">x<sup>9</sup></span></div>
+                <div class="exercise-item"><span class="question">7. (3a<sup>2</sup>b)<sup>2</sup> = _____</span><span class="answer">9a<sup>4</sup>b<sup>2</sup></span></div>
+                <div class="exercise-item"><span class="question">8. (m<sup>3</sup>)<sup>2</sup> · m<sup>5</sup> = _____</span><span class="answer">m<sup>11</sup></span></div>
+                <div class="exercise-item"><span class="question">9. a<sup>0</sup> = _____ (a≠0)</span><span class="answer">1</span></div>
+                <div class="exercise-item"><span class="question">10. 2<sup>-3</sup> = _____</span><span class="answer">1/8</span></div>
+            </div>
+        </div>
+        
+        <!-- 整式乘法 -->
+        <div class="exercise-group">
+            <div class="group-title">【整式乘法】（11–22）</div>
+            <div class="exercise-grid">
+                <div class="exercise-item"><span class="question">11. 3x · 4x<sup>2</sup> = _____</span><span class="answer">12x<sup>3</sup></span></div>
+                <div class="exercise-item"><span class="question">12. -2a<sup>2</sup>b · 5ab<sup>3</sup> = _____</span><span class="answer">-10a<sup>3</sup>b<sup>4</sup></span></div>
+                <div class="exercise-item"><span class="question">13. 2x(3x - 5) = _____</span><span class="answer">6x<sup>2</sup> - 10x</span></div>
+                <div class="exercise-item"><span class="question">14. -3a(2a<sup>2</sup> - 4a + 1) = _____</span><span class="answer">-6a<sup>3</sup> + 12a<sup>2</sup> - 3a</span></div>
+                <div class="exercise-item"><span class="question">15. (x + 2)(x + 3) = _____</span><span class="answer">x<sup>2</sup> + 5x + 6</span></div>
+                <div class="exercise-item"><span class="question">16. (x - 4)(x + 5) = _____</span><span class="answer">x<sup>2</sup> + x - 20</span></div>
+                <div class="exercise-item"><span class="question">17. (2x + 1)(x - 3) = _____</span><span class="answer">2x<sup>2</sup> - 5x - 3</span></div>
+                <div class="exercise-item"><span class="question">18. (3a - 2)(3a + 2) = _____</span><span class="answer">9a<sup>2</sup> - 4</span></div>
+                <div class="exercise-item"><span class="question">19. (x + 5)<sup>2</sup> = _____</span><span class="answer">x<sup>2</sup> + 10x + 25</span></div>
+                <div class="exercise-item"><span class="question">20. (2y - 3)<sup>2</sup> = _____</span><span class="answer">4y<sup>2</sup> - 12y + 9</span></div>
+                <div class="exercise-item"><span class="question">21. (a + b)(a - b) - (a - b)<sup>2</sup> = _____</span><span class="answer">2ab - 2b<sup>2</sup></span></div>
+                <div class="exercise-item"><span class="question">22. (x + 2)(x - 2)(x<sup>2</sup> + 4) = _____</span><span class="answer">x<sup>4</sup> - 16</span></div>
+            </div>
+        </div>
+        
+        <!-- 因式分解·提公因式与公式法 -->
+        <div class="exercise-group">
+            <div class="group-title">【因式分解·提公因式与公式法】（23–35）</div>
+            <div class="exercise-grid">
+                <div class="exercise-item"><span class="question">23. 6x<sup>2</sup>y - 9xy<sup>2</sup> = _____</span><span class="answer">3xy(2x - 3y)</span></div>
+                <div class="exercise-item"><span class="question">24. 3a<sup>2</sup>b + 6ab<sup>2</sup> = _____</span><span class="answer">3ab(a + 2b)</span></div>
+                <div class="exercise-item"><span class="question">25. x<sup>2</sup> - 9 = _____</span><span class="answer">(x + 3)(x - 3)</span></div>
+                <div class="exercise-item"><span class="question">26. 4a<sup>2</sup> - 25 = _____</span><span class="answer">(2a + 5)(2a - 5)</span></div>
+                <div class="exercise-item"><span class="question">27. x<sup>2</sup> + 6x + 9 = _____</span><span class="answer">(x + 3)<sup>2</sup></span></div>
+                <div class="exercise-item"><span class="question">28. 4x<sup>2</sup> - 12x + 9 = _____</span><span class="answer">(2x - 3)<sup>2</sup></span></div>
+                <div class="exercise-item"><span class="question">29. a<sup>3</sup> - 4a = _____</span><span class="answer">a(a + 2)(a - 2)</span></div>
+                <div class="exercise-item"><span class="question">30. x<sup>3</sup>y - 2x<sup>2</sup>y + xy = _____</span><span class="answer">xy(x - 1)<sup>2</sup></span></div>
+                <div class="exercise-item"><span class="question">31. 16 - x<sup>4</sup> = _____</span><span class="answer">(2 - x<sup>2</sup>)(2 + x<sup>2</sup>)</span></div>
+                <div class="exercise-item"><span class="question">32. (a + b)<sup>2</sup> - 4(a + b) = _____</span><span class="answer">(a + b)(a + b - 4)</span></div>
+                <div class="exercise-item"><span class="question">33. 9(x + y)<sup>2</sup> - 1 = _____</span><span class="answer">(3x + 3y + 1)(3x + 3y - 1)</span></div>
+                <div class="exercise-item"><span class="question">34. x<sup>2</sup> - 8x + 16 = _____</span><span class="answer">(x - 4)<sup>2</sup></span></div>
+                <div class="exercise-item"><span class="question">35. a<sup>2</sup>b<sup>2</sup> - 2ab + 1 = _____</span><span class="answer">(ab - 1)<sup>2</sup></span></div>
+            </div>
+        </div>
+        
+    </div>
+    
+    <div class="footer">第 3 页 / 共 3 页</div>
+</div>
+
+<!-- 第四页：十字相乘 + 综合题 -->
+<div class="page">
+    <div class="header-bar"></div>
+    <h1>第十四章 整式乘法与因式分解 · 50道填空题（续）</h1>
+    
+    <div class="exercise-section">
+        
+        <!-- 十字相乘法 -->
+        <div class="exercise-group">
+            <div class="group-title">【十字相乘法 & 综合应用】（36–45）</div>
+            <div class="exercise-grid">
+                <div class="exercise-item"><span class="question">36. x<sup>2</sup> + 5x + 6 = _____</span><span class="answer">(x + 2)(x + 3)</span></div>
+                <div class="exercise-item"><span class="question">37. x<sup>2</sup> - 7x + 12 = _____</span><span class="answer">(x - 3)(x - 4)</span></div>
+                <div class="exercise-item"><span class="question">38. x<sup>2</sup> + x - 6 = _____</span><span class="answer">(x + 3)(x - 2)</span></div>
+                <div class="exercise-item"><span class="question">39. x<sup>2</sup> - 2x - 8 = _____</span><span class="answer">(x - 4)(x + 2)</span></div>
+                <div class="exercise-item"><span class="question">40. x<sup>2</sup> - 9x + 20 = _____</span><span class="answer">(x - 4)(x - 5)</span></div>
+                <div class="exercise-item"><span class="question">41. 2x<sup>2</sup> + 5x + 2 = _____</span><span class="answer">(2x + 1)(x + 2)</span></div>
+                <div class="exercise-item"><span class="question">42. 3x<sup>2</sup> - 7x + 2 = _____</span><span class="answer">(3x - 1)(x - 2)</span></div>
+                <div class="exercise-item"><span class="question">43. x<sup>2</sup> + 4x + 3 = _____</span><span class="answer">(x + 1)(x + 3)</span></div>
+                <div class="exercise-item"><span class="question">44. x<sup>2</sup> - 5x - 14 = _____</span><span class="answer">(x - 7)(x + 2)</span></div>
+                <div class="exercise-item"><span class="question">45. 6x<sup>2</sup> - 5x - 6 = _____</span><span class="answer">(2x - 3)(3x + 2)</span></div>
+            </div>
+        </div>
+        
+        <!-- 综合与提高 -->
+        <div class="exercise-group">
+            <div class="group-title">【综合与提高】（46–50）</div>
+            <div class="comprehensive-grid">
+                <div class="exercise-item"><span class="question">46. 若 x<sup>2</sup> + kx + 9 是完全平方式，则 k = _____</span><span class="answer">±6</span></div>
+                <div class="exercise-item"><span class="question">47. 若 x<sup>2</sup> - 2mx + 16 是完全平方式，则 m = _____</span><span class="answer">±4</span></div>
+                <div class="exercise-item"><span class="question">48. 已知 a + b = 5，ab = 6，则 a<sup>2</sup> + b<sup>2</sup> = _____</span><span class="answer">13</span></div>
+                <div class="exercise-item"><span class="question">49. 已知 x + 1/x = 3，则 x<sup>2</sup> + 1/x<sup>2</sup> = _____</span><span class="answer">7</span></div>
+                <div class="exercise-item"><span class="question">50. 若 a<sup>2</sup> - b<sup>2</sup> = 12，a + b = 4，则 a - b = _____</span><span class="answer">3</span></div>
+            </div>
+        </div>
+        
+        <div class="highlight-box">
+            <h3>💡 解题小贴士</h3>
+            <ul>
+                <li>完全平方式判断：常数项开平方后乘以2等于一次项系数的绝对值</li>
+                <li>已知 a+b 和 ab 求 a²+b²：利用变形公式 (a+b)²-2ab</li>
+                <li>已知 x+1/x 求 x²+1/x²：两边平方后移项即可</li>
+                <li>平方差公式逆用：a²-b²=(a+b)(a-b)，注意整体思想</li>
+            </ul>
+        </div>
+        
+    </div>
+    
+    <div class="footer">第 4 页 / 共 4 页</div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>7月23日课程总结</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #24324a; background: linear-gradient(135deg,#eef4ff 0%,#f8f5ff 55%,#edf9f5 100%); font-family: "Microsoft YaHei","PingFang SC",sans-serif; line-height: 1.72; }
+    .page { width: 960px; margin: 36px auto; padding: 52px 58px; background: rgba(255,255,255,.96); border: 1px solid #e3eaf5; border-radius: 24px; box-shadow: 0 18px 55px rgba(54,75,125,.14); }
+    header { padding-bottom: 26px; border-bottom: 2px solid #edf1f8; }
+    .tag { display: inline-block; padding: 5px 13px; color: #4d66c4; background: #eef1ff; border-radius: 999px; font-size: 14px; font-weight: 700; }
+    h1 { margin: 13px 0 5px; color: #1d2d50; font-size: 34px; letter-spacing: 1px; }
+    .subtitle { margin: 0; color: #75829a; font-size: 16px; }
+    .summary { margin: 28px 0; padding: 20px 24px; color: #344461; background: linear-gradient(110deg,#f3f6ff,#f2fbf8); border-left: 5px solid #667eea; border-radius: 12px; font-size: 17px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .card { padding: 23px 25px; background: #fff; border: 1px solid #e7ecf4; border-radius: 17px; box-shadow: 0 7px 20px rgba(65,83,125,.07); }
+    .card.full { grid-column: 1 / -1; }
+    h2 { margin: 0 0 13px; color: #334a88; font-size: 21px; }
+    h3 { margin: 14px 0 6px; color: #40547a; font-size: 17px; }
+    ul { margin: 0; padding-left: 22px; }
+    li { margin: 5px 0; }
+    code { padding: 2px 6px; color: #4b58a8; background: #f0f2ff; border-radius: 5px; font-family: Consolas,monospace; }
+    .flow { padding: 15px 18px; text-align: center; color: #315b55; background: #effaf7; border: 1px dashed #9ed4c8; border-radius: 10px; font-weight: 700; }
+    .results { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; margin-top: 10px; }
+    .result { padding: 14px; text-align: center; background: #f8f9fd; border: 1px solid #e7ebf4; border-radius: 11px; }
+    .result strong { display: block; color: #4054a5; font-size: 17px; }
+    .note { background: #fff9ef; border-color: #f2d8a8; }
+    .note h2 { color: #a36b22; }
+    footer { margin-top: 25px; text-align: center; color: #9aa4b6; font-size: 13px; }
+    @media (max-width: 980px) { .page { width: calc(100% - 24px); margin: 12px; padding: 30px 25px; } .grid,.results { grid-template-columns: 1fr; } .card.full { grid-column: auto; } }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <span class="tag">JAVA + VUE 实训</span>
+      <h1>7 月 23 日课程总结</h1>
+      <p class="subtitle">新增优化 · 密码重置 · 删除用户</p>
+    </header>
+
+    <section class="summary">
+      今天继续完善用户管理模块：优化新增用户的交互体验，动态加载职位对应的上级领导，并完成密码重置和删除用户功能。相关操作均经过前端、后端和数据库验证。
+    </section>
+
+    <div class="grid">
+      <section class="card full">
+        <h2>今日功能进度</h2>
+        <div class="results">
+          <div class="result"><strong>新增优化</strong>自动关闭弹窗<br>自动刷新列表</div>
+          <div class="result"><strong>密码重置</strong>定位当前用户<br>恢复初始密码</div>
+          <div class="result"><strong>删除用户</strong>确认后删除<br>同步刷新数据</div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>新增弹窗优化</h2>
+        <ul>
+          <li>点击取消按钮时，先弹出关闭确认。</li>
+          <li>误点弹窗外部时，也会询问是否关闭。</li>
+          <li>未确认时保留弹窗和已填写的数据。</li>
+          <li>保存成功后直接关闭弹窗，不再重复询问。</li>
+          <li>关闭后清空表单，避免下次打开仍显示旧数据。</li>
+          <li>自动重新加载用户列表，新数据立即出现。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>动态上级领导</h2>
+        <ul>
+          <li>职位和领导选项不应全部写死在页面中。</li>
+          <li>选择不同职位时，向后端查询符合级别的领导列表。</li>
+          <li>员工只能选择相应级别的经理作为上级。</li>
+          <li>使用已有用户查询接口，通过级别条件筛选数据。</li>
+          <li>职位变化时清空原领导 ID 和候选列表，避免残留错误选择。</li>
+        </ul>
+      </section>
+
+      <section class="card full">
+        <h2>密码重置完整流程</h2>
+        <div class="flow">点击密码重置 → 获取当前行用户 ID → Axios POST → Controller 接收 → Service 处理 → Mapper 更新 → 返回结果</div>
+        <ul style="margin-top:12px">
+          <li>通过表格当前行对象取得用户 ID，确保修改的是被点击的用户。</li>
+          <li>密码属于敏感数据，课堂使用 POST 请求完成重置。</li>
+          <li>前端先测试 ID 是否正确传递，再继续后端业务实现。</li>
+          <li>重置后将密码恢复为系统规定的初始值，并更新修改时间。</li>
+          <li>真实项目可使用手机号后几位等方式生成个人初始密码。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>复用更新 SQL</h2>
+        <ul>
+          <li>更新语句不仅服务于密码重置，也为后续编辑用户复用。</li>
+          <li>使用动态判断，只更新当前有值的字段。</li>
+          <li>密码有值时更新密码，其他字段有值时更新对应信息。</li>
+          <li>统一更新修改时间。</li>
+          <li>避免为密码、状态和编辑功能分别写大量重复 SQL。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>密码重置测试</h2>
+        <ul>
+          <li>先在测试类中单独验证 Mapper 更新语句。</li>
+          <li>修正动态 SQL 中不正确的字段判断后测试成功。</li>
+          <li>再进行页面联调，成功提示“密码重置成功”。</li>
+          <li>回到数据库查询，确认密码确实恢复为初始值。</li>
+          <li>最高级领导的密码重置入口被禁用，避免误操作。</li>
+        </ul>
+      </section>
+
+      <section class="card full">
+        <h2>删除用户完整流程</h2>
+        <div class="flow">点击删除 → 获取当前用户 ID → 二次确认 → Axios DELETE → Controller → Service → Mapper → DELETE SQL → 刷新列表</div>
+        <ul style="margin-top:12px">
+          <li>删除前弹出“确定要删除当前用户吗”的确认框。</li>
+          <li>确认信息中显示当前用户编号，帮助核对目标。</li>
+          <li>取消操作时不发送删除请求。</li>
+          <li>删除成功后显示提示并重新加载用户列表。</li>
+          <li>最高级领导的删除入口同样被禁用。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>PathVariable 要点</h2>
+        <ul>
+          <li>前端把用户 ID 放在请求路径中传给后端。</li>
+          <li>后端使用路径变量注解接收该 ID。</li>
+          <li>路径中的参数名与方法参数名一致时可直接绑定。</li>
+          <li>名称不一致时，需要在注解中明确指定路径参数名。</li>
+          <li>否则可能出现参数无法绑定及 500 错误。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>删除后端实现</h2>
+        <ul>
+          <li>Controller 接收用户 ID 并调用业务层。</li>
+          <li>Service 直接调用 Mapper 的删除方法。</li>
+          <li>删除只需要 ID 条件，无需传递完整 User 对象。</li>
+          <li>SQL 为按 ID 执行 <code>DELETE FROM user</code>。</li>
+          <li>页面和数据库均确认目标用户已被真正删除。</li>
+        </ul>
+      </section>
+
+      <section class="card full note">
+        <h2>下一步与课堂要求</h2>
+        <ul>
+          <li>用户管理仍有编辑用户、状态修改等功能可以继续完成。</li>
+          <li>每写完一个小节点都应立即测试，不要把错误累积到最后。</li>
+          <li>课堂任务完成后，继续推进第一次平时作业或学校实践项目。</li>
+          <li>出现问题时先检查单词、注解位置、路径和上一阶段测试结果。</li>
+        </ul>
+      </section>
+    </div>
+
+    <footer>课程日期：2026 年 7 月 23 日</footer>
+  </main>
+</body>
+</html>

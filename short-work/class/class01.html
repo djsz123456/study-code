@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>课堂总结 (压缩版)</title>
+    <style>
+        :root {
+            --bg-color: #0d1117;
+            --card-bg: #161b22;
+            --border-color: #30363d;
+            --text-primary: #c9d1d9;
+            --text-secondary: #8b949e;
+            --accent-blue: #58a6ff;
+            --accent-green: #3fb950;
+            --accent-purple: #bc8cff;
+            --accent-orange: #ffa657;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            line-height: 1.6;
+            padding: 40px 20px;
+            /* 添加微妙的背景网格纹理增强科技感 */
+            background-image: 
+                radial-gradient(circle at 1px 1px, rgba(255,255,255,0.05) 1px, transparent 0);
+            background-size: 20px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            /* 渐变标题效果 */
+            background: linear-gradient(135deg, var(--accent-blue), var(--accent-purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .subtitle {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+        }
+
+        .section {
+            margin-bottom: 35px;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid var(--border-color);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        h2::before {
+            content: '';
+            display: inline-block;
+            width: 4px;
+            height: 1em;
+            background: var(--accent-blue);
+            border-radius: 2px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            padding: 20px 25px;
+            margin-bottom: 15px;
+            box-shadow: var(--shadow);
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+            border-color: var(--accent-blue);
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 10px;
+            color: var(--text-primary);
+        }
+
+        li::before {
+            content: '•';
+            color: var(--accent-blue);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+            top: 0;
+        }
+
+        /* 代码高亮样式 */
+        code {
+            background: rgba(88, 166, 255, 0.1);
+            color: var(--accent-blue);
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
+            font-size: 0.95em;
+            border: 1px solid rgba(88, 166, 255, 0.2);
+        }
+
+        .highlight-green { color: var(--accent-green); }
+        .highlight-orange { color: var(--accent-orange); }
+        .highlight-purple { color: var(--accent-purple); }
+
+        /* 嵌套列表缩进 */
+        ol {
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+
+        ol li {
+            margin-bottom: 8px;
+            padding-left: 0;
+        }
+
+        ol li::before {
+            content: '';
+            display: none;
+        }
+
+        /* 响应式设计 */
+        @media (max-width: 600px) {
+            h1 { font-size: 1.8rem; }
+            h2 { font-size: 1.2rem; }
+            .card { padding: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>课堂总结（压缩版）</h1>
+        <p class="subtitle">高效记录 · 环境搭建 · 前后端分离开发
+    </header>
+
+    <!-- 上午部分 -->
+    <section class="section">
+        <h2>上午</h2>
+        <div class="card">
+            <ul>
+                <li><strong>JDK:</strong> 推荐 <code class="highlight-orange">17</code>（课上统一）；<code>21</code> 可用但防兼容；<code>25</code> 太新不推荐</li>
+                <li>配环境变量，<code class="highlight-green">java -version</code> 确认 <code>17</code>；历史版本下载（如 <code>17.0.x</code>）</li>
+                <li><strong>MySQL:</strong> 建议 <code class="highlight-orange">8.0</code>；<code>5.7</code> 能用；换版本要卸干净</li>
+                <li>签退、11 点再下线；下午预告做前端环境</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- 下午部分 -->
+    <section class="section">
+        <h2>下午</h2>
+        <div class="card">
+            <ul>
+                <li><strong>QQ 群备注：</strong>学号 + 专业 + 姓名（以群公告为准），防诈，不改可能踢</li>
+                
+                <li><strong>前端三件套：</strong>
+                    <ol>
+                        <li><strong>Node.js</strong>（<code class="highlight-orange">20</code> 或 <code class="highlight-orange">22</code>）<code>→ node -v</code></li>
+                        <li><strong>npm</strong>（内置）<code>→ npm -v</code> + 国内镜像</li>
+                        <li><strong>Vue CLI</strong><code>→ vue -V</code>（大写 V，约 <code class="highlight-orange">5.0.x</code>）</li>
+                    </ol>
+                </li>
+                
+                <li><strong>类比理解：</strong><code>npm ≈ Maven</code>；<code>Vue 脚手架 ≈ Spring Boot 脚手架</code></li>
+                <li>前后端分离 <code class="highlight-orange">≠</code> 必须两套 IDE；课上统一用 <strong>IDEA 旗舰版</strong></li>
+                <li><strong>Maven:</strong> 下载 <code>bin</code> 包 <code>→</code> 替换老师 <code>settings.xml</code> <code>→</code> 改本地仓库路径 <code>→</code> 看阿里云镜像</li>
+                <li><strong>关键：</strong><code>File → New Projects Setup → Settings for New Projects → Maven</code>（三项路径）</li>
+                <li><strong>明天：</strong>分别搭前端工程、后端工程</li>
+            </ul>
+        </div>
+    </section>
+</div>
+
+</body>
+</html>

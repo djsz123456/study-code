@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="初高中数理化知识点导航——系统梳理初中、高中数学、物理、化学核心知识点，助力家教教学">
+    <title>初高中数理化知识点导航</title>
+    <style>
+        /* ============================================================
+           央视教育频道风格 · 初高中数理化知识点导航
+           配色: 央视蓝 #007BFF / 浅灰 #F5F7FA / 白色 #FFFFFF
+           字体: 微软雅黑 / 思源黑体
+           设计理念: 简洁大气、专业可信、层级分明
+           ============================================================ */
+
+        /* ---------- Reset & Base ---------- */
+        *, *::before, *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --cctv-blue:       #007BFF;
+            --cctv-blue-dark:  #0056CC;
+            --cctv-blue-light: #E8F2FF;
+            --bg-light:        #F5F7FA;
+            --card-bg:         #FFFFFF;
+            --text-primary:    #1A1A2E;
+            --text-secondary:  #5A5A72;
+            --text-muted:      #8E8EA0;
+            --border:          #E4E7ED;
+            --shadow-sm:       0 2px 8px rgba(0,0,0,0.06);
+            --shadow-md:       0 6px 20px rgba(0,0,0,0.10);
+            --shadow-lg:       0 12px 32px rgba(0,0,0,0.14);
+            --radius:          10px;
+            --radius-sm:       6px;
+            --transition:      0.28s cubic-bezier(0.4, 0, 0.2, 1);
+            /* 学科色 */
+            --math-color:      #007BFF;
+            --physics-color:   #00A870;
+            --chemistry-color: #E67E22;
+            --general-color:   #6C5CE7;
+        }
+
+        html {
+            font-size: 16px;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: "Microsoft YaHei", "PingFang SC", "Source Han Sans CN",
+                         "Noto Sans SC", "Helvetica Neue", Arial, sans-serif;
+            background: var(--bg-light);
+            color: var(--text-primary);
+            line-height: 1.7;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        /* ---------- Header 头部 ---------- */
+        .header {
+            background: linear-gradient(135deg, #0056CC 0%, #007BFF 40%, #1E90FF 100%);
+            position: relative;
+            overflow: hidden;
+            padding: 48px 20px 44px;
+            text-align: center;
+            color: #fff;
+        }
+
+        /* 头部几何装饰（央视风格常有的淡色几何图形叠加） */
+        .header::before {
+            content: "";
+            position: absolute;
+            top: -60px;
+            right: -40px;
+            width: 260px;
+            height: 260px;
+            border: 2px solid rgba(255,255,255,0.10);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        .header::after {
+            content: "";
+            position: absolute;
+            bottom: -50px;
+            left: -30px;
+            width: 180px;
+            height: 180px;
+            border: 2px solid rgba(255,255,255,0.08);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .header-inner {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .header-icon {
+            font-size: 42px;
+            margin-bottom: 10px;
+            display: block;
+            opacity: 0.90;
+        }
+
+        .header h1 {
+            font-size: 2.2rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+        }
+
+        .header .subtitle {
+            font-size: 1.05rem;
+            font-weight: 400;
+            opacity: 0.85;
+            letter-spacing: 1px;
+        }
+
+        /* 统计条 */
+        .stats-bar {
+            display: flex;
+            justify-content: center;
+            gap: 36px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+        .stats-item {
+            text-align: center;
+        }
+        .stats-item .num {
+            font-size: 1.6rem;
+            font-weight: 700;
+            display: block;
+            line-height: 1.2;
+        }
+        .stats-item .label {
+            font-size: 0.82rem;
+            opacity: 0.70;
+            letter-spacing: 1px;
+        }
+
+        /* ---------- Main Content 主体 ---------- */
+        .main {
+            flex: 1;
+            max-width: 1120px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 36px 20px 60px;
+        }
+
+        /* 区域标题 */
+        .section-title {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 28px;
+        }
+        .section-title .line {
+            flex: 1;
+            height: 1px;
+            background: var(--border);
+        }
+        .section-title h2 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            white-space: nowrap;
+            letter-spacing: 1px;
+        }
+        .section-title h2::before {
+            content: "▎";
+            color: var(--cctv-blue);
+            margin-right: 8px;
+            font-size: 1.1em;
+        }
+
+        /* ---------- 卡片网格 ---------- */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 22px;
+        }
+
+        /* 单张卡片 */
+        .card {
+            background: var(--card-bg);
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--border);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: transform var(--transition),
+                        box-shadow var(--transition),
+                        border-color var(--transition);
+            cursor: pointer;
+            text-decoration: none;
+            color: inherit;
+            position: relative;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+            border-color: var(--cctv-blue-light);
+        }
+        .card:active {
+            transform: translateY(-2px);
+        }
+
+        /* 卡片左侧色条（学科标识） */
+        .card::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 5px;
+            transition: width var(--transition);
+        }
+        .card[data-subject="math"]::before    { background: var(--math-color); }
+        .card[data-subject="physics"]::before { background: var(--physics-color); }
+        .card[data-subject="chemistry"]::before { background: var(--chemistry-color); }
+        .card[data-subject="general"]::before  { background: var(--general-color); }
+        .card:hover::before { width: 7px; }
+
+        /* 卡片内容区 */
+        .card-body {
+            padding: 22px 22px 16px 28px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-title {
+            font-size: 1.08rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 6px;
+            line-height: 1.4;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .card-desc {
+            font-size: 0.88rem;
+            color: var(--text-secondary);
+            line-height: 1.55;
+            flex: 1;
+            margin-bottom: 14px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        /* 卡片底部元信息 */
+        .card-meta {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            font-size: 0.80rem;
+            color: var(--text-muted);
+            padding-top: 10px;
+            border-top: 1px solid var(--border);
+            flex-wrap: wrap;
+        }
+        .card-meta .date {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .card-meta .date-icon {
+            font-size: 0.9em;
+        }
+
+        /* 标签 */
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 3px;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 0.76rem;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            white-space: nowrap;
+        }
+        .badge-math {
+            background: #E8F2FF;
+            color: var(--math-color);
+        }
+        .badge-physics {
+            background: #E6FAF2;
+            color: var(--physics-color);
+        }
+        .badge-chemistry {
+            background: #FEF3E8;
+            color: var(--chemistry-color);
+        }
+        .badge-general {
+            background: #F0EDFF;
+            color: var(--general-color);
+        }
+        .badge-format {
+            background: #F0F0F5;
+            color: #777;
+        }
+
+        /* ---------- 空状态 ---------- */
+        .empty-state {
+            text-align: center;
+            padding: 60px 20px;
+            color: var(--text-muted);
+        }
+        .empty-state .empty-icon {
+            font-size: 3rem;
+            display: block;
+            margin-bottom: 12px;
+        }
+        .empty-state p {
+            font-size: 0.95rem;
+        }
+
+        /* ---------- Footer 底部 ---------- */
+        .footer {
+            background: #E9ECF2;
+            text-align: center;
+            padding: 24px 20px;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            letter-spacing: 0.5px;
+            border-top: 1px solid var(--border);
+        }
+        .footer .divider {
+            display: inline-block;
+            margin: 0 8px;
+            color: #ccc;
+        }
+
+        /* ---------- 响应式适配 ---------- */
+        /* 平板 (768px ~ 1024px) */
+        @media (max-width: 1024px) {
+            .card-grid {
+                grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+                gap: 18px;
+            }
+            .header h1 {
+                font-size: 1.9rem;
+            }
+        }
+
+        /* 手机 (< 768px) */
+        @media (max-width: 768px) {
+            .header {
+                padding: 36px 16px 32px;
+            }
+            .header h1 {
+                font-size: 1.5rem;
+                letter-spacing: 1px;
+            }
+            .header .subtitle {
+                font-size: 0.92rem;
+            }
+            .header-icon {
+                font-size: 32px;
+            }
+            .stats-bar {
+                gap: 20px;
+            }
+            .stats-item .num {
+                font-size: 1.3rem;
+            }
+
+            .main {
+                padding: 24px 14px 48px;
+            }
+            .card-grid {
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+            .card-body {
+                padding: 18px 16px 14px 22px;
+            }
+            .section-title h2 {
+                font-size: 1.1rem;
+            }
+        }
+
+        /* 小屏手机 */
+        @media (max-width: 420px) {
+            .header h1 {
+                font-size: 1.3rem;
+            }
+            .header .subtitle {
+                font-size: 0.82rem;
+            }
+            .stats-bar {
+                gap: 14px;
+            }
+            .stats-item .num {
+                font-size: 1.1rem;
+            }
+            .stats-item .label {
+                font-size: 0.72rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ========== 头部 ========== -->
+    <header class="header">
+        <div class="header-inner">
+            <span class="header-icon" aria-hidden="true">📘</span>
+            <h1>初高中数理化知识点导航</h1>
+            <p class="subtitle">助力家教教学 · 系统梳理知识</p>
+
+            <!-- 统计栏——动态渲染 -->
+            <div class="stats-bar" id="statsBar">
+                <div class="stats-item">
+                    <span class="num" id="statTotal">--</span>
+                    <span class="label">知识点文件</span>
+                </div>
+                <div class="stats-item">
+                    <span class="num" id="statMath">--</span>
+                    <span class="label">数学</span>
+                </div>
+                <div class="stats-item">
+                    <span class="num" id="statPhysics">--</span>
+                    <span class="label">物理</span>
+                </div>
+                <div class="stats-item">
+                    <span class="num" id="statChemistry">--</span>
+                    <span class="label">化学</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========== 主体 ========== -->
+    <main class="main">
+        <div class="section-title">
+            <h2>知识点索引</h2>
+            <span class="line"></span>
+        </div>
+
+        <!-- 卡片容器（JS 动态填充） -->
+        <div class="card-grid" id="cardGrid">
+            <!-- 加载前占位 -->
+            <div class="empty-state">
+                <span class="empty-icon">📂</span>
+                <p>加载中…</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- ========== 底部 ========== -->
+    <footer class="footer">
+        持续更新 <span class="divider">·</span> 服务初高中家教教学
+        <br>
+        <span style="font-size:0.78rem;">全国大学生数学竞赛 · 家教备课资源</span>
+    </footer>
+
+    <!-- ============================================================
+         知识点文件列表（纯静态配置）
+         新增文件：只需在下方 files 数组中添加一个对象即可，
+         卡片会自动渲染到页面上，无需修改 HTML 结构。
+
+         字段说明：
+           name    - HTML 文件名（相对路径）
+           title   - 知识点标题（卡片主标题）
+           subject - 学科: "math" | "physics" | "chemistry" | "general"
+           date    - 修改/发布日期 (YYYY-MM-DD)
+           desc    - 简要描述（1~2 句）
+         ============================================================ -->
+    <script>
+    (function() {
+        /* ---- 文件数据 ---- */
+        var files = [
+            {
+                name: "math/math-01.html",
+                title: "七年级上册 · 有理数知识梳理与难题总结",
+                subject: "math",
+                date: "2026-07-15",
+                desc: "涵盖有理数概念、运算规则、绝对值、数轴表示及典型难题解析。"
+            },
+            {
+                name: "math/more-math-study.html",
+                title: "人教版初中数学知识点超详细梳理（七～九年级）",
+                subject: "math",
+                date: "2026-07-15",
+                desc: "覆盖七至九年级全部核心章节，知识点体系化、结构化梳理。"
+            },
+            {
+                name: "math/math-02.html",
+                title: "七年级上册  · 整式的加减",
+                subject: "math",
+                date: "2026-07-15",
+                desc: "涵盖整式的加减有关的概念、难题题型。"
+            },
+            {
+                name: "math/math-03.html",
+                title: "七年级上册  · 一元一次方程",
+                subject: "math",
+                date: "2026-07-15",
+                desc: "涵盖一元一次方程的解法、应用题等。"
+            },
+            {
+                name: "math/math-04.html",
+                title: "七年级上册  · 几何图形初步",
+                subject: "math",
+                date: "2026-07-15",
+                desc: "涵盖几何图形的概念、难题题型。"
+            },
+            {
+                name: "math/math-05.html",
+                title: "七年级下册  · 相交线与平行线",
+                subject: "math",
+                date: "2026-07-17",
+                desc: "涵盖相交线与平行线的概念、题型。"
+            },
+            {
+                name: "math/math-06.html",
+                title: "七年级下册  · 实数",
+                subject: "math",
+                date: "2026-07-17",
+                desc: "涵盖实数的解法、应用题等。"
+            },
+            {
+                name: "math/math-07.html",
+                title: "七年级下册  · 平面直角坐标系",
+                subject: "math",
+                date: "2026-07-17",
+                desc: "涵盖平面直角坐标系的知识、应用题等。"
+            },
+            {
+                name: "math/math-08.html",
+                title: "七年级下册  · 二元一次方程组",
+                subject: "math",
+                date: "2026-07-17",
+                desc: "涵盖二元一次方程组的解法、应用题等。"
+            },
+            {
+                name: "math/math-09.html",
+                title: "七年级下册  · 不等式与不等式组",
+                subject: "math",
+                date: "2026-07-17",
+                desc: "涵盖不等式与不等式组的解法、应用题等。"
+            },
+            {
+                name: "math/math-10.html",
+                title: "七年级下册  · 数据的收集、整理与描述",
+                subject: "math",
+                date: "2026-07-17",
+                desc: "涵盖数据的收集、整理与描述的知识、应用题等。"
+            },
+            {
+                name: "math/truliy-math-study.html",
+                title: "七年级下册  · 总的知识梳理",
+                subject: "math",
+                date: "2026-07-17",
+                desc: "涵盖七年级下册数学所有章节的知识。"
+            },
+            {
+                name: "math/math-11.html",
+                title: "八年级上册  · 三角形",
+                subject: "math",
+                date: "2026-07-18",
+                desc: "涵盖三角形的概念以及题型。"
+            },
+            {
+                name: "math/math-12.html",
+                title: "八年级上册  · 全等三角形",
+                subject: "math",
+                date: "2026-07-18",
+                desc: "涵盖全等三角形的概念以及题型。"
+            },
+            {
+                name: "math/math-13.html",
+                title: "八年级上册  · 轴对称",
+                subject: "math",
+                date: "2026-07-18",
+                desc: "涵盖轴对称的概念以及题型。"
+            },
+            {
+                name: "math/math-14.html",
+                title: "八年级上册  · 整式的乘法与因式分解",
+                subject: "math",
+                date: "2026-07-18",
+                desc: "涵盖整式的乘法与因式分解的概念以及题型。"
+            },
+            {
+                name: "math/math-15.html",
+                title: "八年级上册  · 分式",
+                subject: "math",
+                date: "2026-07-26",
+                desc: "涵盖分式的概念以及题型。"
+            },
+            {
+                name: "math/math-21.html",
+                title: "八年级下册  · 二次根式",
+                subject: "math",
+                date: "2026-07-26",
+                desc: "涵盖二次根式的概念。"
+            },
+            {
+                name: "math/math-22.html",
+                title: "八年级下册  · 二次根式",
+                subject: "math",
+                date: "2026-07-26",
+                desc: "涵盖二次根式的应用题等。"
+            },
+            {
+                name: "math/math-23.html",
+                title: "八年级下册  · 勾股定理",
+                subject: "math",
+                date: "2026-07-26",
+                desc: "涵盖勾股定理的解法。"
+            },
+            {
+                name: "math/math-24.html",
+                title: "八年级下册  · 勾股定理",
+                subject: "math",
+                date: "2026-07-26",
+                desc: "涵盖勾股定理的应用题等。"
+            },
+            {
+                name: "math/math-25.html",
+                title: "八年级下册  · 平行四边形 & 一次函数",
+                subject: "math",
+                date: "2026-07-26",
+                desc: "涵盖平行四边形 & 一次函数的知识。"
+            },
+            {
+                name: "math/math-26.html",
+                title: "八年级下册  · 平行四边形 & 一次函数",
+                subject: "math",
+                date: "2026-07-26",
+                desc: "涵盖平行四边形 & 一次函数的应用题等。"
+           },
+            {
+                name: "physics/physics-01.html",
+                title: "八年级上册  · 机械运动",
+                subject: "physics",
+                date: "2026-07-26",
+                desc: "涵盖机械运动的概念以及题型。"
+            },
+            {
+                name: "physics/physics-02.html",
+                title: "八年级上册  · 声现象",
+                subject: "physics",
+                date: "2026-07-26",
+                desc: "涵盖声现象的概念以及题型。"
+            },
+            {
+                name: "physics/physics-03.html",
+                title: "八年级上册  · 物态变化",
+                subject: "physics",
+                date: "2026-07-26",
+                desc: "涵盖物质变化的概念以及题型。"
+            },
+            {
+                name: "physics/physics-04.html",
+                title: "八年级上册  · 光",
+                subject: "physics",
+                date: "2026-07-26",
+                desc: "涵盖光的概念以及题型。"
+            },
+            {
+                name: "physics/physics-05.html",
+                title: "八年级上册  · 透镜及其运用",
+                subject: "physics",
+                date: "2026-07-26",
+                desc: "涵盖透镜及其运用的概念。"
+            },
+            {
+                name: "physics/physics-06.html",
+                title: "八年级上册  · 质量与密度",
+                subject: "physics",
+                date: "2026-07-26",
+                desc: "涵盖质量与密度的概念以及题型。"
+            },
+            {
+                name: "math/math-16.html",
+                title: "高二必修二  · 平面向量及其应用",
+                subject: "math",
+                date: "2026-07-26",
+                desc: "涵盖平面向量及其应用的概念。"
+            },
+            {
+                name: "math/math-17.html",
+                title: "高二必修二  · 复数",
+                subject: "math",
+                date: "2026-07-26",
+                desc: "涵盖复数的概念。"
+            },
+            {
+                name: "math/math-18.html",
+                title: "高二必修二  · 立体几何初步",
+                subject: "math",
+                date: "2026-07-26",
+                desc: "涵盖立体几何初步的概念。"
+            },
+            {
+                name: "math/math-19.html",
+                title: "高二必修二  · 统计",
+                subject: "math",
+                date: "2026-07-26",
+                desc: "涵盖统计的概念。"
+            },
+            {
+                name: "math/math-20.html",
+                title: "高二必修二  · 概率",
+                subject: "math",
+                date: "2026-07-26",
+                desc: "涵盖概率的概念。"
+            },
+            {
+                name: "math/math-27.html",
+                title: "高二必修二  · 概率拔高填空题50道",
+                subject: "math",
+                date: "2026-07-26",
+                desc: "涵盖概率拔高填空题50道。"
+            },
+            {
+                name: "middle/math-eight-practice.html",
+                title: "八年级上下册练习（200题）",
+                subject: "math",
+                date: "2026-07-26",
+                desc: "涵盖八年级上下册的练习题"
+            },
+            {
+                name: "middle/math-high-two-practice.html",
+                title: "高二必修二数学练习（200题）",
+                subject: "math",
+                date: "2026-07-26",
+                desc: "涵盖高二必修二数学的练习题"
+            },
+            {
+                name: "middle/physics-eight-practice.html",
+                title: "八年级上下册练习（200题）",
+                subject: "physics",
+                date: "2026-07-26",
+                desc: "涵盖八年级上下册的练习题"
+            },
+            {
+                name: "math/math-28.html",
+                title: "二次函数三式（交点式专题)",
+                subject: "math",
+                date: "2026-08-16",
+                desc: "涵盖二次函数的题型"
+            },
+            {
+                name: "math/math-29-nine-middle-student.html",
+                title: "九年级上册数学知识点汇总",
+                subject: "math",
+                date: "2026-08-19",
+                desc: "涵盖九年级上册主要知识点汇总"
+            }
+            
+        ];
+
+        /* ---- 学科元信息 ---- */
+        var subjectMeta = {
+            math:      { label: "数学", badgeClass: "badge-math",    color: "#007BFF" },
+            physics:   { label: "物理", badgeClass: "badge-physics", color: "#00A870" },
+            chemistry: { label: "化学", badgeClass: "badge-chemistry", color: "#E67E22" },
+            general:   { label: "综合", badgeClass: "badge-general",  color: "#6C5CE7" }
+        };
+
+        /* ---- 渲染卡片 ---- */
+        function renderCards() {
+            var grid = document.getElementById("cardGrid");
+            if (!grid) return;
+
+            if (files.length === 0) {
+                grid.innerHTML =
+                    '<div class="empty-state">' +
+                    '<span class="empty-icon">📭</span>' +
+                    '<p>暂无知识点文件，请将 HTML 文件放入目录后刷新页面。</p>' +
+                    '</div>';
+                updateStats();
+                return;
+            }
+
+            var html = "";
+            for (var i = 0; i < files.length; i++) {
+                var f   = files[i];
+                var meta = subjectMeta[f.subject] || subjectMeta.general;
+                html +=
+                    '<a href="' + escapeHTML(f.name) + '" class="card" data-subject="' + escapeHTML(f.subject) + '" title="打开 ' + escapeHTML(f.title) + '">' +
+                    '  <div class="card-body">' +
+                    '    <div class="card-title">' + escapeHTML(f.title) + '</div>' +
+                    '    <div class="card-desc">'  + escapeHTML(f.desc)  + '</div>' +
+                    '    <div class="card-meta">' +
+                    '      <span class="date">' +
+                    '        <span class="date-icon">&#128197;</span>' +
+                    '        ' + escapeHTML(f.date) +
+                    '      </span>' +
+                    '      <span class="badge ' + meta.badgeClass + '">' + meta.label + '</span>' +
+                    '      <span class="badge badge-format">HTML</span>' +
+                    '    </div>' +
+                    '  </div>' +
+                    '</a>';
+            }
+            grid.innerHTML = html;
+            updateStats();
+        }
+
+        /* ---- 更新统计数字 ---- */
+        function updateStats() {
+            var total     = files.length;
+            var mathCount = 0, physCount = 0, chemCount = 0;
+            for (var i = 0; i < files.length; i++) {
+                var s = files[i].subject;
+                if (s === "math")      mathCount++;
+                if (s === "physics")   physCount++;
+                if (s === "chemistry") chemCount++;
+            }
+
+            var elTotal  = document.getElementById("statTotal");
+            var elMath   = document.getElementById("statMath");
+            var elPhys   = document.getElementById("statPhysics");
+            var elChem   = document.getElementById("statChemistry");
+
+            if (elTotal) elTotal.textContent = total;
+            if (elMath)  elMath.textContent  = mathCount;
+            if (elPhys)  elPhys.textContent  = physCount;
+            if (elChem)  elChem.textContent  = chemCount;
+        }
+
+        /* ---- 安全转义（防止 XSS） ---- */
+        function escapeHTML(str) {
+            var div = document.createElement("div");
+            div.appendChild(document.createTextNode(str));
+            return div.innerHTML;
+        }
+
+        /* ---- 启动渲染 ---- */
+        if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", renderCards);
+        } else {
+            renderCards();
+        }
+    })();
+    </script>
+
+</body>
+</html>

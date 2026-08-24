@@ -1,0 +1,1354 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>八年级上册物理第三章《物态变化》知识点总结+练习题</title>
+    <style>
+        @page {
+            margin: 2.5cm;
+            size: A4;
+        }
+        
+        * {
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", "SimSun", sans-serif;
+            line-height: 1.8;
+            color: #333;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+        }
+        
+        /* 打印样式 */
+        @media print {
+            body {
+                padding: 0;
+                margin: 0;
+                max-width: 100%;
+            }
+            .page-break {
+                page-break-before: always;
+            }
+            .no-break {
+                page-break-inside: avoid;
+            }
+            .chapter-title {
+                page-break-after: avoid;
+            }
+            table {
+                page-break-inside: auto;
+            }
+            tr {
+                page-break-inside: avoid;
+                page-break-after: auto;
+            }
+        }
+        
+        /* 封面 */
+        .cover {
+            text-align: center;
+            padding: 60px 0 40px;
+            border-bottom: 3px solid #2c5282;
+            margin-bottom: 30px;
+        }
+        
+        .cover h1 {
+            font-size: 28px;
+            color: #2c5282;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        
+        .cover h2 {
+            font-size: 20px;
+            color: #4a5568;
+            font-weight: normal;
+        }
+        
+        .cover .subtitle {
+            font-size: 16px;
+            color: #718096;
+            margin-top: 20px;
+        }
+        
+        /* 章节标题 */
+        .chapter-title {
+            font-size: 22px;
+            color: #2c5282;
+            border-left: 5px solid #2c5282;
+            padding-left: 15px;
+            margin: 35px 0 20px;
+            font-weight: bold;
+        }
+        
+        /* 小节标题 */
+        .section-title {
+            font-size: 17px;
+            color: #2d3748;
+            margin: 20px 0 12px;
+            font-weight: bold;
+        }
+        
+        /* 知识点列表 */
+        .knowledge-point {
+            margin: 8px 0;
+            padding-left: 20px;
+        }
+        
+        .knowledge-point ul {
+            margin: 5px 0 5px 20px;
+            padding: 0;
+        }
+        
+        .knowledge-point li {
+            margin: 6px 0;
+        }
+        
+        /* 单位换算框 */
+        .unit-box {
+            background: #f0f4f8;
+            border: 1px solid #cbd5e0;
+            border-radius: 6px;
+            padding: 15px 20px;
+            margin: 15px 0;
+        }
+        
+        .unit-box .label {
+            font-weight: bold;
+            color: #2c5282;
+            margin-bottom: 8px;
+        }
+        
+        .unit-box .content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 8px;
+        }
+        
+        /* 步骤说明 */
+        .steps {
+            counter-reset: step-counter;
+            margin: 15px 0;
+        }
+        
+        .step-item {
+            counter-increment: step-counter;
+            margin: 8px 0;
+            padding-left: 35px;
+            position: relative;
+        }
+        
+        .step-item::before {
+            content: counter(step-counter);
+            position: absolute;
+            left: 0;
+            top: 0;
+            background: #2c5282;
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            font-weight: bold;
+        }
+        
+        /* 对比表格 */
+        .compare-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .compare-table th {
+            background: #2c5282;
+            color: white;
+            padding: 12px 15px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .compare-table td {
+            padding: 12px 15px;
+            border: 1px solid #cbd5e0;
+            text-align: center;
+        }
+        
+        .compare-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        /* 物态变化总览图 */
+        .phase-diagram {
+            text-align: center;
+            background: #f0f9ff;
+            border: 2px solid #90cdf4;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            font-size: 15px;
+        }
+        
+        .phase-diagram .arrow-up { color: #e53e3e; font-weight: bold; }
+        .phase-diagram .arrow-down { color: #38a169; font-weight: bold; }
+        .phase-diagram .heat { font-size: 12px; color: #e53e3e; }
+        .phase-diagram .cold { font-size: 12px; color: #3182ce; }
+        
+        /* 厨房物态变化表格 */
+        .kitchen-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 13px;
+        }
+        
+        .kitchen-table th {
+            background: #2c5282;
+            color: white;
+            padding: 10px 12px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .kitchen-table td {
+            padding: 10px 12px;
+            border: 1px solid #cbd5e0;
+            text-align: center;
+        }
+        
+        .kitchen-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        /* 易错点表格 */
+        .error-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 14px;
+        }
+        
+        .error-table th {
+            background: #2c5282;
+            color: white;
+            padding: 12px 15px;
+            text-align: left;
+            font-weight: bold;
+        }
+        
+        .error-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        .error-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        .error-table .wrong {
+            color: #e53e3e;
+        }
+        
+        .error-table .correct {
+            color: #38a169;
+            font-weight: bold;
+        }
+        
+        /* 练习题区域 */
+        .exercise-section {
+            margin-top: 40px;
+            border-top: 2px dashed #cbd5e0;
+            padding-top: 30px;
+        }
+        
+        .exercise-title {
+            font-size: 22px;
+            color: #2c5282;
+            text-align: center;
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+        
+        .subsection-title {
+            font-size: 18px;
+            color: #4a5568;
+            margin: 25px 0 15px;
+            font-weight: bold;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 5px;
+        }
+        
+        .question {
+            margin: 12px 0;
+            padding: 10px 15px;
+            background: #fafbfc;
+            border-radius: 4px;
+            border-left: 3px solid #4299e1;
+        }
+        
+        .question-number {
+            font-weight: bold;
+            color: #2c5282;
+        }
+        
+        /* 参考答案 */
+        .answer-section {
+            margin-top: 40px;
+            border-top: 3px solid #2c5282;
+            padding-top: 30px;
+        }
+        
+        .answer-title {
+            font-size: 22px;
+            color: #2c5282;
+            text-align: center;
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+        
+        .answer-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .answer-table th {
+            background: #2c5282;
+            color: white;
+            padding: 10px 12px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .answer-table td {
+            padding: 10px 12px;
+            border: 1px solid #cbd5e0;
+            text-align: center;
+        }
+        
+        .answer-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        .calc-answer {
+            margin: 15px 0;
+            padding: 15px;
+            background: #f0f9ff;
+            border-radius: 6px;
+            border: 1px solid #90cdf4;
+        }
+        
+        .calc-answer .q-num {
+            font-weight: bold;
+            color: #2c5282;
+            margin-bottom: 8px;
+        }
+        
+        .calc-answer .process {
+            font-size: 14px;
+            color: #4a5568;
+            white-space: pre-line;
+        }
+        
+        
+        .print-btn:hover {
+            background: #1a365d;
+        }
+        
+        @media print {
+            .print-btn {
+                display: none;
+            }
+        }
+        
+        /* 强调文字 */
+        .highlight {
+            color: #2c5282;
+            font-weight: bold;
+        }
+        
+        .formula {
+            background: #fffbeb;
+            padding: 8px 15px;
+            border-radius: 4px;
+            font-weight: bold;
+            display: inline-block;
+            margin: 5px 0;
+            border: 1px solid #fbd38d;
+        }
+        
+        /* 注意事项框 */
+        .note-box {
+            background: #fff5f5;
+            border-left: 4px solid #e53e3e;
+            padding: 12px 15px;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .note-box .note-title {
+            font-weight: bold;
+            color: #c53030;
+            margin-bottom: 5px;
+        }
+        
+        /* 记忆口诀 */
+        .tip-box {
+            background: #f0fff4;
+            border-left: 4px solid #38a169;
+            padding: 12px 15px;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .tip-box .tip-title {
+            font-weight: bold;
+            color: #276749;
+            margin-bottom: 5px;
+        }
+        
+        /* 物态变化流向图 */
+        .flow-box {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 20px 0;
+            font-size: 14px;
+            flex-wrap: wrap;
+        }
+        
+        .flow-item {
+            text-align: center;
+            padding: 10px 15px;
+            border: 2px solid #2c5282;
+            border-radius: 6px;
+            background: white;
+            min-width: 70px;
+        }
+        
+        .flow-arrow {
+            font-size: 24px;
+            color: #2c5282;
+            margin: 0 8px;
+            font-weight: bold;
+        }
+        
+        .flow-label {
+            font-size: 11px;
+            color: #666;
+            margin-top: 4px;
+        }
+        
+        .flow-row {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 10px 0;
+        }
+        
+        .vertical-arrow {
+            font-size: 20px;
+            color: #2c5282;
+            font-weight: bold;
+            margin: 5px 0;
+        }
+        
+        .center-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        /* 页脚 */
+        .footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 25px;
+            font-size: 11px;
+            color: #999;
+            text-align: center;
+            border-top: 1px solid #eee;
+            padding-top: 5px;
+        }
+        
+        @media print {
+            .footer::after {
+                content: counter(page);
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+<!-- 封面 -->
+<div class="cover">
+    <h1>八年级上册物理</h1>
+    <h2>第三章《物态变化》</h2>
+    <p class="subtitle">知识点总结 + 50道精选练习题（含参考答案）</p>
+    <p class="subtitle" style="margin-top: 40px; font-size: 14px;">适用教材：人教版初中物理 · 八年级上册</p>
+</div>
+
+<!-- 知识点总结 -->
+<div class="chapter-title">一、知识点总结</div>
+
+<div class="section-title">1. 温度</div>
+
+<div class="subsection-title">(1) 温度的概念</div>
+<div class="knowledge-point">
+    <p>• <span class="highlight">温度</span>：表示物体<span class="highlight">冷热程度</span>的物理量</p>
+    <p>• 热的物体温度高，冷的物体温度低</p>
+    <div class="note-box">
+        <div class="note-title">⚠️ 重要提醒</div>
+        <p>凭感觉判断温度<span class="highlight">不可靠</span>！例如：双手分别放入热水和冷水后，同时放入温水，两手的感觉不同。</p>
+    </div>
+</div>
+
+<div class="subsection-title">(2) 温度计</div>
+<div class="knowledge-point">
+    <p>• <strong>原理</strong>：根据液体（水银、酒精、煤油）的<span class="highlight">热胀冷缩</span>性质制成</p>
+    <p>• <strong>常用温度计</strong>：实验室温度计、体温计、寒暑表</p>
+</div>
+
+<div class="subsection-title">(3) 摄氏温度（℃）</div>
+<div class="knowledge-point">
+    <p>• <strong>规定</strong>：在标准大气压下，<span class="highlight">冰水混合物</span>的温度为<span class="highlight">0℃</span>，<span class="highlight">沸水</span>的温度为<span class="highlight">100℃</span></p>
+    <p>• 0℃和100℃之间分成100等份，每一等份为<span class="highlight">1℃</span></p>
+    <p>• <strong>读法</strong>："37℃"读作"37摄氏度"；"-5℃"读作"零下5摄氏度"或"负5摄氏度"</p>
+</div>
+
+<div class="subsection-title">(4) 温度计的使用</div>
+<div class="knowledge-point">
+    <table class="compare-table">
+        <thead>
+            <tr>
+                <th width="15%">步骤</th>
+                <th width="85%">要点</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>选</strong></td>
+                <td>选择合适量程和分度值的温度计（使用前先估测温度）</td>
+            </tr>
+            <tr>
+                <td><strong>放</strong></td>
+                <td>玻璃泡<strong>全部浸入</strong>被测液体中，<strong>不要接触容器底和壁</strong></td>
+            </tr>
+            <tr>
+                <td><strong>等</strong></td>
+                <td>待示数<strong>稳定</strong>后再读数</td>
+            </tr>
+            <tr>
+                <td><strong>读</strong></td>
+                <td>玻璃泡<strong>不能离开</strong>被测液体（体温计除外），视线与液柱上表面<strong>相平</strong></td>
+            </tr>
+            <tr>
+                <td><strong>记</strong></td>
+                <td>数值 + 单位</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<div class="subsection-title">(5) 体温计</div>
+<div class="knowledge-point">
+    <p>• <strong>量程</strong>：<span class="highlight">35℃～42℃</span>，<strong>分度值</strong>：<span class="highlight">0.1℃</span></p>
+    <p>• <strong>特殊结构</strong>：玻璃泡和直管之间有<span class="highlight">缩口</span>（很细的弯管）</p>
+    <p>• <strong>特点</strong>：可以<span class="highlight">离开人体读数</span>；使用后需<span class="highlight">甩一甩</span>使水银回到玻璃泡</p>
+    <div class="note-box">
+        <div class="note-title">⚠️ 不甩的后果</div>
+        <p>如果被测温度低于当前示数，示数<strong>不会下降</strong>（只升不降）！</p>
+    </div>
+</div>
+
+<div class="section-title page-break">2. 熔化和凝固</div>
+
+<div class="subsection-title">(1) 基本概念</div>
+<div class="knowledge-point">
+    <p>• <span class="highlight">熔化</span>：物质从<span class="highlight">固态变成液态</span>的过程（<span class="highlight">吸热</span>）</p>
+    <p>• <span class="highlight">凝固</span>：物质从<span class="highlight">液态变成固态</span>的过程（<span class="highlight">放热</span>）</p>
+    <p>• 二者互为<span class="highlight">逆过程</span></p>
+</div>
+
+<div class="subsection-title">(2) 晶体和非晶体</div>
+<table class="compare-table">
+    <thead>
+        <tr>
+            <th width="18%">对比项</th>
+            <th width="27%">晶体</th>
+            <th width="27%">非晶体</th>
+            <th width="28%">典型物质</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>有无熔点</strong></td>
+            <td><span class="highlight">有固定</span>熔点</td>
+            <td><span class="highlight">无固定</span>熔点</td>
+            <td rowspan="2"><strong>晶体：</strong>海波、冰、食盐、水晶、各种金属<br><br><strong>非晶体：</strong>蜡、松香、玻璃、沥青</td>
+        </tr>
+        <tr>
+            <td><strong>熔化特点</strong></td>
+            <td>吸热但<strong>温度不变</strong></td>
+            <td>吸热，<strong>温度持续升高</strong></td>
+        </tr>
+        <tr>
+            <td><strong>凝固特点</strong></td>
+            <td>放热但<strong>温度不变</strong></td>
+            <td>放热，<strong>温度持续降低</strong></td>
+            <td rowspan="2"><strong>记忆口诀：</strong>晶有固液非没有</td>
+        </tr>
+        <tr>
+            <td><strong>图像特征</strong></td>
+            <td>有一段水平线段</td>
+            <td>平滑曲线（无水平段）</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="subsection-title">(3) 熔点和凝固点</div>
+<div class="knowledge-point">
+    <p>• <strong>熔点</strong>：晶体熔化时的温度</p>
+    <p>• <strong>凝固点</strong>：晶体凝固时的温度</p>
+    <p>• <span class="highlight">同种物质的熔点和凝固点相同</span></p>
+    <div class="unit-box">
+        <div class="label">常见晶体熔点（常考）：</div>
+        <div class="content">
+            <div>冰：<span class="highlight">0℃</span></div>
+            <div>海波：48℃</div>
+            <div>钨：3410℃（最高）</div>
+            <div>汞：-39℃（最低）</div>
+        </div>
+    </div>
+</div>
+
+<div class="subsection-title">(4) 熔化吸热、凝固放热的应用</div>
+<div class="knowledge-point">
+    <p>• <strong>熔化吸热</strong>：用冰块保鲜食物、缓解高烧时敷冰袋、"<span class="highlight">下雪不冷化雪冷</span>"</p>
+    <p>• <strong>凝固放热</strong>：北方冬天菜窖放几桶水防冻（水结冰放热）、铸造零件</p>
+</div>
+
+<div class="subsection-title">(5) 图像分析要点</div>
+<div class="knowledge-point">
+    <p>• <strong>熔化图像</strong>（以晶体为例）：</p>
+    <ul>
+        <li><strong>AB段</strong>：固态，吸热升温</li>
+        <li><strong>BC段</strong>：<span class="highlight">固液共存态</span>，吸热但<span class="highlight">温度不变</span>（熔化过程）</li>
+        <li><strong>C点</strong>：刚好完全熔化，为<span class="highlight">液态</span></li>
+        <li><strong>B点</strong>：刚开始熔化，为<span class="highlight">固态</span></li>
+        <li><strong>BC之间</strong>：固液共存态</li>
+    </ul>
+    <p>• <strong>凝固图像</strong>：与熔化图像相反，EF段液态降温，FG段固液共存放热温度不变，G点完全凝固</p>
+</div>
+
+<div class="note-box no-break">
+    <div class="note-title">⚠️ 易混辨析</div>
+    <ul>
+        <li>"0℃的冰"和"0℃的水"冷热程度<strong>相同</strong>（温度相同）</li>
+        <li>但0℃的冰冷却效果更好，因为熔化时要<strong>额外吸热</strong></li>
+    </ul>
+</div>
+
+<div class="section-title">3. 汽化和液化</div>
+
+<div class="subsection-title">(1) 汽化：物质从液态变为气态的过程（<span class="highlight">吸热</span>）</div>
+
+<div class="knowledge-point">
+    <p>• <strong>两种方式：蒸发和沸腾</strong></p>
+    <table class="compare-table">
+        <thead>
+            <tr>
+                <th width="20%">对比项</th>
+                <th width="40%">蒸发</th>
+                <th width="40%">沸腾</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>发生位置</strong></td>
+                <td>只在液体<strong>表面</strong></td>
+                <td>在液体<strong>内部和表面同时</strong>发生</td>
+            </tr>
+            <tr>
+                <td><strong>发生条件</strong></td>
+                <td><strong>任何温度</strong>下都能发生</td>
+                <td>达到<strong>沸点</strong>，继续吸热</td>
+            </tr>
+            <tr>
+                <td><strong>剧烈程度</strong></td>
+                <td><strong>缓慢</strong>的汽化现象</td>
+                <td><strong>剧烈</strong>的汽化现象</td>
+            </tr>
+            <tr>
+                <td><strong>温度变化</strong></td>
+                <td>自身及周围温度<strong>降低</strong>（制冷作用）</td>
+                <td>吸热但<strong>温度保持不变</strong></td>
+            </tr>
+            <tr>
+                <td><strong>影响因素</strong></td>
+                <td>①温度越高越快 ②表面积越大越快 ③表面空气流速越快越快</td>
+                <td>①液面气压越大，沸点越高</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<div class="subsection-title">(2) 沸点与气压的关系</div>
+<div class="knowledge-point">
+    <p>• <span class="highlight">气压越高，沸点越高；气压越低，沸点越低</span></p>
+    <p>• <strong>高压锅原理</strong>：密封→锅内气压升高→沸点升高→食物熟得更快</p>
+    <p>• <strong>高山上煮饭煮不熟</strong>：海拔高→气压低→沸点低于100℃→水开了但温度不够高</p>
+    <p>• 水的沸点：标准大气压下为<span class="highlight">100℃</span></p>
+    <div class="tip-box">
+        <div class="tip-title">💡 记忆口诀</div>
+        <p>压大沸高大，压小沸小低；高压锅里沸点高，高山煮饭煮不熟。</p>
+    </div>
+</div>
+
+<div class="subsection-title">(3) 沸腾条件</div>
+<div class="knowledge-point">
+    <p>两个条件<span class="highlight">缺一不可</span>：</p>
+    <ol>
+        <li>温度达到<span class="highlight">沸点</span></li>
+        <li>能够<span class="highlight">继续吸热</span></li>
+    </ol>
+    <p>➡ 水沸腾后撤去酒精灯，沸腾<span class="highlight">停止</span>（不能继续吸热）</p>
+</div>
+
+<div class="subsection-title">(4) 液化：物质从气态变为液态的过程（<span class="highlight">放热</span>）</div>
+<div class="knowledge-point">
+    <p>• <strong>液化的两种方法</strong>：</p>
+    <ol>
+        <li><span class="highlight">降低温度</span>（所有气体在温度降到足够低时都可以液化）</li>
+        <li><span class="highlight">压缩体积</span>（如液化石油气、气体打火机）</li>
+    </ol>
+    <p>• <strong>生活中的液化现象</strong>：</p>
+    <div class="note-box">
+        <div class="note-title">⚠️ 超级重要考点</div>
+        <p>"<strong>白气</strong>"：<strong>不是气体</strong>！是水蒸气<strong>遇冷液化</strong>形成的小水滴（肉眼可见）。<br>
+        水蒸气<strong>肉眼看不见</strong>！</p>
+    </div>
+    <ul>
+        <li>夏天冰棍冒"白气"、冬天呼出的"白气"、烧水时的"白气"、开冰箱门冒"白气"</li>
+        <li>雾、露：水蒸气液化形成</li>
+        <li>液化放热：100℃的水蒸气烫伤比100℃的水烫伤更严重（水蒸气液化时还要放出额外的热量）</li>
+    </ul>
+</div>
+
+<div class="subsection-title">(5) 汽化吸热、液化放热的应用</div>
+<div class="knowledge-point">
+    <p>• <strong>汽化吸热</strong>：出汗降温、洒水降温、中暑时擦酒精、火箭发射塔底部水池降温</p>
+    <p>• <strong>液化放热</strong>：冬天暖气片散热、蒸汽熨斗</p>
+</div>
+
+<div class="section-title">4. 升华和凝华</div>
+
+<div class="subsection-title">(1) 升华：物质从固态<span class="highlight">直接</span>变为气态的过程（<span class="highlight">吸热</span>）</div>
+<div class="knowledge-point">
+    <p>• <strong>特点</strong>：跳过液态阶段</p>
+    <p>• <strong>实例</strong>：</p>
+    <ul>
+        <li>樟脑丸变小（最后消失）</li>
+        <li>冬天冰冻的衣服变干</li>
+        <li>干冰（固态CO₂）升华吸热制造舞台烟雾</li>
+        <li>碘锤加热，固态碘直接变成紫色碘蒸气</li>
+        <li>雪、冰不经过熔化直接消失</li>
+    </ul>
+</div>
+
+<div class="subsection-title">(2) 凝华：物质从气态<span class="highlight">直接</span>变为固态的过程（<span class="highlight">放热</span>）</div>
+<div class="knowledge-point">
+    <p>• <strong>特点</strong>：跳过液态阶段</p>
+    <p>• <strong>实例</strong>：</p>
+    <ul>
+        <li>霜的形成（水蒸气遇冷凝华在草木上）</li>
+        <li>雾凇（树挂）的形成</li>
+        <li>窗花（在玻璃<strong>内侧</strong>，室内水蒸气遇冷玻璃凝华）</li>
+        <li>雪花的形成</li>
+        <li>碘蒸气遇冷直接变成固态碘</li>
+    </ul>
+</div>
+
+<div class="subsection-title">(3) 应用</div>
+<div class="knowledge-point">
+    <p>• <strong>升华吸热</strong>：人工降雨（向云层撒干冰）、冷藏运输食品、舞台烟雾效果</p>
+    <p>• <strong>凝华放热</strong>：霜的形成虽然放热，但对农作物有害（冻害）</p>
+</div>
+
+<div class="section-title page-break">5. 六种物态变化全览</div>
+
+<div class="center-container no-break">
+    <div class="flow-row">
+        <div class="flow-item">
+            <strong>固态</strong>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-item">
+            <strong>液态</strong>
+        </div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-item">
+            <strong>气态</strong>
+        </div>
+    </div>
+    <div class="flow-row">
+        <div class="flow-label" style="width:70px;">熔化<br><span style="color:#e53e3e;">吸热</span></div>
+        <div style="width:90px;"></div>
+        <div class="flow-label" style="width:70px;">汽化<br><span style="color:#e53e3e;">吸热</span></div>
+    </div>
+    <div class="flow-row">
+        <div style="height:20px;"></div>
+    </div>
+    <div class="flow-row">
+        <div class="flow-arrow" style="transform: rotate(180deg);">←</div>
+        <div style="width:90px;"></div>
+        <div class="flow-arrow" style="transform: rotate(180deg);">←</div>
+    </div>
+    <div class="flow-row">
+        <div class="flow-label" style="width:70px;">凝固<br><span style="color:#38a169;">放热</span></div>
+        <div style="width:90px;"></div>
+        <div class="flow-label" style="width:70px;">液化<br><span style="color:#38a169;">放热</span></div>
+    </div>
+    <div class="flow-row">
+        <div style="height:15px;"></div>
+    </div>
+    <div class="flow-row">
+        <div class="flow-item" style="background:#f0f9ff;">
+            <strong>固态</strong>
+        </div>
+        <div class="flow-arrow" style="font-size:18px;">⇅</div>
+        <div class="flow-item" style="background:#f0f9ff;">
+            <strong>气态</strong>
+        </div>
+    </div>
+    <div class="flow-row">
+        <div class="flow-label">凝华<br><span style="color:#38a169;">放热</span></div>
+        <div style="width:90px;"></div>
+        <div class="flow-label">升华<br><span style="color:#e53e3e;">吸热</span></div>
+    </div>
+</div>
+
+<table class="compare-table no-break">
+    <thead>
+        <tr>
+            <th width="16%">物态变化</th>
+            <th width="22%">过程</th>
+            <th width="15%">吸/放热</th>
+            <th width="47%">关键词/实例</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>熔化</strong></td>
+            <td>固→液</td>
+            <td style="color:#e53e3e;"><strong>吸热</strong></td>
+            <td>冰雪消融、冰化成水、春天冰雪融化</td>
+        </tr>
+        <tr>
+            <td><strong>凝固</strong></td>
+            <td>液→固</td>
+            <td style="color:#38a169;"><strong>放热</strong></td>
+            <td>水结冰、河水封冻、铸剑</td>
+        </tr>
+        <tr>
+            <td><strong>汽化</strong></td>
+            <td>液→气</td>
+            <td style="color:#e53e3e;"><strong>吸热</strong></td>
+            <td>蒸发、沸腾、湿衣服晾干、洒水降温</td>
+        </tr>
+        <tr>
+            <td><strong>液化</strong></td>
+            <td>气→液</td>
+            <td style="color:#38a169;"><strong>放热</strong></td>
+            <td>"白气"、露、雾、烧水冒白气</td>
+        </tr>
+        <tr>
+            <td><strong>升华</strong></td>
+            <td>固→气</td>
+            <td style="color:#e53e3e;"><strong>吸热</strong></td>
+            <td>樟脑丸变小、冰冻衣服变干、干冰舞台烟雾</td>
+        </tr>
+        <tr>
+            <td><strong>凝华</strong></td>
+            <td>气→固</td>
+            <td style="color:#38a169;"><strong>放热</strong></td>
+            <td>霜、窗花、雾凇、雪花、碘蒸气变固态碘</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="tip-box no-break">
+    <div class="tip-title">💡 终极记忆口诀</div>
+    <p><strong>吸热三兄弟：</strong>熔化、汽化、升华（固→液→气方向，分子势能增加，吸热）<br>
+    <strong>放热三姐妹：</strong>凝固、液化、凝华（气→液→固方向，分子势能减少，放热）<br>
+    <strong>箭头向右/向上吸热，向左/向下放热！</strong></p>
+</div>
+
+<div class="section-title">6. 跨学科实践：探索厨房中的物态变化问题</div>
+
+<table class="kitchen-table">
+    <thead>
+        <tr>
+            <th width="35%">现象</th>
+            <th width="25%">物态变化</th>
+            <th width="15%">吸/放热</th>
+            <th width="25%">说明</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td>冰箱冷冻室结冰</td><td>凝固</td><td>放热</td><td>水→冰</td></tr>
+        <tr><td>冰棒从冷冻室取出冒"白气"</td><td>液化</td><td>放热</td><td>水蒸气→小水滴</td></tr>
+        <tr><td>水烧开冒"白气"</td><td>液化</td><td>放热</td><td>水蒸气→小水滴</td></tr>
+        <tr><td>湿衣服晾干</td><td>汽化（蒸发）</td><td>吸热</td><td>水→水蒸气</td></tr>
+        <tr><td>熬糖时糖由固态变液态</td><td>熔化</td><td>吸热</td><td>固态糖→液态糖浆</td></tr>
+        <tr><td>炒菜时锅盖内侧有水珠</td><td>液化</td><td>放热</td><td>水蒸气遇冷锅盖液化</td></tr>
+        <tr><td>高压锅煮饭更快</td><td>—</td><td>—</td><td>气压高→沸点高</td></tr>
+        <tr><td>冻肉解冻</td><td>熔化</td><td>吸热</td><td>冰→水</td></tr>
+        <tr><td>冰箱除霜（自动）</td><td>升华</td><td>吸热</td><td>冰直接变水蒸气</td></tr>
+        <tr><td>蒸馒头时锅盖内侧滴水</td><td>液化</td><td>放热</td><td>水蒸气遇冷凝结</td></tr>
+        <tr><td>刚出锅的油条烫嘴</td><td>—</td><td>—</td><td>高温+汽化吸热</td></tr>
+        <tr><td>冬天厨房窗户内侧结水珠</td><td>液化</td><td>放热</td><td>室内水蒸气遇冷玻璃</td></tr>
+        <tr><td>冬天窗户内侧窗花</td><td>凝华</td><td>放热</td><td>水蒸气直接变冰晶</td></tr>
+    </tbody>
+</table>
+
+<div class="section-title">7. 常见解题要点</div>
+
+<table class="error-table">
+    <thead>
+        <tr>
+            <th width="35%">易错点</th>
+            <th width="30%">错误做法</th>
+            <th width="35%">正确做法</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>"白气"是气体</td>
+            <td class="wrong">认为"白气"是水蒸气（气体）</td>
+            <td class="correct">"白气"是<strong>小水滴（液态）</strong>，是水蒸气液化形成的；水蒸气<strong>肉眼看不见</strong></td>
+        </tr>
+        <tr>
+            <td>0℃的冰和0℃的水</td>
+            <td class="wrong">认为冷热程度不同</td>
+            <td class="correct">温度相同，冷热程度<strong>相同</strong>；但冰熔化要吸热，所以冷却效果更好</td>
+        </tr>
+        <tr>
+            <td>水沸腾后继续加热</td>
+            <td class="wrong">认为温度会继续升高</td>
+            <td class="correct">沸腾时<strong>温度保持不变</strong>（等于沸点）</td>
+        </tr>
+        <tr>
+            <td>晶体熔化时温度变化</td>
+            <td class="wrong">认为温度不断升高</td>
+            <td class="correct">晶体熔化时<strong>温度不变</strong>（处于固液共存态）</td>
+        </tr>
+        <tr>
+            <td>窗花在哪一侧</td>
+            <td class="wrong">搞不清内外侧</td>
+            <td class="correct"><strong>冬天：内侧</strong>（室内暖水蒸气遇冷玻璃凝华）；<strong>夏天开空调：外侧</strong></td>
+        </tr>
+        <tr>
+            <td>雾和露的形成</td>
+            <td class="wrong">认为是凝华</td>
+            <td class="correct">都是<strong>液化</strong>（气态→液态）</td>
+        </tr>
+        <tr>
+            <td>霜、雪、雾凇的形成</td>
+            <td class="wrong">认为是液化</td>
+            <td class="correct">都是<strong>凝华</strong>（气态→固态）</td>
+        </tr>
+        <tr>
+            <td>冰棍冒"白气"的方向</td>
+            <td class="wrong">认为向上飘</td>
+            <td class="correct"><strong>向下飘</strong>（因为小水滴密度大于空气）；冬天呼出"白气"<strong>向上飘</strong>（呼出气体温度高于空气）</td>
+        </tr>
+        <tr>
+            <td>沸腾需要的条件</td>
+            <td class="wrong">只考虑达到沸点</td>
+            <td class="correct"><strong>两个条件缺一不可</strong>：①达到沸点；②继续吸热</td>
+        </tr>
+        <tr>
+            <td>体温计不甩就读数</td>
+            <td class="wrong">认为示数会自动下降</td>
+            <td class="correct">示数<strong>只升不降</strong>，如果被测温度更低，读数不会下降</td>
+        </tr>
+        <tr>
+            <td>蒸发和沸腾的区别</td>
+            <td class="wrong">混淆两者条件</td>
+            <td class="correct">蒸发<strong>任何温度</strong>都能发生，只在<strong>表面</strong>；沸腾需要达到<strong>沸点</strong>，<strong>表里同时</strong>进行</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="section-title">8. 典型计算题型</div>
+
+<div class="knowledge-point">
+    <p>• <strong>熔化热</strong>（了解层次）：冰的熔化热约 3.36×10⁵ J/kg（1 kg冰熔化需要吸收这么多热量）</p>
+    <p>• <strong>汽化热</strong>（了解层次）：水在100℃时汽化热约 2.26×10⁶ J/kg</p>
+    <p>• <strong>热量计算公式</strong>：<span class="formula">Q = cmΔt</span>（c为比热容，m为质量，Δt为温度变化量）</p>
+    <div class="note-box">
+        <div class="note-title">⚠️ 注意</div>
+        <p>熔化/凝固、沸腾过程中温度不变，<strong>不能用</strong>Q = cmΔt计算！需要用熔化热/凝固热计算。</p>
+    </div>
+</div>
+
+<!-- 练习题 -->
+<div class="exercise-section page-break">
+    <div class="exercise-title">二、50道练习题</div>
+    
+    <div class="subsection-title">【填空题】（1～30题）</div>
+    
+    <div class="question"><span class="question-number">第1题</span> 温度是表示物体__________的物理量。常用温度计是根据液体的__________性质制成的。</div>
+    
+    <div class="question"><span class="question-number">第2题</span> 摄氏温度规定：在标准大气压下，__________的温度为0℃，__________的温度为100℃。</div>
+    
+    <div class="question"><span class="question-number">第3题</span> 温度计使用时，玻璃泡要__________浸入被测液体中，不能接触__________和__________；读数时视线要与液柱上表面__________。</div>
+    
+    <div class="question"><span class="question-number">第4题</span> 体温计的量程是__________，分度值是__________。体温计玻璃泡和直管之间有__________，所以可以__________读数。</div>
+    
+    <div class="question"><span class="question-number">第5题</span> 使用体温计前要用力__________，使水银回到玻璃泡中。如果不甩，测量结果将__________（选填"只升不降""只降不升"或"既升又降"）。</div>
+    
+    <div class="question"><span class="question-number">第6题</span> 物质从固态变成液态的过程叫__________，此过程需要__________（选填"吸热"或"放热"）；从液态变成固态的过程叫__________，此过程需要__________（选填"吸热"或"放热"）。</div>
+    
+    <div class="question"><span class="question-number">第7题</span> 晶体熔化时的温度叫__________，晶体凝固时的温度叫__________。同种物质的这两个温度__________（选填"相同"或"不同"）。</div>
+    
+    <div class="question"><span class="question-number">第8题</span> 海波的熔点是48℃，则48℃的海波可能处于__________态、__________态或__________态。</div>
+    
+    <div class="question"><span class="question-number">第9题</span> 晶体和非晶体的根本区别是：晶体有固定的__________，非晶体没有固定的__________。常见的非晶体有__________、__________、__________、__________。</div>
+    
+    <div class="question"><span class="question-number">第10题</span> 在晶体熔化图像中，水平线段表示__________过程，此时物质处于__________状态，温度__________（选填"升高""降低"或"不变"）。</div>
+    
+    <div class="question"><span class="question-number">第11题</span> 物质从液态变为气态的过程叫__________，此过程需要__________（选填"吸热"或"放热"）。汽化有两种方式：__________和__________。</div>
+    
+    <div class="question"><span class="question-number">第12题</span> 蒸发是在任何__________下都能发生的汽化现象，只发生在液体的__________。影响蒸发快慢的因素有：__________、__________、__________。</div>
+    
+    <div class="question"><span class="question-number">第13题</span> 沸腾是在__________和__________同时发生的剧烈汽化现象。液体沸腾时的温度叫__________。</div>
+    
+    <div class="question"><span class="question-number">第14题</span> 液体沸腾的条件是：①温度达到__________；②能够__________。水在标准大气压下的沸点是__________℃。</div>
+    
+    <div class="question"><span class="question-number">第15题</span> 气压越高，沸点越__________（选填"高"或"低"）。高压锅就是利用__________的道理来更快地煮熟食物的。高山上煮饭煮不熟，是因为高山上气压__________，水的沸点__________100℃。</div>
+    
+    <div class="question"><span class="question-number">第16题</span> 物质从气态变为液态的过程叫__________，此过程需要__________（选填"吸热"或"放热"）。使气体液化的两种方法是：__________和__________。</div>
+    
+    <div class="question"><span class="question-number">第17题</span> 夏天吃冰棍时，冰棍周围冒的"白气"是__________（选填"水蒸气"或"小水滴"），它是由__________遇冷__________形成的。</div>
+    
+    <div class="question"><span class="question-number">第18题</span> 100℃的水蒸气烫伤比100℃的开水烫伤更严重，是因为水蒸气液化时要__________（选填"吸收"或"放出"）额外的热量。</div>
+    
+    <div class="question"><span class="question-number">第19题</span> 物质从固态直接变为气态的过程叫__________，此过程需要__________（选填"吸热"或"放热"）；从气态直接变为固态的过程叫__________，此过程需要__________（选填"吸热"或"放热"）。</div>
+    
+    <div class="question"><span class="question-number">第20题</span> 冬天冰冻的衣服在室外也会变干，这属于__________现象；冬天早晨窗户玻璃内侧的窗花是水蒸气__________形成的；霜的形成属于__________现象；樟脑丸变小属于__________现象。</div>
+    
+    <div class="question"><span class="question-number">第21题</span> 人工降雨时向云层撒干冰，干冰迅速__________（填物态变化名称）__________热，使云层中的水蒸气__________成小冰晶或__________成小水滴，从而形成降雨。</div>
+    
+    <div class="question"><span class="question-number">第22题</span> "下雪不冷化雪冷"是因为化雪是__________过程，要__________热；"霜前冷，雪后寒"中霜前冷是因为霜的形成是__________过程，需要__________热。</div>
+    
+    <div class="question"><span class="question-number">第23题</span> 0℃的冰和0℃的水冷热程度__________（选填"相同"或"不同"），但0℃的冰冷却效果更好，原因是__________。</div>
+    
+    <div class="question"><span class="question-number">第24题</span> 北方冬天在菜窖里放几桶水可以防止蔬菜冻坏，这是利用了水凝固时要__________（选填"吸收"或"放出"）大量的热；夏天在教室地上洒水会感到凉爽，这是利用了水__________时要吸热。</div>
+    
+    <div class="question"><span class="question-number">第25题</span> 火箭发射时，发射塔底部建有大水池，利用水__________（填物态变化名称）时要__________热来保护发射台；火箭穿过大气层时与空气摩擦产生大量热，利用涂在外层的特殊材料__________（填物态变化名称）吸热来保护火箭。</div>
+    
+    <div class="question"><span class="question-number">第26题</span> 夏天从冰箱里拿出的饮料瓶外壁会"出汗"，这是__________现象；放入冷冻室的水结成冰属于__________现象；冰冻的肉解冻属于__________现象。</div>
+    
+    <div class="question"><span class="question-number">第27题</span> 碘锤实验中，用热水加热时可以看到固态碘直接变成紫色碘蒸气，这是__________现象；停止加热后，碘蒸气直接变成固态碘附着在试管壁上，这是__________现象。</div>
+    
+    <div class="question"><span class="question-number">第28题</span> 雾是空气中的水蒸气__________形成的（填物态变化名称），属于__________热过程；露的形成与雾__________（选填"相同"或"不同"）。</div>
+    
+    <div class="question"><span class="question-number">第29题</span> 舞台上制造的白色烟雾效果，是利用干冰__________吸热，使周围空气温度降低，空气中的水蒸气__________成小水滴形成的。</div>
+    
+    <div class="question"><span class="question-number">第30题</span> 夏天开空调时，窗户的__________（选填"内侧"或"外侧"）会出现水珠，这是__________现象；冬天窗户的__________（选填"内侧"或"外侧"）会出现窗花，这是__________现象。</div>
+    
+    <div class="subsection-title page-break">【计算题】（31～50题，要求写出计算过程）</div>
+    
+    <div class="question"><span class="question-number">第31题</span> 一支温度计刻度均匀但示数不准，在一个标准大气压下，将它放入冰水混合物中示数为-2℃；放入沸水中示数为98℃。求：<br>
+    （1）该温度计的实际分度值是多少？<br>
+    （2）当它的示数为48℃时，实际温度是多少？<br>
+    （3）实际温度为50℃时，该温度计的示数是多少？</div>
+    
+    <div class="question"><span class="question-number">第32题</span> 某同学用体温计测得自己的体温为37.5℃，若没有甩就去测量实际体温为36.8℃的同学，体温计示数是多少？若再去测量实际体温为38.5℃的同学，体温计示数又是多少？</div>
+    
+    <div class="question"><span class="question-number">第33题</span> 一支未甩的体温计示数为38.5℃，甲同学用其测量后示数为38.5℃，乙同学用其测量后示数为39.2℃，问哪位同学的体温一定不高于38.5℃？哪位同学的体温一定是39.2℃？为什么？</div>
+    
+    <div class="question"><span class="question-number">第34题</span> 某温度计在0℃时示数为2cm长，在100℃时示数为22cm长。当它的示数为12cm时，实际温度是多少？</div>
+    
+    <div class="question"><span class="question-number">第35题</span> 在"探究晶体熔化规律"的实验中，某同学记录了如下数据：<br>
+    <table class="kitchen-table" style="margin:10px 0;">
+        <tr><th>时间/min</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th></tr>
+        <tr><td>温度/℃</td><td>40</td><td>42</td><td>44</td><td>46</td><td>48</td><td>48</td><td>48</td><td>48</td><td>50</td><td>52</td><td>54</td></tr>
+    </table>
+    （1）该物质是晶体还是非晶体？为什么？<br>
+    （2）该物质的熔点是多少？<br>
+    （3）熔化过程经历了几分钟？<br>
+    （4）第5 min时该物质处于什么状态？</div>
+    
+    <div class="question"><span class="question-number">第36题</span> 在"探究水沸腾"的实验中，某小组得到如下数据：<br>
+    <table class="kitchen-table" style="margin:10px 0;">
+        <tr><th>时间/min</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th></tr>
+        <tr><td>温度/℃</td><td>88</td><td>92</td><td>95</td><td>97</td><td>98</td><td>99</td><td>99</td><td>99</td><td>99</td><td>99</td></tr>
+    </table>
+    （1）水的沸点是多少？<br>
+    （2）当地大气压比标准大气压高还是低？为什么？<br>
+    （3）水沸腾时的特点是什么？<br>
+    （4）第7 min时水中气泡的情况是：上升过程中体积逐渐__________（选填"变大"或"变小"）。</div>
+    
+    <div class="question"><span class="question-number">第37题</span> 质量为2 kg的冰，温度为-10℃，吸收了4.2×10⁴ J的热量后，温度升高到多少？（冰的比热容为2.1×10³ J/(kg·℃)）</div>
+    
+    <div class="question"><span class="question-number">第38题</span> 质量为1 kg的冰，温度为0℃，全部熔化成0℃的水需要吸收多少热量？（冰的熔化热为3.36×10⁵ J/kg）</div>
+    
+    <div class="question"><span class="question-number">第39题</span> 质量为500 g的某种液体，温度从80℃降低到20℃，放出了1.26×10⁵ J的热量，求该液体的比热容。</div>
+    
+    <div class="question"><span class="question-number">第40题</span> 在标准大气压下，把质量为2 kg、温度为20℃的水烧开，需要吸收多少热量？[水的比热容为4.2×10³ J/(kg·℃)]</div>
+    
+    <div class="question"><span class="question-number">第41题</span> 质量为1 kg的冰，从-20℃升高到0℃后全部熔化成0℃的水，总共需要吸收多少热量？（冰的比热容为2.1×10³ J/(kg·℃)，熔化热为3.36×10⁵ J/kg）</div>
+    
+    <div class="question"><span class="question-number">第42题</span> 把质量为500 g、温度为100℃的水蒸气通入质量为5 kg、温度为20℃的水中，最终水温升高到40℃，求水蒸气液化放出的热量。（水的比热容为4.2×10³ J/(kg·℃)，不计热量损失）</div>
+    
+    <div class="question"><span class="question-number">第43题</span> 某房间需要供暖，如果用散热器向房间散热，每小时需要向房间提供3.6×10⁷ J的热量。若改用100℃的水蒸气通过管道向房间供热，每小时至少需要通入多少千克的水蒸气？（水蒸气液化放热按2.26×10⁶ J/kg计算，不计其他损失）</div>
+    
+    <div class="question"><span class="question-number">第44题</span> 质量为200 g的冰，温度为-5℃，吸收了一部分热量后温度升高到0℃，接着继续吸热直至完全熔化。已知整个过程共吸收了8.4×10⁴ J的热量，求冰完全熔化后水的温度是多少？（冰的比热容为2.1×10³ J/(kg·℃)，熔化热为3.36×10⁵ J/kg）</div>
+    
+    <div class="question"><span class="question-number">第45题</span> 在标准大气压下，将质量为500 g、温度为100℃的水蒸气通入质量为2 kg、温度为10℃的水中，假设热量没有损失，求最终混合后的温度。</div>
+    
+    <div class="question"><span class="question-number">第46题</span> 一支刻度均匀但示数不准的温度计，在一个标准大气压下测冰水混合物时示数为4℃，测沸水时示数为96℃。若用它测得某液体的温度为27℃，则该液体的实际温度是多少？</div>
+    
+    <div class="question"><span class="question-number">第47题</span> 某同学在做"探究水沸腾"实验时，水的质量为200 g，初温为20℃，加热至沸腾后继续加热5 min才停止加热。已知酒精灯每分钟提供的热量为2.1×10³ J，整个过程中热量损失为20%。求：<br>
+    （1）水从20℃升高到100℃需要吸收多少热量？<br>
+    （2）水从开始加热到沸腾用了多长时间？</div>
+    
+    <div class="question"><span class="question-number">第48题</span> 质量为1 kg的冰，温度为0℃，完全熔化成水后温度升高到30℃。如果这些热量全部用来加热质量为2 kg、初温为10℃的某种液体，可使该液体温度升高到40℃。求该液体的比热容。（冰的熔化热为3.36×10⁵ J/kg，水的比热容为4.2×10³ J/(kg·℃)）</div>
+    
+    <div class="question"><span class="question-number">第49题</span> 某工厂需要将100 kg、温度为20℃的水加热到80℃用于生产。现有两种方案：方案一用煤加热（煤的热值为3.0×10⁷ J/kg，热效率为20%）；方案二用电加热器（电价为0.6元/度，电热效率为90%）。求：<br>
+    （1）两种方案分别需要多少费用？（水的比热容为4.2×10³ J/(kg·℃)）<br>
+    （2）哪种方案更经济？</div>
+    
+    <div class="question"><span class="question-number">第50题</span> 在寒冷的冬天，为了防止菜窖里的蔬菜冻坏，菜农在菜窖里放了几桶水。已知菜窖的容积为10 m³，里面空气的质量约为12 kg，初温为-5℃。若水凝固时放出的热量全部被菜窖内的空气吸收，问至少需要放多少千克的水才能将菜窖内的空气温度升高到0℃以上？（水的凝固热为3.36×10⁵ J/kg，空气的比热容约为1.0×10³ J/(kg·℃)，计算结果保留一位小数）</div>
+</div>
+
+<!-- 参考答案 -->
+<div class="answer-section page-break">
+    <div class="answer-title">三、参考答案</div>
+    
+    <div class="subsection-title">填空题答案</div>
+    
+    <table class="answer-table">
+        <thead>
+            <tr>
+                <th width="12%">题号</th>
+                <th>答案</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>1</td><td>冷热程度；热胀冷缩</td></tr>
+            <tr><td>2</td><td>冰水混合物；沸水</td></tr>
+            <tr><td>3</td><td>全部；容器底；容器壁；相平</td></tr>
+            <tr><td>4</td><td>35℃～42℃；0.1℃；缩口；离开人体</td></tr>
+            <tr><td>5</td><td>甩几下（用力甩）；只升不降</td></tr>
+            <tr><td>6</td><td>熔化；吸热；凝固；放热</td></tr>
+            <tr><td>7</td><td>熔点；凝固点；相同</td></tr>
+            <tr><td>8</td><td>固；液；固液共存</td></tr>
+            <tr><td>9</td><td>熔点（凝固点）；熔点（凝固点）；蜡；松香；玻璃；沥青（任填四个非晶体即可）</td></tr>
+            <tr><td>10</td><td>熔化；固液共存；不变</td></tr>
+            <tr><td>11</td><td>汽化；吸热；蒸发；沸腾</td></tr>
+            <tr><td>12</td><td>温度；表面；液体的温度；液体的表面积；液体表面空气流速</td></tr>
+            <tr><td>13</td><td>液体内部；表面；沸点</td></tr>
+            <tr><td>14</td><td>沸点；继续吸热；100</td></tr>
+            <tr><td>15</td><td>高；气压高沸点高；低；低于</td></tr>
+            <tr><td>16</td><td>液化；放热；降低温度；压缩体积</td></tr>
+            <tr><td>17</td><td>小水滴；水蒸气；液化</td></tr>
+            <tr><td>18</td><td>放出</td></tr>
+            <tr><td>19</td><td>升华；吸热；凝华；放热</td></tr>
+            <tr><td>20</td><td>升华；凝华；凝华；升华</td></tr>
+            <tr><td>21</td><td>升华；吸；凝华；液化</td></tr>
+            <tr><td>22</td><td>熔化；吸；凝华；放</td></tr>
+            <tr><td>23</td><td>相同；0℃的冰熔化成0℃的水还要吸收额外的热量</td></tr>
+            <tr><td>24</td><td>放出；汽化（蒸发）</td></tr>
+            <tr><td>25</td><td>汽化（沸腾）；吸；升华</td></tr>
+            <tr><td>26</td><td>液化；凝固；熔化</td></tr>
+            <tr><td>27</td><td>升华；凝华</td></tr>
+            <tr><td>28</td><td>液化；放；相同</td></tr>
+            <tr><td>29</td><td>升华；液化</td></tr>
+            <tr><td>30</td><td>外侧；液化；内侧；凝华</td></tr>
+        </tbody>
+    </table>
+    
+    <div class="subsection-title page-break">计算题答案（含简要过程）</div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第31题</div>
+        <div class="process">（1）实际分度值 = 100℃ ÷ (98 - (-2)) = 100 ÷ 100 = 1℃
+（2）实际温度 t = (48 - (-2)) × 1 = 50℃
+（3）设示数为T，则 50 = (T - (-2)) × 1，解得 T = 48℃
+答：（1）该温度计的实际分度值是1℃；（2）实际温度为50℃；（3）温度计示数为48℃。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第32题</div>
+        <div class="process">测量36.8℃的同学：体温计不甩，示数只升不降，所以示数仍为 37.5℃
+测量38.5℃的同学：体温高于37.5℃，示数上升至 38.5℃
+答：测量36.8℃的同学时示数为37.5℃；测量38.5℃的同学时示数为38.5℃。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第33题</div>
+        <div class="process">甲同学的体温一定不高于38.5℃（因为示数没变，说明甲的体温 ≤ 38.5℃）
+乙同学的体温一定是39.2℃（示数上升了，说明乙的体温 ≥ 39.2℃，实际就是39.2℃）
+原因：体温计有缩口，示数只升不降，不甩的话低温测不出真实值。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第34题</div>
+        <div class="process">每厘米代表温度 = 100 ÷ (22 - 2) = 5℃/cm
+实际温度 = (12 - 2) × 5 = 50℃
+答：实际温度为50℃。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第35题</div>
+        <div class="process">（1）该物质是晶体，因为在48℃时温度保持不变，有固定的熔点。
+（2）该物质的熔点是48℃。
+（3）从第3 min到第7 min，熔化过程经历了4 min。
+（4）第5 min处于固液共存态。
+答：（1）晶体，有固定熔点；（2）48℃；（3）4 min；（4）固液共存态。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第36题</div>
+        <div class="process">（1）水的沸点是99℃。
+（2）当地大气压比标准大气压低，因为沸点低于100℃，说明气压较低。
+（3）水沸腾时的特点是：吸热但温度保持不变。
+（4）变大
+答：（1）99℃；（2）低于标准大气压；（3）吸热但温度不变；（4）变大。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第37题</div>
+        <div class="process">由 Q = cmΔt 得：
+Δt = Q/(cm) = 4.2×10⁴ ÷ (2.1×10³ × 2) = 10℃
+末温 = -10 + 10 = 0℃
+答：温度升高到0℃。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第38题</div>
+        <div class="process">Q = mλ = 1 × 3.36×10⁵ = 3.36×10⁵ J
+答：需要吸收3.36×10⁵ J的热量。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第39题</div>
+        <div class="process">由 Q = cmΔt 得：
+c = Q/(mΔt) = 1.26×10⁵ ÷ (0.5 × 60) = 4.2×10³ J/(kg·℃)
+答：该液体的比热容为4.2×10³ J/(kg·℃)。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第40题</div>
+        <div class="process">Q = cmΔt = 4.2×10³ × 2 × (100 - 20) = 6.72×10⁵ J
+答：需要吸收6.72×10⁵ J的热量。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第41题</div>
+        <div class="process">冰升温吸热：Q₁ = cmΔt = 2.1×10³ × 1 × 20 = 4.2×10⁴ J
+冰熔化吸热：Q₂ = mλ = 1 × 3.36×10⁵ = 3.36×10⁵ J
+总吸热：Q总 = 4.2×10⁴ + 3.36×10⁵ = 3.78×10⁵ J
+答：总共需要吸收3.78×10⁵ J的热量。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第42题</div>
+        <div class="process">冷水吸热：Q吸 = cmΔt = 4.2×10³ × 5 × (40 - 20) = 4.2×10⁵ J
+水蒸气液化放热 = Q吸 = 4.2×10⁵ J（不计热量损失）
+答：水蒸气液化放出的热量为4.2×10⁵ J。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第43题</div>
+        <div class="process">m = Q/q = 3.6×10⁷ ÷ 2.26×10⁶ ≈ 15.9 kg
+答：每小时至少需要通入约15.9 kg的水蒸气。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第44题</div>
+        <div class="process">冰升温吸热：Q₁ = cmΔt = 2.1×10³ × 0.2 × 5 = 2.1×10³ J
+冰熔化吸热：Q₂ = mλ = 0.2 × 3.36×10⁵ = 6.72×10⁴ J
+剩余热量：Q₃ = 8.4×10⁴ - 2.1×10³ - 6.72×10⁴ = 1.47×10⁴ J
+水升温：Δt = Q₃/(cm) = 1.47×10⁴ ÷ (4.2×10³ × 0.2) = 17.5℃
+末温 = 0 + 17.5 = 17.5℃
+答：冰完全熔化后水的温度为17.5℃。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第45题</div>
+        <div class="process">水蒸气液化放热：Q₁ = m₁L = 0.5 × 2.26×10⁶ = 1.13×10⁶ J
+冷水吸热：Q₂ = cm₂Δt = 4.2×10³ × 2 × (100 - 10) = 7.56×10⁵ J
+因为 Q₁ > Q₂，水蒸气液化后降温放热，最终温度仍为100℃
+（有部分水蒸气未液化，形成饱和汽状态）
+答：最终混合后的温度为100℃。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第46题</div>
+        <div class="process">实际分度值 = 100 ÷ (96 - 4) = 100/92 ≈ 1.087℃
+实际温度 = (27 - 4) × 100/92 = 23 × 100/92 ≈ 25℃
+答：该液体的实际温度约为25℃。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第47题</div>
+        <div class="process">（1）Q吸 = cmΔt = 4.2×10³ × 0.2 × 80 = 6.72×10⁴ J
+（2）有效热量每分钟 = 2.1×10³ × (1 - 20%) = 1680 J/min
+t = 6.72×10⁴ ÷ 1680 = 40 min
+答：（1）需要吸收6.72×10⁴ J的热量；（2）从开始加热到沸腾用了40 min。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第48题</div>
+        <div class="process">冰熔化吸热：Q₁ = mλ = 1 × 3.36×10⁵ = 3.36×10⁵ J
+水升温吸热：Q₂ = cmΔt = 4.2×10³ × 1 × 30 = 1.26×10⁵ J
+总放热 Q = Q₁ + Q₂ = 4.62×10⁵ J
+对液体：Q = c液m液Δt液 = c液 × 2 × 30 = 60c液
+c液 = 4.62×10⁵ ÷ 60 = 7.7×10³ J/(kg·℃)
+答：该液体的比热容为7.7×10³ J/(kg·℃)。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第49题</div>
+        <div class="process">需要热量：Q = cmΔt = 4.2×10³ × 100 × 60 = 2.52×10⁷ J
+方案一（煤加热）：
+m煤 = Q÷(ηq) = 2.52×10⁷ ÷ (0.2 × 3.0×10⁷) = 4.2 kg
+费用₁ = 4.2 × 煤价（若煤价1元/kg则为4.2元）
+方案二（电加热）：
+W = Q/η = 2.52×10⁷ ÷ 0.9 = 2.8×10⁷ J = 7.78 度
+费用₂ = 7.78 × 0.6 ≈ 4.67元
+（2）若煤价低于约1.11元/kg，方案一更经济；否则方案二更经济。
+答：（1）方案一需4.2 kg煤（约4.2元），方案二需约4.67元；（2）煤价低于1.11元/kg时方案一更经济。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第50题</div>
+        <div class="process">空气升温吸热：Q = cmΔt = 1.0×10³ × 12 × 5 = 6.0×10⁴ J
+水凝固放热：m水 = Q/λ = 6.0×10⁴ ÷ 3.36×10⁵ ≈ 0.2 kg
+答：至少需要放0.2 kg的水。</div>
+    </div>
+    
+    <div style="text-align: center; margin-top: 40px; padding: 20px; color: #999; font-size: 13px; border-top: 1px solid #eee;">
+        —— 完 ——
+    </div>
+</div>
+
+</body>
+</html>

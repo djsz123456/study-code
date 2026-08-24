@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>人教版高中数学必修二 · 第八章 立体几何初步</title>
+    <style>
+        /* ========== PDF 样式 ========== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", "SimSun", serif;
+            background-color: #f0f0f0;
+            padding: 20px;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        .page {
+            width: 210mm;
+            min-height: 297mm;
+            background: white;
+            margin: 0 auto 20px;
+            padding: 25mm 20mm;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+            position: relative;
+        }
+        
+        /* ========== 标题样式 ========== */
+        .chapter-title {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #2c5aa0;
+        }
+        
+        .chapter-title .num {
+            font-size: 18px;
+            color: #2c5aa0;
+            font-weight: bold;
+            letter-spacing: 4px;
+        }
+        
+        .chapter-title .name {
+            font-size: 28px;
+            font-weight: bold;
+            margin-top: 8px;
+            letter-spacing: 6px;
+        }
+        
+        .section-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #2c5aa0;
+            margin: 25px 0 12px;
+            padding-left: 12px;
+            border-left: 5px solid #2c5aa0;
+            background: linear-gradient(to right, #eef4ff, transparent);
+            padding-top: 6px;
+            padding-bottom: 6px;
+        }
+        
+        .subsection-title {
+            font-size: 16px;
+            font-weight: bold;
+            margin: 18px 0 10px;
+            color: #444;
+        }
+        
+        /* ========== 正文样式 ========== */
+        p {
+            margin: 8px 0;
+            text-align: justify;
+            font-size: 14px;
+        }
+        
+        /* ========== 表格样式 ========== */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 12px 0;
+            font-size: 13px;
+        }
+        
+        th, td {
+            border: 1px solid #666;
+            padding: 8px 10px;
+            text-align: left;
+        }
+        
+        th {
+            background-color: #eef4ff;
+            font-weight: bold;
+            color: #2c5aa0;
+            text-align: center;
+        }
+        
+        td:first-child {
+            font-weight: bold;
+            background-color: #fafafa;
+            width: 80px;
+            text-align: center;
+        }
+        
+        /* 特殊表格（三列及以上） */
+        .multi-col td:first-child {
+            width: auto;
+        }
+        
+        .multi-col th {
+            font-size: 12px;
+            padding: 6px 8px;
+        }
+        
+        /* ========== 列表样式 ========== */
+        ul, ol {
+            margin: 8px 0 8px 25px;
+            font-size: 14px;
+        }
+        
+        li {
+            margin: 5px 0;
+        }
+        
+        /* ========== 公式样式 ========== */
+        .formula {
+            text-align: center;
+            margin: 12px 0;
+            padding: 10px;
+            background-color: #f8f9fa;
+            border-radius: 4px;
+            font-size: 15px;
+            font-family: "Cambria Math", "STIX", "Times New Roman", serif;
+        }
+        
+        .formula-inline {
+            font-family: "Cambria Math", "STIX", "Times New Roman", serif;
+        }
+        
+        /* ========== 定义/定理框 ========== */
+        .definition-box, .theorem-box {
+            margin: 12px 0;
+            padding: 12px 15px;
+            border-radius: 4px;
+            border-left: 4px solid;
+        }
+        
+        .definition-box {
+            background-color: #fff8e1;
+            border-left-color: #ff9800;
+        }
+        
+        .definition-box .label {
+            font-weight: bold;
+            color: #f57c00;
+            margin-bottom: 6px;
+            font-size: 13px;
+        }
+        
+        .theorem-box {
+            background-color: #e8f5e9;
+            border-left-color: #4caf50;
+        }
+        
+        .theorem-box .label {
+            font-weight: bold;
+            color: #388e3c;
+            margin-bottom: 6px;
+            font-size: 13px;
+        }
+        
+        /* ========== 记忆框架 ========== */
+        .memory-frame {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .memory-frame .frame-title {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            text-align: center;
+            border-bottom: 1px solid rgba(255,255,255,0.3);
+            padding-bottom: 8px;
+        }
+        
+        .memory-frame .frame-content {
+            font-size: 13px;
+            line-height: 2;
+        }
+        
+        .memory-frame .arrow {
+            color: #ffd54f;
+            font-weight: bold;
+        }
+        
+        /* ========== 注意提示 ========== */
+        .note-box {
+            background-color: #fff3cd;
+            border: 1px solid #ffc107;
+            border-radius: 4px;
+            padding: 10px 15px;
+            margin: 12px 0;
+            font-size: 13px;
+        }
+        
+        .note-box::before {
+            content: "💡 注意";
+            font-weight: bold;
+            color: #856404;
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        /* ========== 页脚 ========== */
+        .page-footer {
+            position: absolute;
+            bottom: 15mm;
+            right: 20mm;
+            font-size: 12px;
+            color: #999;
+        }
+        
+        /* ========== 打印样式 ========== */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .page {
+                box-shadow: none;
+                margin: 0;
+                page-break-after: always;
+            }
+            
+            .page:last-of-type {
+                page-break-after: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ===== 第1页 ===== -->
+<div class="page">
+    <div class="chapter-title">
+        <div class="num">第八章</div>
+        <div class="name">立体几何初步</div>
+    </div>
+    
+    <div class="section-title">8.1 基本立体图形</div>
+    
+    <div class="subsection-title">1. 多面体</div>
+    
+    <table>
+        <tr>
+            <th>几何体</th>
+            <th>结构特征</th>
+        </tr>
+        <tr>
+            <td>棱柱</td>
+            <td>有两个面互相平行（<b>底面</b>），其余各面都是四边形，且每相邻两个四边形的公共边互相平行</td>
+        </tr>
+        <tr>
+            <td>棱锥</td>
+            <td>有一个面是多边形（<b>底面</b>），其余各面是有一个公共顶点的三角形</td>
+        </tr>
+        <tr>
+            <td>棱台</td>
+            <td>用平行于棱锥底面的平面去截棱锥，底面和截面之间的部分</td>
+        </tr>
+    </table>
+    
+    <div class="subsection-title">2. 旋转体</div>
+    
+    <table>
+        <tr>
+            <th>几何体</th>
+            <th>结构特征</th>
+        </tr>
+        <tr>
+            <td>圆柱</td>
+            <td>以矩形的一边所在直线为旋转轴，其余三边旋转形成的曲面围成的几何体</td>
+        </tr>
+        <tr>
+            <td>圆锥</td>
+            <td>以直角三角形的一条直角边所在直线为旋转轴，其余两边旋转形成的曲面围成的几何体</td>
+        </tr>
+        <tr>
+            <td>圆台</td>
+            <td>用平行于圆锥底面的平面去截圆锥，底面和截面之间的部分</td>
+        </tr>
+        <tr>
+            <td>球</td>
+            <td>以半圆的直径所在直线为旋转轴，半圆面旋转一周形成的曲面围成的几何体</td>
+        </tr>
+    </table>
+    
+    <div class="subsection-title">3. 常用术语</div>
+    
+    <ul>
+        <li><b>底面</b>：棱柱 / 棱锥 / 棱台的平行面或多面体的底部</li>
+        <li><b>侧面</b>：除底面外的其余各面</li>
+        <li><b>侧棱</b>：棱柱 / 棱锥中相邻侧面的公共边</li>
+        <li><b>顶点</b>：棱的交点</li>
+        <li><b>高</b>：底面到对面（或顶点）的距离</li>
+        <li><b>母线</b>：旋转体中，形成曲面的那条动线段（圆锥的母线均过顶点）</li>
+    </ul>
+    
+    <div class="section-title">8.2 立体图形的直观图</div>
+    
+    <div class="subsection-title">斜二测画法规则</div>
+    
+    <ol>
+        <li><b>建系</b>：在原图形中取互相垂直的 <span class="formula-inline">x</span> 轴和 <span class="formula-inline">y</span> 轴，画直观图时取 <span class="formula-inline">∠x'O'y' = 45°</span>（或 <span class="formula-inline">135°</span>）</li>
+        <li><b>平行性不变</b>：原图中平行的线段在直观图中仍平行</li>
+        <li><b>长度规则</b>：
+            <ul>
+                <li><span class="formula-inline">x'</span> 轴方向：长度保持不变</li>
+                <li><span class="formula-inline">y'</span> 轴方向：长度变为原来的一半</li>
+                <li><span class="formula-inline">z'</span> 轴方向（竖直）：长度保持不变</li>
+            </ul>
+        </li>
+        <li><b>角度</b>：原图中 <span class="formula-inline">90°</span> 的角在直观图中一般不再是直角</li>
+    </ol>
+    
+    <div class="page-footer">1</div>
+</div>
+
+<!-- ===== 第2页 ===== -->
+<div class="page">
+    <div class="section-title">8.2 立体图形的直观图（续）</div>
+    
+    <div class="subsection-title">水平放置的平面图形的画法</div>
+    
+    <ul>
+        <li>正三角形的直观图是<b>钝角三角形</b></li>
+        <li>正方形的直观图是<b>平行四边形</b></li>
+        <li>圆的直观图是<b>椭圆</b></li>
+    </ul>
+    
+    <div class="subsection-title">空间几何体的直观图</div>
+    
+    <ul>
+        <li>在斜二测基础上增加 <span class="formula-inline">z'</span> 轴（竖直方向），长度不变</li>
+        <li>画多面体：先画底面直观图，再沿 <span class="formula-inline">z'</span> 轴方向"拉高"</li>
+    </ul>
+    
+    <div class="note-box">
+        直观图不是实际形状，不能直接度量长度和角度。直观图用于辅助想象，计算必须用原几何体的真实数据。
+    </div>
+    
+    <div class="section-title">8.3 简单几何体的表面积与体积</div>
+    
+    <div class="subsection-title">1. 柱体</div>
+    
+    <table class="multi-col">
+        <tr>
+            <th>几何体</th>
+            <th>侧面积</th>
+            <th>表面积</th>
+            <th>体积</th>
+        </tr>
+        <tr>
+            <td>棱柱</td>
+            <td><span class="formula-inline">S<sub>侧</sub> = C<sub>直</sub> · h</span>（直棱柱）</td>
+            <td><span class="formula-inline">S<sub>表</sub> = S<sub>侧</sub> + 2S<sub>底</sub></span></td>
+            <td><span class="formula-inline">V = S<sub>底</sub> · h</span></td>
+        </tr>
+        <tr>
+            <td>圆柱</td>
+            <td><span class="formula-inline">S<sub>侧</sub> = 2πrh</span></td>
+            <td><span class="formula-inline">S<sub>表</sub> = 2πrh + 2πr²</span></td>
+            <td><span class="formula-inline">V = πr²h</span></td>
+        </tr>
+    </table>
+    
+    <div class="subsection-title">2. 锥体</div>
+    
+    <table class="multi-col">
+        <tr>
+            <th>几何体</th>
+            <th>侧面积</th>
+            <th>表面积</th>
+            <th>体积</th>
+        </tr>
+        <tr>
+            <td>棱锥</td>
+            <td><span class="formula-inline">S<sub>侧</sub> = ½C<sub>底</sub> · h<sub>斜</sub></span></td>
+            <td><span class="formula-inline">S<sub>表</sub> = S<sub>侧</sub> + S<sub>底</sub></span></td>
+            <td><span class="formula-inline">V = ⅓S<sub>底</sub> · h</span></td>
+        </tr>
+        <tr>
+            <td>圆锥</td>
+            <td><span class="formula-inline">S<sub>侧</sub> = πrl</span>（<span class="formula-inline">l</span> 为母线）</td>
+            <td><span class="formula-inline">S<sub>表</sub> = πrl + πr²</span></td>
+            <td><span class="formula-inline">V = ⅓πr²h</span></td>
+        </tr>
+    </table>
+    
+    <div class="page-footer">2</div>
+</div>
+
+<!-- ===== 第3页 ===== -->
+<div class="page">
+    <div class="section-title">8.3 简单几何体的表面积与体积（续）</div>
+    
+    <div class="subsection-title">3. 台体</div>
+    
+    <table class="multi-col">
+        <tr>
+            <th>几何体</th>
+            <th>体积</th>
+        </tr>
+        <tr>
+            <td>棱台</td>
+            <td><span class="formula-inline">V = ⅓h(S<sub>上</sub> + S<sub>下</sub> + √(S<sub>上</sub>S<sub>下</sub>))</span></td>
+        </tr>
+        <tr>
+            <td>圆台</td>
+            <td><span class="formula-inline">V = ⅓πh(R² + Rr + r²)</span></td>
+        </tr>
+    </table>
+    
+    <div class="subsection-title">4. 球</div>
+    
+    <table>
+        <tr>
+            <th>公式</th>
+            <th>表达式</th>
+        </tr>
+        <tr>
+            <td>表面积</td>
+            <td><span class="formula-inline">S = 4πR²</span></td>
+        </tr>
+        <tr>
+            <td>体积</td>
+            <td><span class="formula-inline">V = ⅔πR³</span></td>
+        </tr>
+    </table>
+    
+    <div class="subsection-title">5. 祖暅原理</div>
+    
+    <div class="theorem-box">
+        <div class="label">祖暅原理</div>
+        <p><b>"幂势既同，则积不容异"</b></p>
+        <p>夹在两个平行平面间的两个几何体，如果被任意与这两个平面平行的平面所截得的两个截面的面积总相等，那么这两个几何体的体积相等。</p>
+    </div>
+    
+    <ul>
+        <li><b>核心思想</b>：等高处截面积相等 → 体积相等</li>
+        <li><b>应用</b>：推导柱体、锥体体积公式的理论依据</li>
+    </ul>
+    
+    <div class="section-title">8.4 空间点、直线、平面之间的位置关系</div>
+    
+    <div class="subsection-title">1. 平面的基本性质（三大公理）</div>
+    
+    <div class="definition-box">
+        <div class="label">公理1</div>
+        <p>如果一条直线上的两点在一个平面内，那么这条直线在此平面内。</p>
+        <div class="formula"><span class="formula-inline">A ∈ α, B ∈ α ⇒ 直线 AB ⊂ α</span></div>
+    </div>
+    
+    <div class="definition-box">
+        <div class="label">公理2</div>
+        <p>过不在一条直线上的三点，有且只有一个平面。</p>
+        <div class="formula"><span class="formula-inline">A, B, C 不共线 ⇒ ∃! 平面 α 使 A, B, C ∈ α</span></div>
+    </div>
+    
+    <div class="definition-box">
+        <div class="label">公理3</div>
+        <p>如果两个不重合的平面有一个公共点，那么它们有且只有一条过该点的公共直线。</p>
+        <div class="formula"><span class="formula-inline">P ∈ α ∩ β ⇒ α ∩ β = 直线 l 且 P ∈ l</span></div>
+    </div>
+    
+    <div class="page-footer">3</div>
+</div>
+
+<!-- ===== 第4页 ===== -->
+<div class="page">
+    <div class="section-title">8.4 空间点、直线、平面之间的位置关系（续）</div>
+    
+    <div class="subsection-title">2. 三个推论（由公理2推出）</div>
+    
+    <table>
+        <tr>
+            <th>推论</th>
+            <th>内容</th>
+        </tr>
+        <tr>
+            <td>推论1</td>
+            <td>经过一条直线和直线外一点，有且只有一个平面</td>
+        </tr>
+        <tr>
+            <td>推论2</td>
+            <td>经过两条相交直线，有且只有一个平面</td>
+        </tr>
+        <tr>
+            <td>推论3</td>
+            <td>经过两条平行直线，有且只有一个平面</td>
+        </tr>
+    </table>
+    
+    <div class="subsection-title">3. 空间中两直线的位置关系</div>
+    
+    <table>
+        <tr>
+            <th>位置关系</th>
+            <th>定义</th>
+            <th>符号</th>
+        </tr>
+        <tr>
+            <td>相交</td>
+            <td>有且只有一个公共点</td>
+            <td><span class="formula-inline">a ∩ b = P</span></td>
+        </tr>
+        <tr>
+            <td>平行</td>
+            <td>无公共点，且在同一平面内</td>
+            <td><span class="formula-inline">a ∥ b</span></td>
+        </tr>
+        <tr>
+            <td>异面</td>
+            <td>不同在任何一个平面内（既不平行也不相交）</td>
+            <td><span class="formula-inline">a, b 异面</span></td>
+        </tr>
+    </table>
+    
+    <div class="subsection-title">4. 异面直线的判定</div>
+    
+    <ul>
+        <li><b>定义法</b>：不同在任何一个平面内</li>
+        <li><b>判定定理</b>：过平面内一点与平面外一点的直线，和这个平面内不经过该点的直线是异面直线</li>
+    </ul>
+    
+    <div class="subsection-title">5. 直线与平面的位置关系</div>
+    
+    <table>
+        <tr>
+            <th>位置关系</th>
+            <th>定义</th>
+            <th>符号</th>
+        </tr>
+        <tr>
+            <td>直线在平面内</td>
+            <td>有无数个公共点</td>
+            <td><span class="formula-inline">a ⊂ α</span></td>
+        </tr>
+        <tr>
+            <td>直线与平面相交</td>
+            <td>有且只有一个公共点</td>
+            <td><span class="formula-inline">a ∩ α = P</span></td>
+        </tr>
+        <tr>
+            <td>直线与平面平行</td>
+            <td>没有公共点</td>
+            <td><span class="formula-inline">a ∥ α</span></td>
+        </tr>
+    </table>
+    
+    <div class="subsection-title">6. 平面与平面的位置关系</div>
+    
+    <table>
+        <tr>
+            <th>位置关系</th>
+            <th>定义</th>
+            <th>符号</th>
+        </tr>
+        <tr>
+            <td>两平面平行</td>
+            <td>没有公共点</td>
+            <td><span class="formula-inline">α ∥ β</span></td>
+        </tr>
+        <tr>
+            <td>两平面相交</td>
+            <td>有一条公共直线</td>
+            <td><span class="formula-inline">α ∩ β = l</span></td>
+        </tr>
+    </table>
+    
+    <div class="page-footer">4</div>
+</div>
+
+<!-- ===== 第5页 ===== -->
+<div class="page">
+    <div class="section-title">8.5 空间直线、平面的平行</div>
+    
+    <div class="subsection-title">1. 线线平行</div>
+    
+    <div class="theorem-box">
+        <div class="label">判定定理（平行线的传递性）</div>
+        <p>平行于同一条直线的两条直线互相平行。</p>
+        <div class="formula"><span class="formula-inline">a ∥ b, b ∥ c ⇒ a ∥ c</span></div>
+    </div>
+    
+    <ul>
+        <li><b>中位线定理</b>：三角形中位线平行于第三边且等于第三边的一半</li>
+        <li><b>平行线分线段成比例定理</b>：三条平行线截两条直线，所得对应线段成比例</li>
+    </ul>
+    
+    <div class="subsection-title">2. 线面平行</div>
+    
+    <div class="theorem-box">
+        <div class="label">判定定理</div>
+        <p>如果平面外一条直线与此平面内的一条直线平行，那么该直线与此平面平行。</p>
+        <div class="formula"><span class="formula-inline">a ⊄ α, b ⊂ α, a ∥ b ⇒ a ∥ α</span></div>
+    </div>
+    
+    <div class="theorem-box">
+        <div class="label">性质定理</div>
+        <p>如果一条直线与一个平面平行，经过这条直线的平面与该平面相交，那么这条直线就和交线平行。</p>
+        <div class="formula"><span class="formula-inline">a ∥ α, a ⊂ β, α ∩ β = l ⇒ a ∥ l</span></div>
+    </div>
+    
+    <div class="subsection-title">3. 面面平行</div>
+    
+    <div class="theorem-box">
+        <div class="label">判定定理1</div>
+        <p>如果一个平面内的两条相交直线都平行于另一个平面，那么这两个平面平行。</p>
+        <div class="formula"><span class="formula-inline">a ⊂ α, b ⊂ α, a ∩ b = P, a ∥ β, b ∥ β ⇒ α ∥ β</span></div>
+    </div>
+    
+    <div class="theorem-box">
+        <div class="label">判定定理2</div>
+        <p>垂直于同一条直线的两个平面平行。</p>
+        <div class="formula"><span class="formula-inline">a ⊥ α, a ⊥ β ⇒ α ∥ β</span></div>
+    </div>
+    
+    <div class="page-footer">5</div>
+</div>
+
+<!-- ===== 第6页 ===== -->
+<div class="page">
+    <div class="section-title">8.5 空间直线、平面的平行（续）</div>
+    
+    <div class="subsection-title">面面平行的性质定理</div>
+    
+    <div class="theorem-box">
+        <div class="label">性质定理1</div>
+        <p>如果两个平行平面同时和第三个平面相交，那么它们的交线平行。</p>
+        <div class="formula"><span class="formula-inline">α ∥ β, α ∩ γ = a, β ∩ γ = b ⇒ a ∥ b</span></div>
+    </div>
+    
+    <ul>
+        <li><b>性质定理2</b>：夹在两个平行平面间的平行线段相等</li>
+        <li><b>性质定理3</b>：如果一条直线垂直于两个平行平面中的一个，那么它也垂直于另一个
+            <div class="formula"><span class="formula-inline">α ∥ β, l ⊥ α ⇒ l ⊥ β</span></div>
+        </li>
+    </ul>
+    
+    <div class="section-title">8.6 空间直线、平面的垂直</div>
+    
+    <div class="subsection-title">1. 线线垂直</div>
+    
+    <p><b>定义</b>：若两条直线所成角为 <span class="formula-inline">90°</span>，则称这两条直线互相垂直（<b>包括异面垂直</b>）。</p>
+    
+    <p><b>判定</b>：</p>
+    <ul>
+        <li>勾股定理逆定理</li>
+        <li>线面垂直 ⇒ 线线垂直（见下文）</li>
+    </ul>
+    
+    <div class="subsection-title">2. 线面垂直</div>
+    
+    <div class="definition-box">
+        <div class="label">定义</div>
+        <p>如果一条直线和一个平面内的<b>任意一条</b>直线都垂直，称这条直线和这个平面互相垂直。</p>
+    </div>
+    
+    <div class="theorem-box">
+        <div class="label">判定定理</div>
+        <p>如果一条直线和一个平面内的两条相交直线都垂直，那么该直线与此平面垂直。</p>
+        <div class="formula"><span class="formula-inline">m ⊂ α, n ⊂ α, m ∩ n = P, l ⊥ m, l ⊥ n ⇒ l ⊥ α</span></div>
+    </div>
+    
+    <div class="theorem-box">
+        <div class="label">重要推论</div>
+        <p>如果在两条平行直线中，有一条垂直于一个平面，那么另一条也垂直于这个平面。</p>
+        <div class="formula"><span class="formula-inline">a ∥ b, a ⊥ α ⇒ b ⊥ α</span></div>
+    </div>
+    
+    <div class="page-footer">6</div>
+</div>
+
+<!-- ===== 第7页 ===== -->
+<div class="page">
+    <div class="section-title">8.6 空间直线、平面的垂直（续）</div>
+    
+    <div class="subsection-title">线面垂直的性质定理</div>
+    
+    <div class="theorem-box">
+        <div class="label">性质定理1</div>
+        <p>垂直于同一个平面的两条直线平行。</p>
+        <div class="formula"><span class="formula-inline">a ⊥ α, b ⊥ α ⇒ a ∥ b</span></div>
+    </div>
+    
+    <ul>
+        <li><b>性质定理2</b>：如果两条平行线中的一条垂直于一个平面，那么另一条也垂直于该平面</li>
+        <li><b>性质定理3</b>：垂直于同一条直线的两个平面互相平行
+            <div class="formula"><span class="formula-inline">a ⊥ α, a ⊥ β ⇒ α ∥ β</span></div>
+        </li>
+    </ul>
+    
+    <div class="theorem-box">
+        <div class="label">线面垂直 ⇒ 线线垂直</div>
+        <p>如果一条直线垂直于一个平面，那么这条直线垂直于平面内的所有直线。</p>
+        <div class="formula"><span class="formula-inline">l ⊥ α, m ⊂ α ⇒ l ⊥ m</span></div>
+    </div>
+    
+    <div class="subsection-title">3. 面面垂直</div>
+    
+    <div class="definition-box">
+        <div class="label">定义</div>
+        <p>两个平面相交，如果它们所成的二面角是直二面角（即平面角为 <span class="formula-inline">90°</span>），称这两个平面互相垂直。</p>
+    </div>
+    
+    <div class="theorem-box">
+        <div class="label">判定定理</div>
+        <p>如果一个平面经过另一个平面的一条垂线，那么这两个平面互相垂直。</p>
+        <div class="formula"><span class="formula-inline">l ⊥ α, l ⊂ β ⇒ α ⊥ β</span></div>
+    </div>
+    
+    <div class="theorem-box">
+        <div class="label">性质定理1</div>
+        <p>如果两个平面互相垂直，那么在一个平面内垂直于它们交线的直线垂直于另一个平面。</p>
+        <div class="formula"><span class="formula-inline">α ⊥ β, α ∩ β = l, a ⊂ α, a ⊥ l ⇒ a ⊥ β</span></div>
+    </div>
+    
+    <div class="theorem-box">
+        <div class="label">性质定理2</div>
+        <p>如果两个平面互相垂直，那么垂直于其中一个平面的直线要么平行于另一个平面，要么在另一个平面内。</p>
+        <div class="formula"><span class="formula-inline">α ⊥ β, l ⊥ α ⇒ l ∥ β 或 l ⊂ β</span></div>
+    </div>
+    
+    <div class="page-footer">7</div>
+</div>
+
+<!-- ===== 第8页 ===== -->
+<div class="page">
+    <div class="section-title">8.6 空间直线、平面的垂直（续）</div>
+    
+    <div class="subsection-title">4. 三种距离的求法（补充）</div>
+    
+    <table>
+        <tr>
+            <th>距离类型</th>
+            <th>求法要点</th>
+        </tr>
+        <tr>
+            <td>点到直线</td>
+            <td>作垂线，构造直角三角形</td>
+        </tr>
+        <tr>
+            <td>点到平面</td>
+            <td>作垂线段，利用线面垂直</td>
+        </tr>
+        <tr>
+            <td>异面直线</td>
+            <td>找公垂线段，或转化为线面距离</td>
+        </tr>
+    </table>
+    
+    <div class="memory-frame">
+        <div class="frame-title">📌 综合关系图（记忆框架）</div>
+        <div class="frame-content">
+            <b>平行体系：</b><br>
+            　　线线平行 <span class="arrow">→</span> 线面平行 <span class="arrow">→</span> 面面平行　<span style="opacity:0.7">（判定方向）</span><br>
+            　　面面平行 <span class="arrow">→</span> 线面平行 <span class="arrow">→</span> 线线平行　<span style="opacity:0.7">（性质方向）</span><br><br>
+            <b>垂直体系：</b><br>
+            　　线线垂直 <span class="arrow">→</span> 线面垂直 <span class="arrow">→</span> 面面垂直　<span style="opacity:0.7">（判定方向）</span><br>
+            　　面面垂直 <span class="arrow">→</span> 线面垂直 <span class="arrow">→</span> 线线垂直　<span style="opacity:0.7">（性质方向）</span>
+        </div>
+    </div>
+    
+    <div class="note-box">
+        本章核心思想：将空间问题转化为平面问题处理。证明平行与垂直时，牢记"由低维推高维"（判定）和"由高维降低维"（性质）的双向思维路径。
+    </div>
+    
+    <div class="page-footer">8</div>
+</div>
+
+</body>
+</html>

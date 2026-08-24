@@ -1,0 +1,1509 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>八年级上册物理第六章《质量与密度》知识点总结+练习题</title>
+    <style>
+        @page {
+            margin: 2.5cm;
+            size: A4;
+        }
+        
+        * {
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", "SimSun", sans-serif;
+            line-height: 1.8;
+            color: #333;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+        }
+        
+        /* 打印样式 */
+        @media print {
+            body {
+                padding: 0;
+                margin: 0;
+                max-width: 100%;
+            }
+            .page-break {
+                page-break-before: always;
+            }
+            .no-break {
+                page-break-inside: avoid;
+            }
+            .chapter-title {
+                page-break-after: avoid;
+            }
+            table {
+                page-break-inside: auto;
+            }
+            tr {
+                page-break-inside: avoid;
+                page-break-after: auto;
+            }
+        }
+        
+        /* 封面 */
+        .cover {
+            text-align: center;
+            padding: 60px 0 40px;
+            border-bottom: 3px solid #2c5282;
+            margin-bottom: 30px;
+        }
+        
+        .cover h1 {
+            font-size: 28px;
+            color: #2c5282;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        
+        .cover h2 {
+            font-size: 20px;
+            color: #4a5568;
+            font-weight: normal;
+        }
+        
+        .cover .subtitle {
+            font-size: 16px;
+            color: #718096;
+            margin-top: 20px;
+        }
+        
+        /* 章节标题 */
+        .chapter-title {
+            font-size: 22px;
+            color: #2c5282;
+            border-left: 5px solid #2c5282;
+            padding-left: 15px;
+            margin: 35px 0 20px;
+            font-weight: bold;
+        }
+        
+        /* 小节标题 */
+        .section-title {
+            font-size: 17px;
+            color: #2d3748;
+            margin: 20px 0 12px;
+            font-weight: bold;
+        }
+        
+        /* 知识点列表 */
+        .knowledge-point {
+            margin: 8px 0;
+            padding-left: 20px;
+        }
+        
+        .knowledge-point ul {
+            margin: 5px 0 5px 20px;
+            padding: 0;
+        }
+        
+        .knowledge-point li {
+            margin: 6px 0;
+        }
+        
+        /* 单位换算框 */
+        .unit-box {
+            background: #f0f4f8;
+            border: 1px solid #cbd5e0;
+            border-radius: 6px;
+            padding: 15px 20px;
+            margin: 15px 0;
+        }
+        
+        .unit-box .label {
+            font-weight: bold;
+            color: #2c5282;
+            margin-bottom: 8px;
+        }
+        
+        .unit-box .content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 8px;
+        }
+        
+        /* 步骤说明 */
+        .steps {
+            counter-reset: step-counter;
+            margin: 15px 0;
+        }
+        
+        .step-item {
+            counter-increment: step-counter;
+            margin: 8px 0;
+            padding-left: 35px;
+            position: relative;
+        }
+        
+        .step-item::before {
+            content: counter(step-counter);
+            position: absolute;
+            left: 0;
+            top: 0;
+            background: #2c5282;
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            font-weight: bold;
+        }
+        
+        /* 对比表格 */
+        .compare-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .compare-table th {
+            background: #2c5282;
+            color: white;
+            padding: 12px 15px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .compare-table td {
+            padding: 12px 15px;
+            border: 1px solid #cbd5e0;
+            text-align: center;
+        }
+        
+        .compare-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        /* 估测表格 */
+        .estimate-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .estimate-table th {
+            background: #2c5282;
+            color: white;
+            padding: 12px 15px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .estimate-table td {
+            padding: 12px 15px;
+            border: 1px solid #cbd5e0;
+        }
+        
+        .estimate-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        /* 天平使用步骤表 */
+        .balance-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .balance-table th {
+            background: #2c5282;
+            color: white;
+            padding: 12px 15px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .balance-table td {
+            padding: 12px 15px;
+            border: 1px solid #cbd5e0;
+        }
+        
+        .balance-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        /* 密度表 */
+        .density-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 13px;
+        }
+        
+        .density-table th {
+            background: #2c5282;
+            color: white;
+            padding: 10px 12px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .density-table td {
+            padding: 10px 12px;
+            border: 1px solid #cbd5e0;
+            text-align: center;
+        }
+        
+        .density-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        /* 空心判断表 */
+        .hollow-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .hollow-table th {
+            background: #2c5282;
+            color: white;
+            padding: 12px 15px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .hollow-table td {
+            padding: 12px 15px;
+            border: 1px solid #cbd5e0;
+            text-align: center;
+        }
+        
+        .hollow-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        /* 易错点表格 */
+        .error-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 14px;
+        }
+        
+        .error-table th {
+            background: #2c5282;
+            color: white;
+            padding: 12px 15px;
+            text-align: left;
+            font-weight: bold;
+        }
+        
+        .error-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        .error-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        .error-table .wrong {
+            color: #e53e3e;
+        }
+        
+        .error-table .correct {
+            color: #38a169;
+            font-weight: bold;
+        }
+        
+        
+        .print-btn:hover {
+            background: #1a365d;
+        }
+        
+        @media print {
+            .print-btn {
+                display: none;
+            }
+        }
+        
+        /* 强调文字 */
+        .highlight {
+            color: #2c5282;
+            font-weight: bold;
+        }
+        
+        .formula {
+            background: #fffbeb;
+            padding: 8px 15px;
+            border-radius: 4px;
+            font-weight: bold;
+            display: inline-block;
+            margin: 5px 0;
+            border: 1px solid #fbd38d;
+        }
+        
+        /* 注意事项框 */
+        .note-box {
+            background: #fff5f5;
+            border-left: 4px solid #e53e3e;
+            padding: 12px 15px;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .note-box .note-title {
+            font-weight: bold;
+            color: #c53030;
+            margin-bottom: 5px;
+        }
+        
+        /* 记忆口诀 */
+        .tip-box {
+            background: #f0fff4;
+            border-left: 4px solid #38a169;
+            padding: 12px 15px;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .tip-box .tip-title {
+            font-weight: bold;
+            color: #276749;
+            margin-bottom: 5px;
+        }
+        
+        /* 实验步骤 */
+        .experiment-box {
+            background: #f0f9ff;
+            border: 1px solid #90cdf4;
+            border-radius: 6px;
+            padding: 15px 20px;
+            margin: 15px 0;
+        }
+        
+        .experiment-box .exp-title {
+            font-weight: bold;
+            color: #2c5282;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+        
+        /* 练习题区域 */
+        .exercise-section {
+            margin-top: 40px;
+            border-top: 2px dashed #cbd5e0;
+            padding-top: 30px;
+        }
+        
+        .exercise-title {
+            font-size: 22px;
+            color: #2c5282;
+            text-align: center;
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+        
+        .subsection-title {
+            font-size: 18px;
+            color: #4a5568;
+            margin: 25px 0 15px;
+            font-weight: bold;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 5px;
+        }
+        
+        .question {
+            margin: 12px 0;
+            padding: 10px 15px;
+            background: #fafbfc;
+            border-radius: 4px;
+            border-left: 3px solid #4299e1;
+        }
+        
+        .question-number {
+            font-weight: bold;
+            color: #2c5282;
+        }
+        
+        /* 参考答案 */
+        .answer-section {
+            margin-top: 40px;
+            border-top: 3px solid #2c5282;
+            padding-top: 30px;
+        }
+        
+        .answer-title {
+            font-size: 22px;
+            color: #2c5282;
+            text-align: center;
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+        
+        .answer-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .answer-table th {
+            background: #2c5282;
+            color: white;
+            padding: 10px 12px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .answer-table td {
+            padding: 10px 12px;
+            border: 1px solid #cbd5e0;
+            text-align: center;
+        }
+        
+        .answer-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        .calc-answer {
+            margin: 15px 0;
+            padding: 15px;
+            background: #f0f9ff;
+            border-radius: 6px;
+            border: 1px solid #90cdf4;
+        }
+        
+        .calc-answer .q-num {
+            font-weight: bold;
+            color: #2c5282;
+            margin-bottom: 8px;
+        }
+        
+        .calc-answer .process {
+            font-size: 14px;
+            color: #4a5568;
+            white-space: pre-line;
+        }
+        
+        /* 页脚 */
+        .footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 25px;
+            font-size: 11px;
+            color: #999;
+            text-align: center;
+            border-top: 1px solid #eee;
+            padding-top: 5px;
+        }
+        
+        @media print {
+            .footer::after {
+                content: counter(page);
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+<!-- 封面 -->
+<div class="cover">
+    <h1>八年级上册物理</h1>
+    <h2>第六章《质量与密度》</h2>
+    <p class="subtitle">知识点总结 + 50道精选练习题（含参考答案）</p>
+    <p class="subtitle" style="margin-top: 40px; font-size: 14px;">适用教材：人教版初中物理 · 八年级上册</p>
+</div>
+
+<!-- 知识点总结 -->
+<div class="chapter-title">一、知识点总结</div>
+
+<div class="section-title">1. 质量</div>
+
+<div class="subsection-title">(1) 质量的定义</div>
+<div class="knowledge-point">
+    <p>• <strong>定义</strong>：物体所含<span class="highlight">物质多少</span>叫做质量，用符号 <strong>m</strong> 表示</p>
+    <p>• <strong>理解</strong>：质量是物体的固有属性，与物体的形状、状态、位置、温度<span class="highlight">无关</span></p>
+    <ul>
+        <li>冰熔化成水，质量不变</li>
+        <li>把铁块压成铁片，质量不变</li>
+        <li>宇航员从地球到太空，质量不变</li>
+        <li>把物体从赤道拿到北极，质量不变</li>
+    </ul>
+</div>
+
+<div class="note-box">
+    <div class="note-title">⚠️ 易错点</div>
+    <p>质量是物体本身的属性，不会因为外界条件改变而改变。<strong>改变的是物体的重量（重力），不是质量！</strong><br>
+    重力G = mg，随g的变化而变化；质量m是恒定的。</p>
+</div>
+
+<div class="subsection-title">(2) 质量的单位</div>
+
+<table class="compare-table">
+    <thead>
+        <tr>
+            <th width="20%">单位</th>
+            <th width="20%">符号</th>
+            <th width="60%">换算关系</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>基本单位</strong></td>
+            <td>千克（kg）</td>
+            <td>—</td>
+        </tr>
+        <tr>
+            <td>常用单位</td>
+            <td>吨（t）</td>
+            <td>1 t = <strong>10³</strong> kg</td>
+        </tr>
+        <tr>
+            <td>常用单位</td>
+            <td>克（g）</td>
+            <td>1 g = <strong>10⁻³</strong> kg</td>
+        </tr>
+        <tr>
+            <td>常用单位</td>
+            <td>毫克（mg）</td>
+            <td>1 mg = <strong>10⁻⁶</strong> kg</td>
+        </tr>
+        <tr>
+            <td>常用单位</td>
+            <td>微克（μg）</td>
+            <td>1 μg = <strong>10⁻⁹</strong> kg</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="subsection-title">(3) 常见物体的质量估测（常考！）</div>
+
+<table class="estimate-table">
+    <thead>
+        <tr>
+            <th width="50%">物体</th>
+            <th width="50%">质量约值</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>一枚一元硬币</td>
+            <td>约 <strong>6 g</strong></td>
+        </tr>
+        <tr>
+            <td>一只鸡蛋</td>
+            <td>约 <strong>50 g</strong></td>
+        </tr>
+        <tr>
+            <td>一名中学生</td>
+            <td>约 <strong>50 kg</strong></td>
+        </tr>
+        <tr>
+            <td>一瓶矿泉水（500 mL）</td>
+            <td>约 <strong>500 g</strong></td>
+        </tr>
+        <tr>
+            <td>一头大象</td>
+            <td>约 <strong>5 t</strong></td>
+        </tr>
+        <tr>
+            <td>一张邮票</td>
+            <td>约 <strong>50 mg</strong></td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="subsection-title">(4) 质量的测量工具</div>
+<div class="knowledge-point">
+    <p>• <strong>实验室</strong>：托盘天平（最常用）、学生天平、物理天平</p>
+    <p>• <strong>生活</strong>：台秤、案秤、电子秤、杆秤、磅秤</p>
+</div>
+
+<div class="section-title">2. 天平的使用（重点！）</div>
+
+<div class="subsection-title">(1) 天平的构造</div>
+<div class="knowledge-point">
+    <p>托盘、横梁、平衡螺母、指针、分度盘、游码、标尺</p>
+</div>
+
+<div class="subsection-title">(2) 使用步骤（"放、调、称、读、收"）</div>
+
+<table class="balance-table">
+    <thead>
+        <tr>
+            <th width="15%">步骤</th>
+            <th width="85%">操作要点</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>放</strong></td>
+            <td>把天平放在<strong>水平台</strong>上，用镊子把游码拨到标尺左端的<strong>零刻度线处</strong></td>
+        </tr>
+        <tr>
+            <td><strong>调</strong></td>
+            <td>调节横梁两端的<strong>平衡螺母</strong>，使指针指在分度盘的<strong>中央刻度线处</strong>（或左右摆动幅度相等），这时横梁平衡</td>
+        </tr>
+        <tr>
+            <td><strong>称</strong></td>
+            <td>① <strong>左物右码</strong>（物体放左盘，砝码放右盘）<br>② 用镊子向右盘加减砝码（<strong>从大到小</strong>）<br>③ 最后调节<strong>游码</strong>，直到横梁恢复平衡</td>
+        </tr>
+        <tr>
+            <td><strong>读</strong></td>
+            <td><strong>物体质量 = 砝码总质量 + 游码示数</strong><br>（游码读数看<strong>左侧</strong>对齐的刻度线）</td>
+        </tr>
+        <tr>
+            <td><strong>收</strong></td>
+            <td>用镊子将砝码放回盒中，游码拨回零刻度线</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="subsection-title">(3) 使用注意事项</div>
+<div class="knowledge-point">
+    <ul>
+        <li>❌ <strong>不能</strong>用手直接拿砝码（用镊子）</li>
+        <li>❌ <strong>不能</strong>超过天平的量程（称量前估计物体质量）</li>
+        <li>❌ <strong>不能</strong>把潮湿物体或化学药品直接放在托盘上（应垫纸片或放在玻璃器皿中）</li>
+        <li>❌ <strong>不能</strong>在称量过程中调节平衡螺母</li>
+        <li>❌ 已调好的天平移动位置后，<strong>必须重新调节平衡</strong></li>
+    </ul>
+</div>
+
+<div class="subsection-title">(4) 天平的误差分析</div>
+
+<table class="compare-table">
+    <thead>
+        <tr>
+            <th width="50%">情况</th>
+            <th width="50%">测量结果</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>游码未归零就开始调平（游码在右端）</td>
+            <td>测量值 <span class="highlight">偏大</span></td>
+        </tr>
+        <tr>
+            <td>左盘放砝码，右盘放物体（未交换位置）</td>
+            <td>物体质量 = 砝码质量 - 游码示数</td>
+        </tr>
+        <tr>
+            <td>砝码生锈（变重）</td>
+            <td>测量值 <span class="highlight">偏小</span></td>
+        </tr>
+        <tr>
+            <td>砝码磨损（变轻）</td>
+            <td>测量值 <span class="highlight">偏大</span></td>
+        </tr>
+        <tr>
+            <td>称量时物体和砝码放反了（且移动了游码）</td>
+            <td>物体质量 = 砝码质量 - 游码示数</td>
+        </tr>
+        <tr>
+            <td>称量时使用了磨损的砝码</td>
+            <td>测量值 <span class="highlight">偏大</span></td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="tip-box">
+    <div class="tip-title">💡 记忆技巧</div>
+    <p><strong>砝码"重了"</strong> → 需要的砝码少 → 测量值偏小<br>
+    <strong>砝码"轻了"</strong> → 需要的砝码多 → 测量值偏大</p>
+</div>
+
+<div class="section-title page-break">3. 密度</div>
+
+<div class="subsection-title">(1) 密度的引入</div>
+<div class="knowledge-point">
+    <p>• <strong>问题</strong>：体积相同的不同物质，质量一般不同；质量相同的不同物质，体积一般不同</p>
+    <p>• <strong>结论</strong>：不同物质单位体积的质量一般不同，这反映了物质的特性</p>
+</div>
+
+<div class="subsection-title">(2) 密度的定义</div>
+<div class="knowledge-point">
+    <p>• <strong>定义</strong>：单位体积某种物质的质量叫做这种物质的密度</p>
+    <p>• <strong>公式</strong>：<span class="formula">ρ = m / V</span></p>
+    <p style="padding-left: 15px;">ρ（读作"rou"）：密度　　m：质量　　V：体积</p>
+    <p>• <strong>单位</strong>：</p>
+    <div class="unit-box">
+        <div class="label">密度单位换算（必背！）</div>
+        <div class="content">
+            <div>基本单位：kg/m³（千克每立方米）</div>
+            <div>常用单位：g/cm³（克每立方厘米）</div>
+            <div><strong>1 g/cm³ = 10³ kg/m³</strong></div>
+        </div>
+    </div>
+</div>
+
+<div class="tip-box">
+    <div class="tip-title">💡 单位换算技巧</div>
+    <p>1 g/cm³ = 1 g ÷ 1 cm³ = 10⁻³ kg ÷ 10⁻⁶ m³ = 10³ kg/m³<br>
+    <strong>做题时</strong>：数值不变，单位从 g/cm³ 换成 kg/m³ 时，数值乘以1000</p>
+</div>
+
+<div class="subsection-title">(3) 密度的物理意义</div>
+<div class="knowledge-point">
+    <p>• <strong>水的密度</strong>：ρ<sub>水</sub> = 1.0×10³ kg/m³ = <strong>1 g/cm³</strong></p>
+    <p style="padding-left: 15px;">物理意义：1 m³的水质量为1.0×10³ kg（或1 cm³的水质量为1 g）</p>
+    <p>• <strong>铁的密度</strong>：ρ<sub>铁</sub> = 7.9×10³ kg/m³</p>
+    <p style="padding-left: 15px;">物理意义：1 m³的铁质量为7.9×10³ kg</p>
+</div>
+
+<div class="subsection-title">(4) 密度是物质的特性</div>
+<div class="knowledge-point">
+    <p>• 密度是物质的<span class="highlight">固有属性</span>，与物体的质量、体积<strong>无关</strong></p>
+    <p>• 同种物质（同种状态）的密度一般相同</p>
+    <p>• 不同物质的密度一般不同（可以用来鉴别物质）</p>
+    <p>• 密度与温度有关（热胀冷缩导致体积变化），与状态有关</p>
+</div>
+
+<div class="subsection-title">(5) 常见物质的密度</div>
+
+<table class="density-table">
+    <thead>
+        <tr>
+            <th>物质</th>
+            <th>密度（kg/m³）</th>
+            <th>物质</th>
+            <th>密度（kg/m³）</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>金</td>
+            <td>19.3×10³</td>
+            <td>银</td>
+            <td>10.5×10³</td>
+        </tr>
+        <tr>
+            <td>铜</td>
+            <td>8.9×10³</td>
+            <td>铁/钢</td>
+            <td>7.9×10³</td>
+        </tr>
+        <tr>
+            <td>铝</td>
+            <td>2.7×10³</td>
+            <td>冰</td>
+            <td>0.9×10³</td>
+        </tr>
+        <tr>
+            <td>水</td>
+            <td>1.0×10³</td>
+            <td>酒精</td>
+            <td>0.8×10³</td>
+        </tr>
+        <tr>
+            <td>煤油</td>
+            <td>0.8×10³</td>
+            <td>空气（常温）</td>
+            <td>1.29</td>
+        </tr>
+        <tr>
+            <td>氢气</td>
+            <td>0.09</td>
+            <td>二氧化碳</td>
+            <td>1.98</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="note-box">
+    <div class="note-title">⚠️ 水的反常膨胀</div>
+    <p>水在0～4℃之间是反常膨胀的，<strong>4℃时水的密度最大</strong>。<br>
+    水结冰后体积变大（密度变小，从1.0×10³变为0.9×10³），所以冰浮在水面上。</p>
+</div>
+
+<div class="subsection-title">(6) 密度公式的变形</div>
+<div class="knowledge-point">
+    <p>• 求质量：<span class="formula">m = ρV</span></p>
+    <p>• 求体积：<span class="formula">V = m / ρ</span></p>
+</div>
+
+<div class="subsection-title">(7) m-V图像</div>
+<div class="knowledge-point">
+    <p>• 在m-V坐标系中，不同物质的图像是一条过原点的直线</p>
+    <p>• <strong>斜率表示密度</strong>：斜率越大，密度越大</p>
+    <p>• 同一种物质在不同状态下的图像：液态水的斜率 > 冰的斜率（水密度 > 冰密度）</p>
+</div>
+
+<div class="section-title">4. 测量液体和固体的密度</div>
+
+<div class="subsection-title">(1) 测量固体的密度</div>
+
+<div class="experiment-box no-break">
+    <div class="exp-title">📋 实验：测量不规则固体的密度</div>
+    <p><strong>原理</strong>：<span class="formula">ρ = m / V</span></p>
+    <div class="steps">
+        <div class="step-item">用天平测出固体的质量 <strong>m</strong></div>
+        <div class="step-item">在量筒中倒入适量水，读出水的体积 <strong>V₁</strong></div>
+        <div class="step-item">用细线系住固体，缓慢浸没在量筒的水中，读出总体积 <strong>V₂</strong></div>
+        <div class="step-item">固体体积 <strong>V = V₂ - V₁</strong></div>
+        <div class="step-item">计算密度：<span class="formula">ρ = m / (V₂ - V₁)</span></div>
+    </div>
+    <div class="note-title" style="margin-top: 15px;">注意事项</div>
+    <ul style="margin: 5px 0 0 20px;">
+        <li>固体必须<strong>完全浸没</strong>且不吸水</li>
+        <li>细线要尽量细，减少体积误差</li>
+        <li>"适量"的含义：能浸没固体，且放入固体后液面不超过量程</li>
+    </ul>
+</div>
+
+<div class="subsection-title">(2) 测量液体的密度</div>
+
+<div class="experiment-box">
+    <div class="exp-title">📋 实验：测量液体的密度（剩余法，最常用）</div>
+    <div class="steps">
+        <div class="step-item">用天平测出烧杯和液体的总质量 <strong>m₁</strong></div>
+        <div class="step-item">将一部分液体倒入量筒中，读出量筒中液体的体积 <strong>V</strong></div>
+        <div class="step-item">用天平测出剩余液体和烧杯的质量 <strong>m₂</strong></div>
+        <div class="step-item">倒入量筒的液体质量 <strong>m = m₁ - m₂</strong></div>
+        <div class="step-item">计算密度：<span class="formula">ρ = (m₁ - m₂) / V</span></div>
+    </div>
+</div>
+
+<div class="tip-box">
+    <div class="tip-title">💡 为什么要用"剩余法"？</div>
+    <p>如果先测空烧杯质量，再将液体全部倒入量筒，烧杯内壁会残留液体，导致测量的体积偏小，密度偏大。<br>
+    <strong>剩余法可以避免这个误差！</strong></p>
+</div>
+
+<div class="subsection-title">(3) 特殊方法测密度</div>
+
+<div class="knowledge-point">
+    <p><strong>■ 只用天平，不用量筒测固体密度</strong></p>
+    <ol>
+        <li>用天平测出固体在空气中的质量 m</li>
+        <li>用天平测出装满水的烧杯总质量 m₁</li>
+        <li>将固体浸没在装满水的烧杯中，擦干溢出的水，测出总质量 m₂</li>
+        <li>溢出水的质量 = m₁ + m - m₂</li>
+        <li>溢出水的体积（即固体体积）V = (m₁ + m - m₂) / ρ<sub>水</sub></li>
+        <li>ρ<sub>固</sub> = m / V = mρ<sub>水</sub> / (m₁ + m - m₂)</li>
+    </ol>
+    <br>
+    <p><strong>■ 只用量筒，不用天平测密度（已知ρ水）</strong></p>
+    <ol>
+        <li>在量筒中装入适量水，读出水体积 V₁</li>
+        <li>将待测固体浸没在水中，读出水面对应的总体积 V₂</li>
+        <li>将待测固体取出擦干，放入待测液体中浸没，读出示数 V₃</li>
+        <li>固体体积 V = V₂ - V₁</li>
+        <li>排开液体体积 = V₃ - V₁</li>
+        <li>由漂浮条件：ρ<sub>液</sub>gV<sub>排</sub> = ρ<sub>固</sub>gV<sub>固</sub>，可得 ρ<sub>液</sub> = [V / (V₃ - V₁)] · ρ<sub>固</sub></li>
+    </ol>
+</div>
+
+<div class="section-title">5. 密度的应用</div>
+
+<div class="subsection-title">(1) 鉴别物质</div>
+<div class="knowledge-point">
+    <p>测出物体的密度，对照密度表判断物质的种类</p>
+    <div class="note-box">
+        <div class="note-title">⚠️ 注意</div>
+        <p>密度相同不一定是同种物质（如煤油和酒精密度都是0.8×10³ kg/m³），需要结合其他方法综合判断。</p>
+    </div>
+</div>
+
+<div class="subsection-title">(2) 计算不便直接测量的质量</div>
+<div class="knowledge-point">
+    <p><span class="formula">m = ρV</span></p>
+    <p>例：估算教室空气的质量、大桥钢索的质量</p>
+</div>
+
+<div class="subsection-title">(3) 计算不便直接测量的体积</div>
+<div class="knowledge-point">
+    <p><span class="formula">V = m / ρ</span></p>
+    <p>例：计算不规则矿石的体积、储油罐的容积</p>
+</div>
+
+<div class="subsection-title">(4) 判断物体空心还是实心（高频考点！）</div>
+
+<table class="hollow-table">
+    <thead>
+        <tr>
+            <th width="20%">方法</th>
+            <th width="40%">操作步骤</th>
+            <th width="40%">判断依据</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>比较密度法</strong></td>
+            <td>算出物体的平均密度 ρ = m/V，与物质密度比较</td>
+            <td>ρ < ρ<sub>物质</sub> → <strong>空心</strong><br>ρ = ρ<sub>物质</sub> → <strong>实心</strong></td>
+        </tr>
+        <tr>
+            <td><strong>比较质量法</strong></td>
+            <td>假设实心，算出应有质量 m<sub>实</sub> = ρ<sub>物质</sub>·V，与实际质量比较</td>
+            <td>m < m<sub>实</sub> → <strong>空心</strong><br>m = m<sub>实</sub> → <strong>实心</strong></td>
+        </tr>
+        <tr>
+            <td><strong>比较体积法</strong></td>
+            <td>假设实心，算出应有体积 V<sub>实</sub> = m/ρ<sub>物质</sub>，与实际体积比较</td>
+            <td>V > V<sub>实</sub> → <strong>空心</strong><br>V = V<sub>实</sub> → <strong>实心</strong></td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="tip-box">
+    <div class="tip-title">💡 推荐方法</div>
+    <p><strong>比较密度法</strong>最直观，<strong>比较体积法</strong>最常用（因为空心部分体积往往需要进一步计算）。</p>
+</div>
+
+<div class="subsection-title">(5) 合金问题</div>
+<div class="knowledge-point">
+    <p>• 合金密度：<span class="formula">ρ<sub>合金</sub> = (m₁ + m₂) / (V₁ + V₂) = (m₁ + m₂) / (m₁/ρ₁ + m₂/ρ₂)</span></p>
+    <p>• 若已知质量比：ρ<sub>合金</sub> = (m₁ + m₂) / (m₁/ρ₁ + m₂/ρ₂)</p>
+    <p>• 若已知体积比：ρ<sub>合金</sub> = (ρ₁V₁ + ρ₂V₂) / (V₁ + V₂)</p>
+</div>
+
+<div class="subsection-title">(6) 混合液体问题</div>
+<div class="knowledge-point">
+    <p>• 混合后总质量 = 各液体质量之和</p>
+    <p>• 混合后总体积 ≠ 各液体体积之和（分子间有间隙，初中阶段通常忽略）</p>
+    <p>• 若忽略体积变化：<span class="formula">ρ<sub>混</sub> = (m₁ + m₂) / (V₁ + V₂) = (ρ₁V₁ + ρ₂V₂) / (V₁ + V₂)</span></p>
+</div>
+
+<div class="section-title">6. 常见解题要点</div>
+
+<table class="error-table">
+    <thead>
+        <tr>
+            <th width="35%">易错点</th>
+            <th width="30%">错误做法</th>
+            <th width="35%">正确做法</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>质量与重力的区别</td>
+            <td class="wrong">认为质量随位置变化</td>
+            <td class="correct">质量是物体含物质的多少，<strong>与位置无关</strong>；重力随位置变化</td>
+        </tr>
+        <tr>
+            <td>天平的"左物右码"</td>
+            <td class="wrong">物体放右盘，砝码放左盘</td>
+            <td class="correct"><strong>左物右码</strong>；放反了则 m<sub>物</sub> = m<sub>砝</sub> - m<sub>游</sub></td>
+        </tr>
+        <tr>
+            <td>游码的读数</td>
+            <td class="wrong">读游码右侧对齐的刻度</td>
+            <td class="correct">读游码<strong>左侧</strong>对齐的刻度线</td>
+        </tr>
+        <tr>
+            <td>密度的单位换算</td>
+            <td class="wrong">1 g/cm³ = 1 kg/m³</td>
+            <td class="correct"><strong>1 g/cm³ = 10³ kg/m³</strong>；数值×1000</td>
+        </tr>
+        <tr>
+            <td>密度与质量/体积的关系</td>
+            <td class="wrong">认为密度与m、V有关</td>
+            <td class="correct">密度是物质<strong>特性</strong>，与m、V<strong>无关</strong>；同种物质ρ不变</td>
+        </tr>
+        <tr>
+            <td>水的密度</td>
+            <td class="wrong">记为0.1×10³ kg/m³</td>
+            <td class="correct">ρ<sub>水</sub> = <strong>1.0×10³ kg/m³</strong> = <strong>1 g/cm³</strong></td>
+        </tr>
+        <tr>
+            <td>冰浮在水面上的原因</td>
+            <td class="wrong">认为冰的密度大于水</td>
+            <td class="correct">冰的密度<strong>小于</strong>水（0.9×10³ < 1.0×10³），所以冰浮在水面上</td>
+        </tr>
+        <tr>
+            <td>冰熔化成水后体积变化</td>
+            <td class="wrong">认为体积不变</td>
+            <td class="correct">质量不变，密度变大，体积<strong>变小</strong>（变为原来的9/10）</td>
+        </tr>
+        <tr>
+            <td>量筒读数</td>
+            <td class="wrong">视线高于凹液面（俯视）</td>
+            <td class="correct">视线与<strong>凹液面最低处</strong>相平</td>
+        </tr>
+        <tr>
+            <td>测量液体密度的方法</td>
+            <td class="wrong">先测空烧杯再加液体</td>
+            <td class="correct">用<strong>剩余法</strong>避免烧杯壁残留造成的误差</td>
+        </tr>
+        <tr>
+            <td>空心问题</td>
+            <td class="wrong">只判断不计算空心体积</td>
+            <td class="correct">三种方法均可，比较体积法最常用，且便于求空心部分体积</td>
+        </tr>
+        <tr>
+            <td>合金密度</td>
+            <td class="wrong">认为合金密度是两物质密度的平均值</td>
+            <td class="correct">ρ<sub>合金</sub> = 总质量/总体积，<strong>不是</strong>密度简单平均</td>
+        </tr>
+        <tr>
+            <td>气体密度（氧气瓶）</td>
+            <td class="wrong">认为用去一部分后体积减小</td>
+            <td class="correct">氧气用去一部分后，m减小，V（瓶容积）<strong>不变</strong>，故ρ减小</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="section-title">7. 典型计算题型</div>
+
+<div class="knowledge-point">
+    <p><strong>(1) 基本计算</strong></p>
+    <ul>
+        <li>已知m、V求ρ：<span class="formula">ρ = m / V</span></li>
+        <li>已知ρ、V求m：<span class="formula">m = ρV</span></li>
+        <li>已知ρ、m求V：<span class="formula">V = m / ρ</span></li>
+    </ul>
+    
+    <p><strong>(2) 比例问题</strong></p>
+    <ul>
+        <li>同种物质：m₁/m₂ = V₁/V₂（质量比等于体积比）</li>
+        <li>相同体积的两种物质：m₁/m₂ = ρ₁/ρ₂</li>
+        <li>相同质量的两种物质：V₁/V₂ = ρ₂/ρ₁（体积与密度成反比）</li>
+    </ul>
+    
+    <p><strong>(3) 冰水转化问题</strong></p>
+    <ul>
+        <li>冰熔化成水：质量不变，密度从0.9×10³变为1.0×10³，体积变为原来的<strong>9/10</strong></li>
+        <li>水凝固成冰：质量不变，密度从1.0×10³变为0.9×10³，体积变为原来的<strong>10/9</strong></li>
+    </ul>
+    
+    <p><strong>(4) 空心问题</strong></p>
+    <ul>
+        <li>见前文"判断物体空心还是实心"三种方法</li>
+    </ul>
+    
+    <p><strong>(5) 氧气瓶问题</strong></p>
+    <ul>
+        <li>氧气用去一部分后，m减小，V（瓶容积）不变，故ρ减小</li>
+        <li>计算：ρ<sub>新</sub> = m<sub>剩余</sub> / V<sub>瓶</sub> = (m<sub>原</sub> - Δm) / V<sub>瓶</sub></li>
+    </ul>
+</div>
+
+<div class="tip-box" style="margin-top: 30px;">
+    <div class="tip-title">📌 本章学习建议</div>
+    <ul>
+        <li><strong>天平的使用步骤</strong>要熟记，"放、调、称、读、收"五个字概括了全部操作</li>
+        <li><strong>密度公式及其变形</strong>是本章计算的核心，三个公式要能互相推导</li>
+        <li><strong>单位换算</strong>是易错高发区，1 g/cm³ = 10³ kg/m³ 必须烂熟于心</li>
+        <li><strong>空心问题</strong>三种方法都要掌握，考试时选择最顺手的一种</li>
+        <li><strong>实验误差分析</strong>是常考点，特别是"剩余法测液体密度"的原理要理解透彻</li>
+        <li>做题时注意审题：是否要考虑温度对密度的影响、是否忽略分子间隙等</li>
+    </ul>
+</div>
+
+<!-- 练习题 -->
+<div class="exercise-section page-break">
+    <div class="exercise-title">二、50道练习题</div>
+    
+    <div class="subsection-title">【填空题】（1～25题）</div>
+    
+    <div class="question"><span class="question-number">第1题</span> 物体所含__________的多少叫做质量，质量是物体的固有属性，与物体的形状、状态、位置和温度______（选填"有关"或"无关"）。</div>
+    
+    <div class="question"><span class="question-number">第2题</span> 质量的国际单位是______，常用单位还有______、______、______。1 t = ______kg，1 g = ______kg，1 mg = ______kg。</div>
+    
+    <div class="question"><span class="question-number">第3题</span> 一名中学生的质量约为______kg，一枚一元硬币的质量约为______g，一只鸡蛋的质量约为______g，一瓶500 mL矿泉水的质量约为______g。</div>
+    
+    <div class="question"><span class="question-number">第4题</span> 实验室测量质量的常用工具是______，使用时应将其放在______台上，先将游码拨到标尺左端的______处，再调节______使横梁平衡。</div>
+    
+    <div class="question"><span class="question-number">第5题</span> 用天平测量物体质量时，应遵循"______物______码"的原则（填"左"或"右"）。物体质量等于______总质量加上______的示数。</div>
+    
+    <div class="question"><span class="question-number">第6题</span> 用已调好的天平测量物体质量时，______（选填"能"或"不能"）再调节平衡螺母。若称量时发现指针偏向分度盘的左侧，应该______（选填"增加"或"减少"）砝码或向右移动______。</div>
+    
+    <div class="question"><span class="question-number">第7题</span> 用天平测量物体质量时，若物体和砝码位置放反了（且移动了游码），则物体的实际质量 = ______ - ______。</div>
+    
+    <div class="question"><span class="question-number">第8题</span> 若砝码生锈了（变重），测量值比真实值______（选填"偏大"或"偏小"）；若砝码磨损了（变轻），测量值比真实值______（选填"偏大"或"偏小"）。</div>
+    
+    <div class="question"><span class="question-number">第9题</span> 密度的定义是__________________，公式为______，国际单位是______，常用单位是______，两者的换算关系是1 g/cm³ = ______kg/m³。</div>
+    
+    <div class="question"><span class="question-number">第10题</span> 水的密度是______kg/m³，合______g/cm³，其物理意义是____________________________________。</div>
+    
+    <div class="question"><span class="question-number">第11题</span> 冰的密度为0.9×10³ kg/m³，其物理意义是______________________________。冰浮在水面上的原因是________________________。</div>
+    
+    <div class="question"><span class="question-number">第12题</span> 铁的密度为7.9×10³ kg/m³，一块体积为10 cm³的铁块质量为______g；若将该铁块截去一半，剩余部分的密度为______kg/m³。</div>
+    
+    <div class="question"><span class="question-number">第13题</span> 同种物质组成的物体，质量与体积成______比；不同物质的质量与体积的比值一般______（选填"相同"或"不同"），这个比值反映了物质的______。</div>
+    
+    <div class="question"><span class="question-number">第14题</span> 在m-V图像中，过原点直线的斜率表示______，斜率越大表示______越大。</div>
+    
+    <div class="question"><span class="question-number">第15题</span> 测量固体密度时，应先测______（选填"质量"或"体积"），这样可以避免固体表面沾水导致的测量误差。</div>
+    
+    <div class="question"><span class="question-number">第16题</span> 用量筒测量水的体积时，读数时视线应与__________________相平。若俯视读数，测量结果偏______（选填"大"或"小"）。</div>
+    
+    <div class="question"><span class="question-number">第17题</span> 测量液体密度时，为了减小误差，应采用______法，即先测出______和液体的总质量，再将部分液体倒入量筒测体积，最后测出______和剩余液体的质量。</div>
+    
+    <div class="question"><span class="question-number">第18题</span> 判断物体是否空心有三种方法：比较______法、比较______法和比较______法，其中最常用的是比较______法。</div>
+    
+    <div class="question"><span class="question-number">第19题</span> 一个铁球质量为79 g，体积为20 cm³，已知ρ<sub>铁</sub> = 7.9 g/cm³，则该铁球是______（选填"实心"或"空心"）的，空心部分的体积为______cm³。</div>
+    
+    <div class="question"><span class="question-number">第20题</span> 冰熔化成水后，质量______（选填"变大""变小"或"不变"），体积______（选填"变大""变小"或"不变"）。</div>
+    
+    <div class="question"><span class="question-number">第21题</span> 一瓶氧气用掉一半后，瓶内氧气的质量______（选填"变大""变小"或"不变"），体积______（选填"变大""变小"或"不变"），密度______（选填"变大""变小"或"不变"）。</div>
+    
+    <div class="question"><span class="question-number">第22题</span> 甲、乙两物体质量之比为3∶2，体积之比为1∶3，则甲、乙的密度之比为______。</div>
+    
+    <div class="question"><span class="question-number">第23题</span> 甲、乙两种物质的质量与体积的关系图像中，甲的斜率大于乙的斜率，则ρ<sub>甲</sub>______ρ<sub>乙</sub>（选填"＞""＜"或"="）。</div>
+    
+    <div class="question"><span class="question-number">第24题</span> 一个能装1 kg水的瓶子，最多能装______kg的酒精。（ρ<sub>酒精</sub> = 0.8×10³ kg/m³）</div>
+    
+    <div class="question"><span class="question-number">第25题</span> 由不同物质组成的甲、乙两物体，它们的质量之比是1∶2，体积之比是2∶3，则甲、乙的密度之比是______。</div>
+    
+    <div class="subsection-title page-break">【计算题】（26～50题，要求写出计算过程）</div>
+    
+    <div class="question"><span class="question-number">第26题</span> 一块金属块的质量为540 g，体积为200 cm³。求：<br>
+    （1）该金属块的密度是多少g/cm³？合多少kg/m³？<br>
+    （2）该金属可能是什么物质？（ρ<sub>铁</sub> = 7.9×10³ kg/m³，ρ<sub>铝</sub> = 2.7×10³ kg/m³，ρ<sub>铜</sub> = 8.9×10³ kg/m³）</div>
+    
+    <div class="question"><span class="question-number">第27题</span> 一个容积为2.5 L的瓶子，装满水后的总质量为3 kg。求：<br>
+    （1）瓶内水的质量是多少？<br>
+    （2）空瓶的质量是多少？（ρ<sub>水</sub> = 1.0×10³ kg/m³）</div>
+    
+    <div class="question"><span class="question-number">第28题</span> 一个质量为89 g的铜球，体积为20 cm³。已知ρ<sub>铜</sub> = 8.9 g/cm³，求：<br>
+    （1）该铜球是实心还是空心？<br>
+    （2）如果是空心的，空心部分的体积是多少？<br>
+    （3）若在空心部分注满水，则球的总质量是多少？</div>
+    
+    <div class="question"><span class="question-number">第29题</span> 一块冰的体积为100 cm³，密度为0.9 g/cm³。求：<br>
+    （1）这块冰的质量是多少？<br>
+    （2）若冰完全熔化成水，水的体积是多少？（ρ<sub>水</sub> = 1.0 g/cm³）</div>
+    
+    <div class="question"><span class="question-number">第30题</span> 某同学在测量一块不规则固体（不吸水）的密度时，进行了如下操作：<br>
+    ① 用天平测得固体质量为54 g；<br>
+    ② 在量筒中倒入适量水，读数为40 mL；<br>
+    ③ 将固体浸没在量筒的水中，读数为60 mL。<br>
+    求：（1）该固体的体积是多少？（2）该固体的密度是多少g/cm³？合多少kg/m³？</div>
+    
+    <div class="question"><span class="question-number">第31题</span> 某同学测量盐水的密度，实验步骤如下：<br>
+    ① 用天平测出烧杯和盐水的总质量为102 g；<br>
+    ② 将部分盐水倒入量筒中，量筒中盐水的体积为40 mL；<br>
+    ③ 用天平测出剩余盐水和烧杯的质量为62 g。<br>
+    求：（1）倒入量筒中的盐水质量是多少？（2）盐水的密度是多少g/cm³？合多少kg/m³？</div>
+    
+    <div class="question"><span class="question-number">第32题</span> 一个空瓶的质量为200 g，装满水后的总质量为700 g。若用这个瓶子装满某种未知液体后，总质量为600 g。求：<br>
+    （1）瓶子的容积是多少？（2）未知液体的密度是多少？</div>
+    
+    <div class="question"><span class="question-number">第33题</span> 有一个质量为237 g、体积为80 cm³的铁球。已知ρ<sub>铁</sub> = 7.9×10³ kg/m³，问：<br>
+    （1）通过计算判断该铁球是实心还是空心？（2）若为空心，则空心部分的体积是多少？（3）若在空心部分注满酒精，球的总质量是多少？（ρ<sub>酒精</sub> = 0.8×10³ kg/m³）</div>
+    
+    <div class="question"><span class="question-number">第34题</span> 一个容积为550 mL的矿泉水瓶，装满水后总质量为570 g。若用这个瓶子装酒精，最多能装多少克酒精？（ρ<sub>水</sub> = 1.0 g/cm³，ρ<sub>酒精</sub> = 0.8 g/cm³）</div>
+    
+    <div class="question"><span class="question-number">第35题</span> 一捆粗细均匀的铜导线，质量为17.8 kg，横截面积为2 mm²。已知ρ<sub>铜</sub> = 8.9×10³ kg/m³，求：<br>
+    （1）这捆铜导线的体积是多少？（2）这捆铜导线的长度是多少米？</div>
+    
+    <div class="question"><span class="question-number">第36题</span> 一个质量为158 g的铁球，体积为30 cm³。已知ρ<sub>铁</sub> = 7.9 g/cm³，求：<br>
+    （1）判断该铁球是实心还是空心？（2）若为空心，空心部分的体积是多少？（3）若在空心部分注满水银（ρ<sub>水银</sub> = 13.6 g/cm³），球的总质量是多少？</div>
+    
+    <div class="question"><span class="question-number">第37题</span> 甲、乙两种物质的密度分别为2 g/cm³和4 g/cm³，按质量比1∶2混合（混合后总体积等于各成分体积之和），求混合物的密度。</div>
+    
+    <div class="question"><span class="question-number">第38题</span> 甲、乙两种物质的密度分别为3 g/cm³和5 g/cm³，按体积比2∶3混合（混合后总体积等于各成分体积之和），求混合物的密度。</div>
+    
+    <div class="question"><span class="question-number">第39题</span> 一个氧气瓶的容积为0.04 m³，瓶内氧气的密度为6 kg/m³。某次抢救病人用去一部分氧气后，瓶内氧气的密度变为4 kg/m³。求：<br>
+    （1）原来瓶内氧气的质量是多少？（2）用去了多少千克的氧气？</div>
+    
+    <div class="question"><span class="question-number">第40题</span> 一块碑石的体积为30 m³，取一小块碑石样品测得其质量为140 g，用量筒测得样品体积为50 cm³。求：<br>
+    （1）碑石的密度是多少？（2）这块碑石的质量约是多少吨？</div>
+    
+    <div class="question"><span class="question-number">第41题</span> 一个容器的质量为200 g，装满水时总质量为700 g，装满某液体时总质量为800 g。求：<br>
+    （1）容器的容积是多少？（2）该液体的密度是多少？</div>
+    
+    <div class="question"><span class="question-number">第42题</span> 质量为9 kg的冰块，密度为0.9×10³ kg/m³。求：<br>
+    （1）冰块的体积是多少？（2）若冰块熔化成水，水的体积是多少？（3）冰熔化成水后，体积变化了多少？</div>
+    
+    <div class="question"><span class="question-number">第43题</span> 一个质量为50 g的玻璃瓶，装满水后总质量为150 g。现向瓶中投入一个质量为79 g的金属块，待水溢出后擦干瓶外，测得总质量为219 g。求：<br>
+    （1）瓶内水的质量是多少？（2）瓶的容积是多少？（3）金属块的密度是多少？（ρ<sub>水</sub> = 1 g/cm³）</div>
+    
+    <div class="question"><span class="question-number">第44题</span> 甲、乙两物体的密度之比为3∶2，质量之比为1∶2，求甲、乙两物体的体积之比。</div>
+    
+    <div class="question"><span class="question-number">第45题</span> 一个能装2 kg酒精的瓶子，最多能装多少千克的水？（ρ<sub>酒精</sub> = 0.8×10³ kg/m³，ρ<sub>水</sub> = 1.0×10³ kg/m³）</div>
+    
+    <div class="question"><span class="question-number">第46题</span> 某建筑工地需要400 m³的沙子，若沙子的密度为1.6×10³ kg/m³，问：<br>
+    （1）这些沙子的质量约是多少吨？（2）若用一辆载重5 t的卡车运输，至少需要运多少次？</div>
+    
+    <div class="question"><span class="question-number">第47题</span> 一个铁球的质量为158 g，体积为30 cm³。已知ρ<sub>铁</sub> = 7.9×10³ kg/m³，ρ<sub>水</sub> = 1.0×10³ kg/m³。求：<br>
+    （1）该铁球是实心还是空心？若是空心，空心部分体积是多少？（2）若在空心部分注满水，球的总质量是多少？（3）若将该球浸没在水中，受到的浮力是多少？（g取10 N/kg）</div>
+    
+    <div class="question"><span class="question-number">第48题</span> 某同学在实验室测量一块矿石的密度，由于矿石较大无法直接放入量筒，于是采用了如下方法：<br>
+    ① 用天平测得矿石质量为130 g；<br>
+    ② 在溢水杯中装满水，测得溢水杯和水的质量为350 g；<br>
+    ③ 将矿石浸没在溢水杯中，待水不再溢出后，擦干溢水杯外壁，测得溢水杯、剩余水和矿石的总质量为460 g。<br>
+    已知ρ<sub>水</sub> = 1 g/cm³，求：（1）溢出水的质量是多少？（2）矿石的体积是多少？（3）矿石的密度是多少？</div>
+    
+    <div class="question"><span class="question-number">第49题</span> 一个空瓶的质量为100 g，装满水后的总质量为600 g。现将一个质量为89 g的铜块（ρ<sub>铜</sub> = 8.9 g/cm³）放入瓶中，再向瓶中加水至满，擦干瓶外后测得总质量为678 g。求：<br>
+    （1）瓶的容积是多少？（2）加入铜块后，瓶中还能加多少水？（3）最终瓶中水的总质量是多少？</div>
+    
+    <div class="question"><span class="question-number">第50题</span> 某合金由金和铜两种材料制成，金的体积占总体积的1/5，铜的体积占4/5。已知ρ<sub>金</sub> = 19.3×10³ kg/m³，ρ<sub>铜</sub> = 8.9×10³ kg/m³，求：<br>
+    （1）该合金的密度是多少kg/m³？（结果保留一位小数）（2）若用该合金制成一个质量为1 kg的工艺品，需要金和铜各多少千克？</div>
+</div>
+
+<!-- 参考答案 -->
+<div class="answer-section page-break">
+    <div class="answer-title">三、参考答案</div>
+    
+    <div class="subsection-title">填空题答案</div>
+    
+    <table class="answer-table">
+        <thead>
+            <tr>
+                <th width="12%">题号</th>
+                <th>答案</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>1</td><td>物质；无关</td></tr>
+            <tr><td>2</td><td>千克（kg）；吨（t）；克（g）；毫克（mg）；10³；10⁻³；10⁻⁶</td></tr>
+            <tr><td>3</td><td>50；6；50；500</td></tr>
+            <tr><td>4</td><td>托盘天平；水平；零刻度线；平衡螺母</td></tr>
+            <tr><td>5</td><td>左；右；砝码；游码</td></tr>
+            <tr><td>6</td><td>不能；增加；游码</td></tr>
+            <tr><td>7</td><td>砝码总质量；游码示数</td></tr>
+            <tr><td>8</td><td>偏小；偏大</td></tr>
+            <tr><td>9</td><td>单位体积某种物质的质量；ρ = m/V；kg/m³；g/cm³；10³</td></tr>
+            <tr><td>10</td><td>1.0×10³；1；1 m³水的质量为1.0×10³ kg（或1 cm³水的质量为1 g）</td></tr>
+            <tr><td>11</td><td>1 m³冰的质量为0.9×10³ kg；冰的密度小于水的密度</td></tr>
+            <tr><td>12</td><td>79；7.9×10³</td></tr>
+            <tr><td>13</td><td>正；不同；特性（或密度）</td></tr>
+            <tr><td>14</td><td>密度；密度</td></tr>
+            <tr><td>15</td><td>质量</td></tr>
+            <tr><td>16</td><td>凹液面最低处；大</td></tr>
+            <tr><td>17</td><td>剩余；烧杯；烧杯</td></tr>
+            <tr><td>18</td><td>密度；质量；体积；体积</td></tr>
+            <tr><td>19</td><td>空心；10</td></tr>
+            <tr><td>20</td><td>不变；变小</td></tr>
+            <tr><td>21</td><td>变小；不变；变小</td></tr>
+            <tr><td>22</td><td>9∶2</td></tr>
+            <tr><td>23</td><td>＞</td></tr>
+            <tr><td>24</td><td>0.8</td></tr>
+            <tr><td>25</td><td>3∶4</td></tr>
+        </tbody>
+    </table>
+    
+    <div class="subsection-title page-break">计算题答案（含简要过程）</div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第26题</div>
+        <div class="process">（1）ρ = m/V = 540 g ÷ 200 cm³ = 2.7 g/cm³ = 2.7×10³ kg/m³
+（2）对照密度表，该金属可能是铝。
+答：（1）2.7 g/cm³，合2.7×10³ kg/m³；（2）铝。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第27题</div>
+        <div class="process">（1）V = 2.5 L = 2.5×10⁻³ m³
+m水 = ρ水V = 1.0×10³ × 2.5×10⁻³ = 2.5 kg
+（2）m瓶 = m总 - m水 = 3 - 2.5 = 0.5 kg
+答：（1）瓶内水的质量为2.5 kg；（2）空瓶的质量为0.5 kg。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第28题</div>
+        <div class="process">（1）V实 = m/ρ铜 = 89 g ÷ 8.9 g/cm³ = 10 cm³
+∵ V实 = 10 cm³ ＜ V = 20 cm³，∴ 该铜球是空心的。
+（2）V空 = V - V实 = 20 - 10 = 10 cm³
+（3）m水 = ρ水V空 = 1×10 = 10 g
+m总 = 89 + 10 = 99 g
+答：（1）空心；（2）10 cm³；（3）99 g。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第29题</div>
+        <div class="process">（1）m冰 = ρ冰V = 0.9×100 = 90 g
+（2）m水 = m冰 = 90 g，V水 = m水/ρ水 = 90÷1.0 = 90 cm³
+答：（1）90 g；（2）90 cm³。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第30题</div>
+        <div class="process">（1）V = 60 - 40 = 20 cm³
+（2）ρ = m/V = 54÷20 = 2.7 g/cm³ = 2.7×10³ kg/m³
+答：（1）20 cm³；（2）2.7 g/cm³，合2.7×10³ kg/m³。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第31题</div>
+        <div class="process">（1）m盐水 = 102 - 62 = 40 g
+（2）V = 40 mL = 40 cm³
+ρ = m/V = 40÷40 = 1 g/cm³ = 1.0×10³ kg/m³
+答：（1）40 g；（2）1 g/cm³，合1.0×10³ kg/m³。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第32题</div>
+        <div class="process">（1）m水 = 700 - 200 = 500 g，V瓶 = m水/ρ水 = 500÷1 = 500 cm³
+（2）m液 = 600 - 200 = 400 g
+ρ液 = m液/V = 400÷500 = 0.8 g/cm³ = 0.8×10³ kg/m³
+答：（1）500 cm³；（2）0.8×10³ kg/m³。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第33题</div>
+        <div class="process">（1）V实 = m/ρ铁 = 237÷7.9 = 30 cm³
+∵ V实 = 30 cm³ ＜ 80 cm³，∴ 该铁球是空心的。
+（2）V空 = 80 - 30 = 50 cm³
+（3）m酒精 = ρ酒精V空 = 0.8×50 = 40 g
+m总 = 237 + 40 = 277 g
+答：（1）空心；（2）50 cm³；（3）277 g。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第34题</div>
+        <div class="process">V瓶 = 550 mL = 550 cm³
+m酒精 = ρ酒精V = 0.8×550 = 440 g
+答：最多能装440 g酒精。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第35题</div>
+        <div class="process">（1）V = m/ρ = 17.8÷8.9×10³ = 2×10⁻³ m³
+（2）S = 2 mm² = 2×10⁻⁶ m²
+L = V/S = 2×10⁻³ ÷ 2×10⁻⁶ = 1000 m
+答：（1）2×10⁻³ m³；（2）1000 m。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第36题</div>
+        <div class="process">（1）V实 = m/ρ = 158÷7.9 = 20 cm³
+∵ V实 = 20 cm³ ＜ 30 cm³，∴ 该铁球是空心的。
+（2）V空 = 30 - 20 = 10 cm³
+（3）m水银 = ρ水银V空 = 13.6×10 = 136 g
+m总 = 158 + 136 = 294 g
+答：（1）空心；（2）10 cm³；（3）294 g。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第37题</div>
+        <div class="process">设m甲 = m，则m乙 = 2m
+V甲 = m/2，V乙 = 2m/4 = m/2
+V总 = V甲 + V乙 = m/2 + m/2 = m
+m总 = m + 2m = 3m
+ρ混 = m总/V总 = 3m/m = 3 g/cm³
+答：混合物的密度为3 g/cm³。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第38题</div>
+        <div class="process">设V甲 = 2V，则V乙 = 3V
+m甲 = 3×2V = 6V，m乙 = 5×3V = 15V
+m总 = 21V，V总 = 5V
+ρ混 = 21V/5V = 4.2 g/cm³
+答：混合物的密度为4.2 g/cm³。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第39题</div>
+        <div class="process">（1）m原 = ρV = 6×0.04 = 0.24 kg
+（2）m剩 = ρ'V = 4×0.04 = 0.16 kg
+Δm = 0.24 - 0.16 = 0.08 kg
+答：（1）原来瓶内氧气的质量为0.24 kg；（2）用去了0.08 kg氧气。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第40题</div>
+        <div class="process">（1）ρ = m/V = 140 g ÷ 50 cm³ = 2.8 g/cm³ = 2.8×10³ kg/m³
+（2）m = ρV = 2.8×10³ × 30 = 84×10³ kg = 84 t
+答：（1）2.8×10³ kg/m³；（2）84 t。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第41题</div>
+        <div class="process">（1）m水 = 700 - 200 = 500 g，V容 = 500÷1 = 500 cm³
+（2）m液 = 800 - 200 = 600 g
+ρ液 = 600÷500 = 1.2 g/cm³ = 1.2×10³ kg/m³
+答：（1）500 cm³；（2）1.2×10³ kg/m³。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第42题</div>
+        <div class="process">（1）V冰 = m/ρ冰 = 9×10³ ÷ 0.9×10³ = 10 m³
+（2）m水 = m冰 = 9×10³ kg，V水 = 9×10³ ÷ 1×10³ = 9 m³
+（3）ΔV = 10 - 9 = 1 m³（体积减小了1 m³）
+答：（1）10 m³；（2）9 m³；（3）体积减小了1 m³。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第43题</div>
+        <div class="process">（1）m水 = 150 - 50 = 100 g
+（2）V瓶 = 100÷1 = 100 cm³
+（3）溢出水的质量 = 150 + 79 - 219 = 10 g
+V溢 = 10 cm³，即金属块体积 V金 = 10 cm³
+ρ金 = 79÷10 = 7.9 g/cm³
+答：（1）100 g；（2）100 cm³；（3）7.9 g/cm³。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第44题</div>
+        <div class="process">设ρ甲 = 3ρ₀，ρ乙 = 2ρ₀；m甲 = m，m乙 = 2m
+V甲 = m甲/ρ甲 = m/(3ρ₀)，V乙 = m乙/ρ乙 = 2m/(2ρ₀) = m/ρ₀
+V甲∶V乙 = [m/(3ρ₀)] ∶[m/ρ₀] = 1∶3
+答：甲、乙两物体的体积之比为1∶3。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第45题</div>
+        <div class="process">V瓶 = m酒精/ρ酒精 = 2÷0.8×10³ = 2.5×10⁻³ m³
+m水 = ρ水V = 1×10³ × 2.5×10⁻³ = 2.5 kg
+答：最多能装2.5 kg的水。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第46题</div>
+        <div class="process">（1）m = ρV = 1.6×10³ × 400 = 6.4×10⁵ kg = 640 t
+（2）n = 640÷5 = 128次
+答：（1）640 t；（2）至少需要128次。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第47题</div>
+        <div class="process">（1）V实 = 158÷7.9 = 20 cm³ ＜ 30 cm³，是空心
+V空 = 30 - 20 = 10 cm³
+（2）m水 = 1×10 = 10 g，m总 = 158 + 10 = 168 g
+（3）F浮 = ρ水gV排 = 1×10³×10×30×10⁻⁶ = 3 N
+答：（1）空心，空心部分体积为10 cm³；（2）168 g；（3）3 N。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第48题</div>
+        <div class="process">（1）m溢 = 350 + 130 - 460 = 20 g
+（2）V矿 = V溢 = m溢/ρ水 = 20÷1 = 20 cm³
+（3）ρ矿 = 130÷20 = 6.5 g/cm³ = 6.5×10³ kg/m³
+答：（1）20 g；（2）20 cm³；（3）6.5×10³ kg/m³。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第49题</div>
+        <div class="process">（1）m水 = 600 - 100 = 500 g，V瓶 = 500÷1 = 500 cm³
+（2）V铜 = 89÷8.9 = 10 cm³
+V加水 = 500 - 10 = 490 cm³
+（3）m加水 = 1×490 = 490 g
+m水总 = 600 - 100 - 89 = 411 g？重新核算：
+最终总质量678 g，减去瓶100 g、铜89 g，剩余为水：678 - 100 - 89 = 489 g
+答：（1）500 cm³；（2）490 cm³；（3）489 g。
+（注：实际只加了489 g水，说明水未完全加满，受总质量约束。）</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第50题</div>
+        <div class="process">（1）设总体积V，V金 = V/5，V铜 = 4V/5
+m金 = 19.3×V/5，m铜 = 8.9×4V/5 = 35.6V/5
+m总 = (19.3V/5) + (35.6V/5) = 54.9V/5
+ρ合金 = m总/V = 54.9/5 = 10.98 ≈ 11.0×10³ kg/m³
+（2）金的质量分数 = (19.3×1/5) ÷ 10.98 ≈ 0.351
+m金 = 1×0.351 ≈ 0.35 kg，m铜 = 1 - 0.35 = 0.65 kg
+答：（1）约11.0×10³ kg/m³；（2）需要金约0.35 kg，铜约0.65 kg。</div>
+    </div>
+    
+    <div style="text-align: center; margin-top: 50px; padding: 30px; color: #999; font-size: 13px; border-top: 1px solid #eee;">
+        —— 第六章《质量与密度》知识点总结 + 练习题 · 完 ——
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高中数学 统计 知识点整理</title>
+    <!-- KaTeX CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+    <style>
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", serif;
+            line-height: 1.8;
+            color: #222;
+            background: #fff;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 60px;
+        }
+        h1 {
+            text-align: center;
+            font-size: 28px;
+            border-bottom: 3px solid #4a90d9;
+            padding-bottom: 15px;
+            margin-bottom: 40px;
+        }
+        h2 {
+            font-size: 22px;
+            color: #4a90d9;
+            border-left: 5px solid #4a90d9;
+            padding-left: 12px;
+            margin-top: 45px;
+            margin-bottom: 20px;
+        }
+        h3 {
+            font-size: 18px;
+            color: #333;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+        .section-num {
+            color: #4a90d9;
+            font-weight: bold;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 15px;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px 14px;
+            text-align: left;
+        }
+        th {
+            background-color: #f5f7fa;
+            font-weight: 600;
+        }
+        tr:nth-child(even) {
+            background-color: #fafbfc;
+        }
+        .box {
+            background: #f8fafd;
+            border-left: 4px solid #4a90d9;
+            padding: 15px 20px;
+            margin: 20px 0;
+        }
+        .warning {
+            background: #fff8e6;
+            border-left: 4px solid #e6a700;
+            padding: 15px 20px;
+            margin: 20px 0;
+        }
+        .warning strong {
+            color: #b88600;
+        }
+        ul, ol {
+            padding-left: 24px;
+        }
+        li {
+            margin: 6px 0;
+        }
+        .formula {
+            text-align: center;
+            padding: 12px 0;
+        }
+        .katex-display {
+            margin: 0.8em 0 !important;
+        }
+        .framework {
+            background: #f0f4f8;
+            border-radius: 8px;
+            padding: 25px;
+            margin: 30px 0;
+            font-family: "Consolas", "Microsoft YaHei", monospace;
+            white-space: pre-line;
+            line-height: 2;
+        }
+        @media print {
+            body {
+                padding: 0;
+                font-size: 13pt;
+            }
+            h1 {
+                page-break-after: avoid;
+            }
+            h2, h3 {
+                page-break-after: avoid;
+            }
+            .box, .warning, .framework {
+                break-inside: avoid;
+            }
+            table {
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<h1>高中数学 · 统计 知识点整理</h1>
+
+<!-- ===== 9.1 ===== -->
+<h2><span class="section-num">9.1</span> 随机抽样</h2>
+
+<h3>1. 总体与样本</h3>
+<table>
+    <tr><th>概念</th><th>含义</th></tr>
+    <tr><td>总体</td><td>研究对象的全体</td></tr>
+    <tr><td>个体</td><td>总体中的每一个研究对象</td></tr>
+    <tr><td>样本</td><td>从总体中抽取的一部分个体</td></tr>
+    <tr><td>样本容量</td><td>样本中个体的数目（记为 \(n\)）</td></tr>
+    <tr><td>总体容量</td><td>总体中个体的数目（记为 \(N\)）</td></tr>
+</table>
+
+<h3>2. 简单随机抽样</h3>
+<p><strong>定义：</strong>从总体 \(N\) 个个体中随机地抽取 \(n\) 个个体，每次抽取时总体中每个个体被抽到的概率都相等。</p>
+
+<p><strong>两种实现方式：</strong></p>
+<ul>
+    <li><strong>抽签法：</strong>将总体每个个体编号，制作号签，搅拌均匀后逐个抽取</li>
+    <li><strong>随机数法：</strong>利用随机数表、计算器或计算机产生随机数进行抽取</li>
+</ul>
+
+<p><strong>特点：</strong></p>
+<ul>
+    <li>总体中个体数有限</li>
+    <li>从总体中逐个抽取</li>
+    <li>不放回抽样</li>
+    <li>每个个体被抽到的概率相等，均为 \(\displaystyle \frac{n}{N}\)</li>
+</ul>
+
+<h3>3. 分层抽样（类型抽样）</h3>
+<p><strong>定义：</strong>将总体按某种特征分成若干层（类别），然后从每一层中按比例或按一定规则独立地进行简单随机抽样。</p>
+
+<p><strong>适用场景：</strong>总体由差异明显的几部分组成时。</p>
+
+<p><strong>抽样步骤：</strong></p>
+<ol>
+    <li>将总体按某种特征分成互不重叠的若干层</li>
+    <li>计算各层在总体中所占比例</li>
+    <li>按各层个体数占总体数的比例确定各层应抽取的样本数</li>
+    <li>在各层中独立地进行简单随机抽样</li>
+</ol>
+
+<div class="box">
+    <p><strong>每层抽取数量计算公式：</strong></p>
+    <div class="formula">
+        \[
+        n_i = N_i \times \frac{n}{N}
+        \]
+    </div>
+    <p>其中 \(N_i\) 为第 \(i\) 层个体数，\(n\) 为样本容量，\(N\) 为总体容量。</p>
+</div>
+
+<p><strong>特点：</strong></p>
+<ul>
+    <li>样本结构与总体结构相似，代表性好</li>
+    <li>各层内差异小，层间差异大时效果显著</li>
+    <li>可对各层分别进行分析</li>
+</ul>
+
+<h3>4. 系统抽样的补充说明（了解即可）</h3>
+<p>将总体均匀分段，在第一段随机抽取一个起始编号，之后按固定间隔抽取。</p>
+
+<h3>5. 获取数据的途径</h3>
+<table>
+    <tr><th>途径</th><th>说明</th><th>示例</th></tr>
+    <tr><td>统计报表</td><td>官方定期发布的统计数据</td><td>国家统计局年度数据</td></tr>
+    <tr><td>普查</td><td>对总体全部个体进行调查</td><td>人口普查</td></tr>
+    <tr><td>抽样调查</td><td>从总体中抽取部分个体调查</td><td>民意调查</td></tr>
+    <tr><td>试验</td><td>在控制条件下进行的观测</td><td>产品寿命测试</td></tr>
+    <tr><td>查阅文献</td><td>利用已有研究成果</td><td>学术论文数据</td></tr>
+</table>
+
+<h3>6. 抽样方法的选取原则</h3>
+<ul>
+    <li>总体容量较小 → 简单随机抽样</li>
+    <li>总体由差异明显的几部分组成 → 分层抽样</li>
+    <li>总体容量较大且个体差异较均匀 → 系统抽样</li>
+</ul>
+
+<!-- ===== 9.2 ===== -->
+<h2><span class="section-num">9.2</span> 用样本估计总体</h2>
+
+<h3>1. 频率分布表与频率分布直方图</h3>
+<p><strong>作频率分布直方图的步骤：</strong></p>
+<ol>
+    <li><strong>求极差：</strong>\(R = \max - \min\)</li>
+    <li><strong>决定组距与组数：</strong>组数 \(= \dfrac{\text{极差}}{\text{组距}}\)（通常取 5~12 组）</li>
+    <li><strong>决定分点：</strong>使每个数据落入相应的组内</li>
+    <li><strong>列频率分布表：</strong>统计每组频数、频率</li>
+    <li><strong>绘制频率分布直方图：</strong>横轴为分组区间，纵轴为 \(\dfrac{\text{频率}}{\text{组距}}\)</li>
+</ol>
+
+<div class="box">
+    <p><strong>频率分布直方图的要点：</strong></p>
+    <ul>
+        <li>每个小矩形的<strong>面积</strong> = 该组的频率</li>
+        <li>所有小矩形的面积之和 = 1</li>
+        <li>纵轴是"频率/组距"，<strong>不是</strong>频率本身</li>
+        <li>众数 ≈ 最高矩形底边中点</li>
+        <li>中位数：左右面积各为 0.5 处的横坐标</li>
+        <li>平均数：\(\sum (\text{小矩形底边中点} \times \text{面积})\)</li>
+    </ul>
+</div>
+
+<h3>2. 百分位数</h3>
+<p><strong>定义：</strong>一组数据按从小到大排列，使得至少有 \(p\%\) 的数据小于或等于这个值，且至少有 \((100-p)\%\) 的数据大于或等于这个值，称该值为第 \(p\) 百分位数，记作 \(P_p\)。</p>
+
+<p><strong>计算步骤（教材算法）：</strong></p>
+<ol>
+    <li>将数据按从小到大排序：\(x_1 \le x_2 \le \cdots \le x_n\)</li>
+    <li>计算 \(i = n \times \dfrac{p}{100}\)</li>
+    <li>若 \(i\) <strong>不是整数</strong>，向上取整，取第 \(\lceil i \rceil\) 个数据</li>
+    <li>若 \(i\) <strong>是整数</strong>，取第 \(i\) 和第 \(i+1\) 个数据的平均值</li>
+</ol>
+
+<p><strong>常用百分位数：</strong></p>
+<ul>
+    <li>\(P_{25}\)：第一四分位数（\(Q_1\)）</li>
+    <li>\(P_{50}\)：第二四分位数（中位数，\(Q_2\)）</li>
+    <li>\(P_{75}\)：第三四分位数（\(Q_3\)）</li>
+    <li>四分位距 \(\mathrm{IQR} = Q_3 - Q_1\)（衡量离散程度，不受极端值影响）</li>
+</ul>
+
+<h3>3. 集中趋势的度量</h3>
+<table>
+    <tr><th>统计量</th><th>定义 / 公式</th><th>特点</th></tr>
+    <tr>
+        <td>众数</td>
+        <td>出现次数最多的数</td>
+        <td>不唯一；易受样本影响</td>
+    </tr>
+    <tr>
+        <td>中位数</td>
+        <td>排序后位于中间的数</td>
+        <td>不受极端值影响；稳健</td>
+    </tr>
+    <tr>
+        <td>平均数</td>
+        <td>\(\displaystyle \bar{x} = \frac{1}{n}\sum_{i=1}^n x_i\)</td>
+        <td>利用全部数据；受极端值影响</td>
+    </tr>
+</table>
+
+<p><strong>加权平均数：</strong></p>
+<div class="formula">
+\[
+\bar{x} = \frac{x_1f_1 + x_2f_2 + \cdots + x_kf_k}{f_1 + f_2 + \cdots + f_k}
+= \frac{\sum x_i f_i}{\sum f_i}
+\]
+</div>
+
+<h3>4. 离散程度的度量</h3>
+<table>
+    <tr><th>统计量</th><th>定义 / 公式</th><th>特点</th></tr>
+    <tr>
+        <td>极差</td>
+        <td>\(R = \max - \min\)</td>
+        <td>计算简单；只反映两端差异</td>
+    </tr>
+    <tr>
+        <td>方差</td>
+        <td>\(\displaystyle s^2 = \frac{1}{n}\sum_{i=1}^n(x_i-\bar{x})^2\)</td>
+        <td>反映数据与平均数的偏离程度</td>
+    </tr>
+    <tr>
+        <td>标准差</td>
+        <td>\(s = \sqrt{s^2}\)</td>
+        <td>与原始数据单位一致，最常用</td>
+    </tr>
+    <tr>
+        <td>IQR</td>
+        <td>\(Q_3 - Q_1\)</td>
+        <td>不受极端值影响</td>
+    </tr>
+</table>
+
+<div class="box">
+    <p><strong>样本方差（无偏估计）：</strong></p>
+    <div class="formula">
+        \[
+        s^2 = \frac{1}{n-1}\sum_{i=1}^n(x_i-\bar{x})^2
+        \]
+    </div>
+    <p><strong>注：</strong>人教A版必修二用 \(s^2 = \dfrac{1}{n}\sum(x_i-\bar{x})^2\)（除以 \(n\)），与选择性必修中除以 \(n-1\) 的无偏估计有所区别，<strong>考试以教材为准</strong>。</p>
+</div>
+
+<h3>5. 分布形状的描述</h3>
+<ul>
+    <li><strong>对称分布：</strong>均值 ≈ 中位数 ≈ 众数</li>
+    <li><strong>右偏（正偏）：</strong>均值 &gt; 中位数 &gt; 众数（尾巴向右）</li>
+    <li><strong>左偏（负偏）：</strong>均值 &lt; 中位数 &lt; 众数（尾巴向左）</li>
+</ul>
+
+<!-- ===== 9.3 ===== -->
+<h2><span class="section-num">9.3</span> 统计分析案例 —— 公司员工肥胖情况调查分析</h2>
+
+<h3>案例背景</h3>
+<p>某公司在年度体检中获取员工身高、体重数据，希望分析员工的肥胖状况，为公司制定健康管理政策提供依据。</p>
+
+<h3>BMI指数（身体质量指数）</h3>
+<div class="formula">
+\[
+\mathrm{BMI} = \frac{\text{体重}(kg)}{[\text{身高}(m)]^2}
+\]
+</div>
+
+<p><strong>BMI 分类标准（中国参考标准）：</strong></p>
+<table>
+    <tr><th>BMI 范围</th><th>分类</th></tr>
+    <tr><td>\(&lt; 18.5\)</td><td>偏瘦</td></tr>
+    <tr><td>\(18.5 \sim 23.9\)</td><td>正常</td></tr>
+    <tr><td>\(24.0 \sim 27.9\)</td><td>超重</td></tr>
+    <tr><td>\(\ge 28.0\)</td><td>肥胖</td></tr>
+</table>
+
+<h3>案例分析流程</h3>
+
+<p><strong>第一步：数据收集</strong></p>
+<ul>
+    <li>抽样方法：采用分层抽样，按部门（管理层、技术部、销售部等）分层</li>
+    <li>理由：不同部门工作性质差异大，肥胖情况可能有显著差异</li>
+</ul>
+
+<p><strong>第二步：数据处理</strong></p>
+<ul>
+    <li>计算每位员工的 BMI</li>
+    <li>按 BMI 分类标准对员工进行分类</li>
+    <li>制作频率分布表和频率分布直方图</li>
+</ul>
+
+<p><strong>第三步：数据分析</strong></p>
+<ul>
+    <li>计算集中趋势指标（均值、中位数、众数）</li>
+    <li>计算离散程度指标（标准差、IQR）</li>
+    <li>计算各 BMI 类别的百分比</li>
+    <li>找出第 75 百分位数（即 \(P_{75}\)），判断有多少比例员工处于超重及以上</li>
+</ul>
+
+<p><strong>第四步：推断与决策</strong></p>
+<ul>
+    <li>用样本估计总体：推断全公司员工的肥胖状况</li>
+    <li>识别高风险部门（某层超重比例明显高于其他层）</li>
+    <li>提出针对性建议：如为高风险部门增设健身设施、开展健康讲座等</li>
+</ul>
+
+<h3>案例中的统计思想</h3>
+<table>
+    <tr><th>思想</th><th>体现</th></tr>
+    <tr><td>用样本估计总体</td><td>抽取部分员工，推断全公司情况</td></tr>
+    <tr><td>分层提高精度</td><td>按部门分层，保证各部门都有代表</td></tr>
+    <tr><td>图表直观展示</td><td>频率分布直方图展示 BMI 分布形态</td></tr>
+    <tr><td>多角度描述</td><td>同时用集中趋势和离散程度刻画数据</td></tr>
+    <tr><td>百分位数定位</td><td>用 \(P_{75}\) 界定"高风险"人群</td></tr>
+    <tr><td>数据驱动决策</td><td>基于分析结果制定健康管理政策</td></tr>
+</table>
+
+<!-- ===== 知识框架 ===== -->
+<h2>统计章节知识框架</h2>
+<div class="framework">
+随机抽样 → 获取数据
+├── 简单随机抽样（抽签法、随机数法）
+└── 分层抽样（层内同质、层间异质）
+
+用样本估计总体 → 分析数据
+├── 频率分布（表、直方图）
+├── 百分位数（特别是四分位数、IQR）
+├── 集中趋势（众数、中位数、平均数）
+└── 离散程度（极差、方差、标准差）
+
+统计分析案例 → 应用
+└── BMI案例：抽样→计算→分析→决策
+</div>
+
+<!-- ===== 易错点 ===== -->
+<h2>易错点提醒</h2>
+<div class="warning">
+<table>
+    <tr><th>易错点</th><th>正确做法</th></tr>
+    <tr>
+        <td>频率分布直方图纵轴写成"频率"</td>
+        <td>应为"<strong>频率/组距</strong>"</td>
+    </tr>
+    <tr>
+        <td>分层抽样每层抽取数量算错</td>
+        <td>用 \(n_i = N_i \times \dfrac{n}{N}\)</td>
+    </tr>
+    <tr>
+        <td>百分位数计算中 \(i\) 为整数时</td>
+        <td>取第 \(i\) 和 \(i+1\) 个的平均</td>
+    </tr>
+    <tr>
+        <td>方差除以 \(n\) 还是 \(n-1\)</td>
+        <td>必修二除以 \(n\)，选择性必修才除以 \(n-1\)</td>
+    </tr>
+    <tr>
+        <td>认为平均数一定在中位数附近</td>
+        <td>偏态分布时三者差异明显</td>
+    </tr>
+    <tr>
+        <td>认为样本一定代表总体</td>
+        <td>抽样方法不当会导致偏差</td>
+    </tr>
+</table>
+</div>
+
+<!-- KaTeX JS -->
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {
+        delimiters: [
+            {left: '$$', right: '$$', display: true},
+            {left: '$', right: '$', display: false},
+            {left: '\\[', right: '\\]', display: true},
+            {left: '\\(', right: '\\)', display: false}
+        ],
+        throwOnError: false
+    });"></script>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>八年级数学测试答题卡</title>
+
+    <style>
+        /* ===== A3 纸张设置 ===== */
+        @page {
+            size: A3 landscape;
+            margin: 20mm;
+        }
+
+        body {
+            background: #eee;
+            margin: 0;
+            padding: 0;
+            font-family: "PingFang SC", "Microsoft YaHei", "STSong", serif;
+            color: #000;
+        }
+
+        .paper {
+            width: 420mm;
+            min-height: 297mm;
+            padding: 20mm;
+            margin: auto;
+            background: #fff;
+            box-sizing: border-box;
+        }
+
+        /* ===== 标题 ===== */
+        .header {
+            text-align: center;
+            margin-bottom: 12mm;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            margin: 0;
+            letter-spacing: 8px;
+            font-weight: bold;
+        }
+
+        /* ===== 双栏布局 ===== */
+        .columns {
+            column-count: 2;
+            column-gap: 15mm;
+        }
+
+        /* ===== 答题区（纯白无装饰） ===== */
+        .answer-area {
+            height: 105mm;               /* 每道大题答题高度 */
+            background-color: #ffffff;   /* 纯白 */
+            border: none;                /* 无边框 */
+            margin-bottom: 8mm;
+            break-inside: avoid;
+        }
+
+        /* ===== 打印优化 ===== */
+        @media print {
+            body {
+                background: #fff;
+            }
+            .paper {
+                box-shadow: none;
+                margin: 0;
+            }
+            .answer-area {
+                border: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="paper">
+    <!-- 标题 -->
+    <div class="header">
+        <h1>高中必修二数学测试答题卡</h1>
+    </div>
+
+    <!-- 双栏答题区 -->
+    <div class="columns">
+
+        <div class="answer-area"></div>
+        <div class="answer-area"></div>
+        <div class="answer-area"></div>
+        <div class="answer-area"></div>
+        <div class="answer-area"></div>
+        <div class="answer-area"></div>
+        <div class="answer-area"></div>
+        <div class="answer-area"></div>
+        <div class="answer-area"></div>
+        <div class="answer-area"></div>
+        <div class="answer-area"></div>
+        <div class="answer-area"></div>
+        <div class="answer-area"></div>
+        <div class="answer-area"></div>
+        <div class="answer-area"></div>
+        <div class="answer-area"></div>
+        <div class="answer-area"></div>
+        <div class="answer-area"></div>
+        <div class="answer-area"></div>
+        <div class="answer-area"></div>
+
+    </div>
+</div>
+
+</body>
+</html>

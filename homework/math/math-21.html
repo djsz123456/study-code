@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>人教版八年级下册 第十六章 二次根式 - 知识点总结</title>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", "SimSun", sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+            line-height: 1.8;
+            color: #333;
+        }
+        
+        .pdf-container {
+            max-width: 210mm;
+            min-height: 297mm;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            padding: 25mm 20mm;
+        }
+        
+        /* 封面样式 */
+        .cover {
+            text-align: center;
+            padding: 60mm 0;
+            page-break-after: always;
+        }
+        
+        .cover h1 {
+            font-size: 36px;
+            color: #1a5fb4;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        
+        .cover h2 {
+            font-size: 24px;
+            color: #666;
+            margin-bottom: 40px;
+            font-weight: normal;
+        }
+        
+        .cover .subtitle {
+            font-size: 18px;
+            color: #888;
+            margin-top: 30px;
+        }
+        
+        .cover .edition {
+            font-size: 16px;
+            color: #999;
+            margin-top: 10px;
+        }
+        
+        /* 章节标题 */
+        .chapter-title {
+            font-size: 22px;
+            color: #1a5fb4;
+            border-left: 5px solid #1a5fb4;
+            padding-left: 15px;
+            margin: 30px 0 20px 0;
+            font-weight: bold;
+            page-break-after: avoid;
+        }
+        
+        .section-title {
+            font-size: 18px;
+            color: #26a269;
+            margin: 25px 0 15px 0;
+            font-weight: bold;
+            page-break-after: avoid;
+        }
+        
+        .subsection-title {
+            font-size: 16px;
+            color: #c64600;
+            margin: 20px 0 10px 0;
+            font-weight: bold;
+        }
+        
+        /* 正文段落 */
+        p {
+            margin: 10px 0;
+            text-align: justify;
+            font-size: 14px;
+        }
+        
+        /* 表格样式 */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 13px;
+            page-break-inside: avoid;
+        }
+        
+        th, td {
+            border: 1px solid #d0d0d0;
+            padding: 10px 12px;
+            text-align: left;
+        }
+        
+        th {
+            background: #f0f7ff;
+            font-weight: bold;
+            color: #1a5fb4;
+        }
+        
+        tr:nth-child(even) {
+            background: #fafafa;
+        }
+        
+        /* 代码块/步骤框 */
+        .steps {
+            background: #f8f9fa;
+            border-left: 4px solid #26a269;
+            padding: 15px 20px;
+            margin: 15px 0;
+            font-size: 13px;
+            page-break-inside: avoid;
+        }
+        
+        .steps ol, .steps ul {
+            margin-left: 20px;
+        }
+        
+        .steps li {
+            margin: 8px 0;
+        }
+        
+        /* 警告框 */
+        .warning {
+            background: #fff8e1;
+            border-left: 4px solid #f78c00;
+            padding: 12px 18px;
+            margin: 15px 0;
+            font-size: 13px;
+            page-break-inside: avoid;
+        }
+        
+        .warning::before {
+            content: "⚠️ ";
+            font-weight: bold;
+        }
+        
+        /* 提示框 */
+        .tip {
+            background: #e8f5e9;
+            border-left: 4px solid #26a269;
+            padding: 12px 18px;
+            margin: 15px 0;
+            font-size: 13px;
+            page-break-inside: avoid;
+        }
+        
+        .tip::before {
+            content: "💡 ";
+            font-weight: bold;
+        }
+        
+        /* 知识框架树 */
+        .tree {
+            background: #fafafa;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            font-family: "Consolas", "Monaco", monospace;
+            font-size: 13px;
+            page-break-inside: avoid;
+        }
+        
+        .tree ul {
+            list-style: none;
+            margin-left: 20px;
+        }
+        
+        .tree li {
+            margin: 6px 0;
+            position: relative;
+        }
+        
+        .tree li::before {
+            content: "├─ ";
+            color: #26a269;
+        }
+        
+        .tree li:last-child::before {
+            content: "└─ ";
+        }
+        
+        .tree .root::before {
+            content: "";
+        }
+        
+        .tree .root {
+            font-weight: bold;
+            color: #1a5fb4;
+            font-size: 14px;
+        }
+        
+        /* 页眉页脚 */
+        .page-header {
+            position: fixed;
+            top: 10mm;
+            left: 20mm;
+            right: 20mm;
+            font-size: 11px;
+            color: #999;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 5px;
+        }
+        
+        .page-footer {
+            position: fixed;
+            bottom: 10mm;
+            left: 20mm;
+            right: 20mm;
+            font-size: 11px;
+            color: #999;
+            border-top: 1px solid #eee;
+            padding-top: 5px;
+            text-align: center;
+        }
+        
+        /* 分页控制 */
+        .page-break {
+            page-break-before: always;
+        }
+        
+        /* 公式居中 */
+        .math-block {
+            text-align: center;
+            margin: 15px 0;
+            font-size: 16px;
+        }
+        
+        /* 打印样式 */
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .pdf-container {
+                box-shadow: none;
+                margin: 0;
+                padding: 0;
+                max-width: 100%;
+                min-height: auto;
+            }
+            
+            .no-print {
+                display: none;
+            }
+        }
+        
+        /* MathJax 样式微调 */
+        mjx-container {
+            margin: 0 2px;
+        }
+        
+        mjx-container[display="true"] {
+            margin: 15px auto !important;
+        }
+    </style>
+</head>
+<body>
+
+<div class="pdf-container">
+
+    <!-- 封面 -->
+    <div class="cover">
+        <h1>第十六章 二次根式</h1>
+        <h2>知识点总结与复习指南</h2>
+        <div class="subtitle">人教版 · 八年级下册</div>
+        <div class="edition">数学 · 初中阶段</div>
+    </div>
+
+    <!-- 第1节 -->
+    <div class="chapter-title">16.1 二次根式</div>
+
+    <div class="section-title">1. 定义</div>
+    <p>形如 <mjx-container inline="true">\(\sqrt{a}\ (a \geq 0)\)</mjx-container> 的式子叫做<strong>二次根式</strong>。</p>
+    
+    <div class="warning">
+        三个要点：
+        <ul style="margin-top: 8px; margin-left: 20px;">
+            <li>含有根号"\(\sqrt{\quad}\)"</li>
+            <li>被开方数是<strong>非负数</strong></li>
+            <li>本身也是一个<strong>代数式</strong></li>
+        </ul>
+    </div>
+
+    <div class="section-title">2. 有意义的条件</div>
+    <p><mjx-container inline="true">\(\sqrt{a}\)</mjx-container> 有意义 <mjx-container inline="true">\(\iff a \geq 0\)</mjx-container></p>
+
+    <div class="section-title">3. 基本性质</div>
+    
+    <table>
+        <thead>
+            <tr>
+                <th width="15%">性质</th>
+                <th width="35%">公式</th>
+                <th width="50%">说明</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>非负性</td>
+                <td><mjx-container inline="true">\(\sqrt{a} \geq 0\ (a\geq0)\)</mjx-container></td>
+                <td>二次根式的值永远≥0</td>
+            </tr>
+            <tr>
+                <td>平方还原</td>
+                <td><mjx-container inline="true">\((\sqrt{a})^2 = a\ (a\geq0)\)</mjx-container></td>
+                <td>先开方再平方，回到原数</td>
+            </tr>
+            <tr>
+                <td>根号内平方</td>
+                <td>
+                    <mjx-container inline="true">\(\sqrt{a^2} = |a| = \begin{cases} a & (a\geq0) \\ -a & (a<0) \end{cases}\)</mjx-container>
+                </td>
+                <td><strong>最容易错！</strong> 结果是非负的</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="tip">
+        区分：\((\sqrt{a})^2\) 与 \(\sqrt{a^2}\)
+        <ul style="margin-top: 8px; margin-left: 20px;">
+            <li>前者：\(a \geq 0\)，结果就是 \(a\)</li>
+            <li>后者：\(a\) 可为任意实数，结果要加绝对值</li>
+        </ul>
+    </div>
+
+    <div class="section-title">4. 代数式的值</div>
+    <p>代入数值时注意：<strong>先化简，再代入</strong>，避免复杂计算。</p>
+
+    <!-- 第2节 -->
+    <div class="page-break"></div>
+    <div class="chapter-title">16.2 二次根式的乘除</div>
+
+    <div class="section-title">1. 乘法法则</div>
+    <div class="math-block">
+        <mjx-container display="true">\(\sqrt{a} \cdot \sqrt{b} = \sqrt{ab} \quad (a\geq0,\ b\geq0)\)</mjx-container>
+    </div>
+    <div class="tip">
+        逆用：\(\sqrt{ab} = \sqrt{a} \cdot \sqrt{b}\)，用于<strong>因式分解化简</strong>
+    </div>
+
+    <div class="section-title">2. 除法法则</div>
+    <div class="math-block">
+        <mjx-container display="true">\(\frac{\sqrt{a}}{\sqrt{b}} = \sqrt{\frac{a}{b}} \quad (a\geq0,\ b>0)\)</mjx-container>
+    </div>
+    <div class="tip">
+        逆用：\(\sqrt{\frac{a}{b}} = \frac{\sqrt{a}}{\sqrt{b}}\)，用于<strong>分母有理化</strong>
+    </div>
+
+    <div class="section-title">3. 最简二次根式</div>
+    
+    <p><strong>判定标准（必须同时满足）：</strong></p>
+    <ol style="margin-left: 25px; margin-top: 10px;">
+        <li>被开方数不含<strong>分母</strong></li>
+        <li>被开方数中不含能开得尽方的<strong>因数或因式</strong></li>
+    </ol>
+
+    <div class="steps">
+        <strong>化简步骤：</strong>
+        <ol>
+            <li>把被开方数分解因式</li>
+            <li>把能开得尽方的因式移到根号外</li>
+            <li>检查是否最简</li>
+        </ol>
+    </div>
+
+    <p><strong>常见例子：</strong></p>
+    <div class="math-block">
+        <mjx-container display="true">\(\sqrt{12} = \sqrt{4\times3} = 2\sqrt{3}\)</mjx-container>
+        <mjx-container display="true">\(\sqrt{18x^3} = \sqrt{9x^2\cdot2x} = 3x\sqrt{2x}\)</mjx-container>
+        <mjx-container display="true">\(\sqrt{\frac{3}{2}} = \frac{\sqrt{6}}{2}\)</mjx-container>（分母有理化）
+    </div>
+
+    <div class="section-title">4. 分母有理化</div>
+    
+    <table>
+        <thead>
+            <tr>
+                <th width="45%">类型</th>
+                <th width="55%">方法</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>分母为单项式 <mjx-container inline="true">\(\frac{a}{\sqrt{b}}\)</mjx-container></td>
+                <td>分子分母同乘 <mjx-container inline="true">\(\sqrt{b}\)</mjx-container></td>
+            </tr>
+            <tr>
+                <td>分母为二项式 <mjx-container inline="true">\(\frac{a}{\sqrt{b}+\sqrt{c}}\)</mjx-container></td>
+                <td>分子分母同乘<strong>共轭式</strong> <mjx-container inline="true">\(\sqrt{b}-\sqrt{c}\)</mjx-container></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="tip">
+        平方差公式：\((a+b)(a-b)=a^2-b^2\)，正好消去根号
+    </div>
+
+    <!-- 第3节 -->
+    <div class="page-break"></div>
+    <div class="chapter-title">16.3 二次根式的加减</div>
+
+    <div class="section-title">1. 同类二次根式</div>
+    <p><strong>定义：</strong> 几个二次根式化成<strong>最简二次根式</strong>后，被开方数相同，则它们是同类二次根式。</p>
+    <div class="tip">
+        类比：就像整式中的"同类项"，只有同类才能合并
+    </div>
+
+    <div class="section-title">2. 加减法步骤</div>
+    
+    <div class="steps">
+        <strong>三步法：</strong>
+        <ol>
+            <li><strong>化：</strong>将各个根式化为最简二次根式</li>
+            <li><strong>找：</strong>找出同类二次根式</li>
+            <li><strong>合：</strong>合并同类二次根式（系数相加减，根式不变）</li>
+        </ol>
+    </div>
+
+    <p><strong>示例：</strong></p>
+    <div class="math-block">
+        <mjx-container display="true">
+        \begin{aligned}
+        3\sqrt{8} + 2\sqrt{18} - \sqrt{32}
+        &= 3\cdot2\sqrt{2} + 2\cdot3\sqrt{2} - 4\sqrt{2} \\
+        &= 6\sqrt{2} + 6\sqrt{2} - 4\sqrt{2} \\
+        &= 8\sqrt{2}
+        \end{aligned}
+        </mjx-container>
+    </div>
+
+    <div class="section-title">3. 混合运算</div>
+    <p><strong>运算顺序：</strong> 先乘方 → 再乘除 → 最后加减，有括号先算括号内。</p>
+    
+    <div class="tip">
+        乘法公式仍然适用！
+        <ul style="margin-top: 8px; margin-left: 20px;">
+            <li>\((a+b)^2 = a^2+2ab+b^2\)</li>
+            <li>\((a+b)(a-b) = a^2-b^2\)</li>
+        </ul>
+    </div>
+
+    <!-- 阅读与思考 -->
+    <div class="page-break"></div>
+    <div class="chapter-title">阅读与思考：海伦—秦九韶公式</div>
+
+    <div class="section-title">海伦公式（Heron's Formula）</div>
+    <p>三角形三边为 \(a,b,c\)，半周长 \(p=\dfrac{a+b+c}{2}\)，则面积：</p>
+    <div class="math-block">
+        <mjx-container display="true">\(S = \sqrt{p(p-a)(p-b)(p-c)}\)</mjx-container>
+    </div>
+
+    <div class="section-title">秦九韶"三斜求积术"</div>
+    <p>中国南宋数学家秦九韶独立发现的面积公式：</p>
+    <div class="math-block">
+        <mjx-container display="true">\(S = \sqrt{\frac{1}{4}\left[a^2c^2-\left(\frac{a^2+c^2-b^2}{2}\right)^2\right]}\)</mjx-container>
+    </div>
+
+    <div class="tip">
+        两个公式本质等价，体现了中国古代数学的高度成就。
+    </div>
+
+    <!-- 数学活动 -->
+    <div class="chapter-title">数学活动（典型题型归纳）</div>
+    
+    <table>
+        <thead>
+            <tr>
+                <th width="30%">题型</th>
+                <th width="70%">解题要点</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>有意义条件</td>
+                <td>列不等式 \(a\geq0\)，解不等式</td>
+            </tr>
+            <tr>
+                <td>比较大小</td>
+                <td>平方法、被开方数比较法</td>
+            </tr>
+            <tr>
+                <td>化简求值</td>
+                <td>先化简代数式，再代值计算</td>
+            </tr>
+            <tr>
+                <td>规律探究</td>
+                <td>观察 \(\sqrt{n+\frac{n}{n^2-1}}=n\sqrt{\frac{n}{n^2-1}}\) 类规律</td>
+            </tr>
+            <tr>
+                <td>实际应用</td>
+                <td>勾股定理结合二次根式</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- 小结 -->
+    <div class="page-break"></div>
+    <div class="chapter-title">小结（知识框架）</div>
+    
+    <div class="tree">
+        <ul>
+            <li class="root">二次根式</li>
+            <ul>
+                <li class="root">概念与性质</li>
+                <ul>
+                    <li>定义：\(\sqrt{a}\ (a\geq0)\)</li>
+                    <li>有意义条件：\(a\geq0\)</li>
+                    <li>三大性质：\((\sqrt{a})^2=a\)，\(\sqrt{a^2}=|a|\)，\(\sqrt{a}\geq0\)</li>
+                </ul>
+                <li class="root">乘除运算</li>
+                <ul>
+                    <li>\(\sqrt{a}\cdot\sqrt{b}=\sqrt{ab}\)</li>
+                    <li>\(\sqrt{\frac{a}{b}}=\frac{\sqrt{a}}{\sqrt{b}}\)</li>
+                    <li>最简二次根式</li>
+                    <li>分母有理化</li>
+                </ul>
+                <li class="root">加减运算</li>
+                <ul>
+                    <li>同类二次根式</li>
+                    <li>合并同类二次根式</li>
+                    <li>混合运算</li>
+                </ul>
+            </ul>
+        </ul>
+    </div>
+
+    <!-- 易错点 -->
+    <div class="chapter-title">复习题常考易错点</div>
+    
+    <table>
+        <thead>
+            <tr>
+                <th width="40%">易错点</th>
+                <th width="60%">正确做法</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><mjx-container inline="true">\(\sqrt{(-3)^2}=-3\)</mjx-container></td>
+                <td><mjx-container inline="true">\(\sqrt{(-3)^2}=3\)</mjx-container>（结果是非负的！）</td>
+            </tr>
+            <tr>
+                <td><mjx-container inline="true">\(\sqrt{x^2}=x\)</mjx-container></td>
+                <td><mjx-container inline="true">\(\sqrt{x^2}=|x|\)</mjx-container></td>
+            </tr>
+            <tr>
+                <td>直接合并 <mjx-container inline="true">\(\sqrt{2}+\sqrt{3}\)</mjx-container></td>
+                <td>不能合并，不是同类二次根式</td>
+            </tr>
+            <tr>
+                <td>分母有理化漏乘</td>
+                <td>分子分母<strong>同时</strong>乘同一个式子</td>
+            </tr>
+            <tr>
+                <td>忽略隐含条件</td>
+                <td>如 <mjx-container inline="true">\(\sqrt{(x-2)^2}=2-x\)</mjx-container>，则必有 \(x\leq2\)</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div style="height: 30px;"></div>
+    
+    <div style="text-align: center; color: #999; font-size: 12px; margin-top: 40px; padding-top: 20px; border-top: 1px solid #eee;">
+        人教版八年级下册 · 第十六章 · 二次根式 · 知识点总结
+    </div>
+
+</div>
+
+<!-- 打印按钮 -->
+<div class="no-print" style="position: fixed; bottom: 30px; right: 30px; z-index: 1000;">
+    <button onclick="window.print()" style="background: #1a5fb4; color: white; border: none; padding: 12px 24px; border-radius: 8px; font-size: 14px; cursor: pointer; box-shadow: 0 4px 12px rgba(0,0,0,0.15);">
+        🖨️ 打印 / 保存为PDF
+    </button>
+</div>
+
+</body>
+</html>

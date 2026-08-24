@@ -1,0 +1,1356 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>八年级上册物理第四章《光现象》知识点总结+练习题</title>
+    <style>
+        @page {
+            margin: 2.5cm;
+            size: A4;
+        }
+        
+        * {
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", "SimSun", sans-serif;
+            line-height: 1.8;
+            color: #333;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+        }
+        
+        /* 打印样式 */
+        @media print {
+            body {
+                padding: 0;
+                margin: 0;
+                max-width: 100%;
+            }
+            .page-break {
+                page-break-before: always;
+            }
+            .no-break {
+                page-break-inside: avoid;
+            }
+            .chapter-title {
+                page-break-after: avoid;
+            }
+            table {
+                page-break-inside: auto;
+            }
+            tr {
+                page-break-inside: avoid;
+                page-break-after: auto;
+            }
+        }
+        
+        /* 封面 */
+        .cover {
+            text-align: center;
+            padding: 60px 0 40px;
+            border-bottom: 3px solid #2c5282;
+            margin-bottom: 30px;
+        }
+        
+        .cover h1 {
+            font-size: 28px;
+            color: #2c5282;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        
+        .cover h2 {
+            font-size: 20px;
+            color: #4a5568;
+            font-weight: normal;
+        }
+        
+        .cover .subtitle {
+            font-size: 16px;
+            color: #718096;
+            margin-top: 20px;
+        }
+        
+        /* 章节标题 */
+        .chapter-title {
+            font-size: 22px;
+            color: #2c5282;
+            border-left: 5px solid #2c5282;
+            padding-left: 15px;
+            margin: 35px 0 20px;
+            font-weight: bold;
+        }
+        
+        /* 小节标题 */
+        .section-title {
+            font-size: 17px;
+            color: #2d3748;
+            margin: 20px 0 12px;
+            font-weight: bold;
+        }
+        
+        /* 知识点列表 */
+        .knowledge-point {
+            margin: 8px 0;
+            padding-left: 20px;
+        }
+        
+        .knowledge-point ul {
+            margin: 5px 0 5px 20px;
+            padding: 0;
+        }
+        
+        .knowledge-point li {
+            margin: 6px 0;
+        }
+        
+        /* 单位换算框 */
+        .unit-box {
+            background: #f0f4f8;
+            border: 1px solid #cbd5e0;
+            border-radius: 6px;
+            padding: 15px 20px;
+            margin: 15px 0;
+        }
+        
+        .unit-box .label {
+            font-weight: bold;
+            color: #2c5282;
+            margin-bottom: 8px;
+        }
+        
+        .unit-box .content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 8px;
+        }
+        
+        /* 步骤说明 */
+        .steps {
+            counter-reset: step-counter;
+            margin: 15px 0;
+        }
+        
+        .step-item {
+            counter-increment: step-counter;
+            margin: 8px 0;
+            padding-left: 35px;
+            position: relative;
+        }
+        
+        .step-item::before {
+            content: counter(step-counter);
+            position: absolute;
+            left: 0;
+            top: 0;
+            background: #2c5282;
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            font-weight: bold;
+        }
+        
+        /* 对比表格 */
+        .compare-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .compare-table th {
+            background: #2c5282;
+            color: white;
+            padding: 12px 15px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .compare-table td {
+            padding: 12px 15px;
+            border: 1px solid #cbd5e0;
+            text-align: center;
+        }
+        
+        .compare-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        /* 现象表格 */
+        .phenomenon-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .phenomenon-table th {
+            background: #2c5282;
+            color: white;
+            padding: 12px 15px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .phenomenon-table td {
+            padding: 12px 15px;
+            border: 1px solid #cbd5e0;
+        }
+        
+        .phenomenon-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        /* 易错点表格 */
+        .error-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 14px;
+        }
+        
+        .error-table th {
+            background: #2c5282;
+            color: white;
+            padding: 12px 15px;
+            text-align: left;
+            font-weight: bold;
+        }
+        
+        .error-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        .error-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        .error-table .wrong {
+            color: #e53e3e;
+        }
+        
+        .error-table .correct {
+            color: #38a169;
+            font-weight: bold;
+        }
+        
+        /* 练习题区域 */
+        .exercise-section {
+            margin-top: 40px;
+            border-top: 2px dashed #cbd5e0;
+            padding-top: 30px;
+        }
+        
+        .exercise-title {
+            font-size: 22px;
+            color: #2c5282;
+            text-align: center;
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+        
+        .subsection-title {
+            font-size: 18px;
+            color: #4a5568;
+            margin: 25px 0 15px;
+            font-weight: bold;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 5px;
+        }
+        
+        .question {
+            margin: 12px 0;
+            padding: 10px 15px;
+            background: #fafbfc;
+            border-radius: 4px;
+            border-left: 3px solid #4299e1;
+        }
+        
+        .question-number {
+            font-weight: bold;
+            color: #2c5282;
+        }
+        
+        /* 参考答案 */
+        .answer-section {
+            margin-top: 40px;
+            border-top: 3px solid #2c5282;
+            padding-top: 30px;
+        }
+        
+        .answer-title {
+            font-size: 22px;
+            color: #2c5282;
+            text-align: center;
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+        
+        .answer-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .answer-table th {
+            background: #2c5282;
+            color: white;
+            padding: 10px 12px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .answer-table td {
+            padding: 10px 12px;
+            border: 1px solid #cbd5e0;
+            text-align: center;
+        }
+        
+        .answer-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        .calc-answer {
+            margin: 15px 0;
+            padding: 15px;
+            background: #f0f9ff;
+            border-radius: 6px;
+            border: 1px solid #90cdf4;
+        }
+        
+        .calc-answer .q-num {
+            font-weight: bold;
+            color: #2c5282;
+            margin-bottom: 8px;
+        }
+        
+        .calc-answer .process {
+            font-size: 14px;
+            color: #4a5568;
+            white-space: pre-line;
+        }
+        
+        
+        .print-btn:hover {
+            background: #1a365d;
+        }
+        
+        @media print {
+            .print-btn {
+                display: none;
+            }
+        }
+        
+        /* 强调文字 */
+        .highlight {
+            color: #2c5282;
+            font-weight: bold;
+        }
+        
+        .formula {
+            background: #fffbeb;
+            padding: 8px 15px;
+            border-radius: 4px;
+            font-weight: bold;
+            display: inline-block;
+            margin: 5px 0;
+            border: 1px solid #fbd38d;
+        }
+        
+        /* 注意事项框 */
+        .note-box {
+            background: #fff5f5;
+            border-left: 4px solid #e53e3e;
+            padding: 12px 15px;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .note-box .note-title {
+            font-weight: bold;
+            color: #c53030;
+            margin-bottom: 5px;
+        }
+        
+        /* 记忆口诀 */
+        .tip-box {
+            background: #f0fff4;
+            border-left: 4px solid #38a169;
+            padding: 12px 15px;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .tip-box .tip-title {
+            font-weight: bold;
+            color: #276749;
+            margin-bottom: 5px;
+        }
+        
+        /* 光路图示意 */
+        .light-path {
+            text-align: center;
+            padding: 15px;
+            margin: 15px 0;
+            background: #f7fafc;
+            border-radius: 8px;
+        }
+        
+        .light-path svg {
+            max-width: 100%;
+            height: auto;
+        }
+        
+        /* 页脚 */
+        .footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 25px;
+            font-size: 11px;
+            color: #999;
+            text-align: center;
+            border-top: 1px solid #eee;
+            padding-top: 5px;
+        }
+        
+        @media print {
+            .footer::after {
+                content: counter(page);
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+<!-- 封面 -->
+<div class="cover">
+    <h1>八年级上册物理</h1>
+    <h2>第四章《光现象》</h2>
+    <p class="subtitle">知识点总结 + 50道精选练习题（含参考答案）</p>
+    <p class="subtitle" style="margin-top: 40px; font-size: 14px;">适用教材：人教版初中物理 · 八年级上册</p>
+</div>
+
+<!-- 知识点总结 -->
+<div class="chapter-title">一、知识点总结</div>
+
+<div class="section-title">1. 光的直线传播</div>
+
+<div class="subsection-title">(1) 光源</div>
+<div class="knowledge-point">
+    <p>• <span class="highlight">定义</span>：能够<span class="highlight">自行发光</span>的物体</p>
+    <p>• <strong>自然光源</strong>：太阳、恒星、萤火虫、水母</p>
+    <p>• <strong>人造光源</strong>：蜡烛、电灯、LED灯、激光笔</p>
+    <div class="note-box">
+        <div class="note-title">⚠️ 重要提醒</div>
+        <p><strong>月亮不是光源！</strong>镜子也不是光源！它们都是反射其他物体的光。<br>
+        月亮是反射太阳光，本身不发光。</p>
+    </div>
+</div>
+
+<div class="subsection-title">(2) 光的直线传播</div>
+<div class="knowledge-point">
+    <p>• <strong>条件</strong>：光在<span class="highlight">同种均匀介质</span>中沿直线传播</p>
+    <p>• <strong>光线</strong>：用带箭头的直线表示光的传播路径和方向（<span class="highlight">理想模型法</span>，实际不存在）</p>
+    <div class="unit-box">
+        <div class="label">光速（必背！）</div>
+        <div class="content">
+            <div>真空中：<span class="highlight">c = 3×10⁸ m/s</span></div>
+            <div>空气中：近似等于真空中光速</div>
+            <div>水中：约为真空中光速的 <strong>3/4</strong></div>
+            <div>玻璃中：约为真空中光速的 <strong>2/3</strong></div>
+        </div>
+    </div>
+    <p>• <strong>光速大小关系</strong>：v<sub>真空</sub> > v<sub>空气</sub> > v<sub>水</sub> > v<sub>玻璃</sub></p>
+    <p>• <span class="highlight">光年</span>：光在一年内传播的距离，是<span class="highlight">长度单位</span>（不是时间单位！）</p>
+</div>
+
+<div class="subsection-title">(3) 光直线传播的现象和应用</div>
+<table class="phenomenon-table">
+    <thead>
+        <tr>
+            <th width="30%">现象/应用</th>
+            <th width="70%">原理说明</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>影子的形成</td>
+            <td>光沿直线传播，遇到不透明物体，在后方形成光照不到的区域</td>
+        </tr>
+        <tr>
+            <td>日食、月食</td>
+            <td>光沿直线传播，天体相互遮挡</td>
+        </tr>
+        <tr>
+            <td>小孔成像</td>
+            <td>光沿直线传播，成<strong>倒立的实像</strong>，像的大小与孔的形状<strong>无关</strong></td>
+        </tr>
+        <tr>
+            <td>激光准直</td>
+            <td>光沿直线传播</td>
+        </tr>
+        <tr>
+            <td>射击瞄准</td>
+            <td>"三点一线"利用光沿直线传播</td>
+        </tr>
+        <tr>
+            <td>站队看齐</td>
+            <td>光沿直线传播</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="tip-box">
+    <div class="tip-title">💡 小孔成像要点（高频考点！）</div>
+    <ul>
+        <li>像的性质：<strong>倒立、实像</strong>（上下左右都颠倒）</li>
+        <li>像的大小：与小孔到光屏的距离有关（越远越大），<strong>与小孔大小无关</strong></li>
+        <li>像的形状：与<strong>物体形状</strong>有关，与小孔<strong>形状无关</strong>（圆孔成方的像，方孔成圆的像，只要孔足够小）</li>
+        <li>小孔太大时，不能成像（变成光斑）</li>
+    </ul>
+</div>
+
+<div class="section-title page-break">2. 光的反射</div>
+
+<div class="subsection-title">(1) 定义</div>
+<div class="knowledge-point">
+    <p>光射到物体表面时，有一部分光会被<span class="highlight">反射回原来介质</span>的现象</p>
+</div>
+
+<div class="subsection-title">(2) 反射定律（重点！）</div>
+<div class="knowledge-point">
+    <ol>
+        <li><strong>反射光线、入射光线和法线在同一平面内</strong>（三线共面）</li>
+        <li><strong>反射光线和入射光线分居法线两侧</strong>（两线分居）</li>
+        <li><strong>反射角等于入射角</strong>（两角相等）</li>
+    </ol>
+    <div class="tip-box">
+        <div class="tip-title">💡 记忆口诀</div>
+        <p><strong>三线共面，两线分居，两角相等</strong></p>
+    </div>
+    <div class="note-box">
+        <div class="note-title">⚠️ 表述顺序很重要！</div>
+        <p>必须说"<strong>反射角等于入射角</strong>"（因果关系：先有入射才有反射）<br>
+        ❌ 不能说"入射角等于反射角"</p>
+    </div>
+</div>
+
+<div class="subsection-title">(3) 法线、入射角、反射角</div>
+<div class="knowledge-point">
+    <p>• <strong>法线</strong>：垂直于反射面的直线（画图中用<span class="highlight">虚线</span>表示）</p>
+    <p>• <strong>入射角</strong>：入射光线与<span class="highlight">法线</span>的夹角（<span class="highlight">不是</span>与镜面的夹角！）</p>
+    <p>• <strong>反射角</strong>：反射光线与<span class="highlight">法线</span>的夹角</p>
+    <p>• 当入射角为0°（垂直入射）时，反射角也为0°，光线<span class="highlight">原路返回</span></p>
+</div>
+
+<div class="subsection-title">(4) 两种反射类型</div>
+<table class="compare-table">
+    <thead>
+        <tr>
+            <th width="20%">对比项</th>
+            <th width="40%">镜面反射</th>
+            <th width="40%">漫反射</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>反射面</strong></td>
+            <td>光滑平整（如镜面、平静水面）</td>
+            <td>粗糙不平（如纸张、墙壁、电影银幕）</td>
+        </tr>
+        <tr>
+            <td><strong>反射特点</strong></td>
+            <td>平行光入射，反射光<strong>仍然平行</strong></td>
+            <td>平行光入射，反射光<strong>射向各个方向</strong></td>
+        </tr>
+        <tr>
+            <td><strong>视觉效果</strong></td>
+            <td>只能在特定方向看到反射光（刺眼）</td>
+            <td>在各个方向都能看到物体</td>
+        </tr>
+        <tr>
+            <td><strong>共同点</strong></td>
+            <td colspan="2"><span class="highlight">都遵循光的反射定律！</span></td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="note-box">
+    <div class="note-title">⚠️ 超级重要考点</div>
+    <p><strong>漫反射也遵循光的反射定律！</strong><br>
+    只是因为表面凹凸不平，各处的法线方向不同，所以反射光朝各个方向。<br>
+    很多同学误以为漫反射不遵循反射定律，这是错误的！</p>
+</div>
+
+<div class="subsection-title">(5) 光路的可逆性</div>
+<div class="knowledge-point">
+    <p>在反射现象中，光路是<span class="highlight">可逆</span>的</p>
+    <p>例如：如果甲能从镜子中看到乙的眼睛，乙也一定能看到甲的眼睛。</p>
+</div>
+
+<div class="subsection-title">(6) 反射现象实例</div>
+<div class="knowledge-point">
+    <p>照镜子、水中倒影、黑板反光、电影银幕、自行车尾灯（角反射器）</p>
+</div>
+
+<div class="section-title">3. 平面镜成像</div>
+
+<div class="subsection-title">(1) 成像特点（重点！）</div>
+<div class="knowledge-point">
+    <ol>
+        <li><strong>像与物大小相等</strong></li>
+        <li><strong>像与物到平面镜的距离相等</strong></li>
+        <li><strong>像与物的连线与镜面垂直</strong></li>
+        <li><strong>平面镜所成的像是虚像</strong></li>
+    </ol>
+    <div class="tip-box">
+        <div class="tip-title">💡 记忆口诀</div>
+        <p><strong>等大、等距、垂直、虚像</strong><br>
+        简记：<strong>对称！</strong>像与物关于平面镜对称</p>
+    </div>
+</div>
+
+<div class="subsection-title">(2) 虚像的理解</div>
+<div class="knowledge-point">
+    <p>• 虚像<span class="highlight">不是</span>由实际光线会聚而成，而是由反射光线的<span class="highlight">反向延长线</span>会聚而成</p>
+    <p>• 虚像<span class="highlight">不能</span>呈现在光屏上（实像可以）</p>
+    <p>• 人眼能看到虚像，是因为人眼逆着反射光线看过去，觉得光线是从像的位置发出的</p>
+</div>
+
+<div class="subsection-title">(3) 平面镜成像原理</div>
+<div class="knowledge-point">
+    <p><span class="highlight">光的反射</span>（不是光的直线传播！）</p>
+</div>
+
+<div class="subsection-title">(4) 作图方法</div>
+<div class="steps">
+    <div class="step-item">过物点作镜面的垂线（辅助线，画虚线）</div>
+    <div class="step-item">在垂线上，镜后等距离处画像点（虚线）</div>
+    <div class="step-item">连接反射光线（实际光线画实线带箭头，反向延长线画虚线）</div>
+</div>
+
+<div class="subsection-title">(5) 平面镜的应用</div>
+<div class="knowledge-point">
+    <p>• <strong>成像</strong>：梳妆镜、商场试衣镜</p>
+    <p>• <strong>改变光路</strong>：潜望镜（两次反射）、塔式太阳能电站</p>
+</div>
+
+<div class="subsection-title">(6) 凹面镜和凸面镜</div>
+<table class="compare-table">
+    <thead>
+        <tr>
+            <th width="15%">类型</th>
+            <th width="30%">对光线的作用</th>
+            <th width="55%">应用</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>凹面镜</strong></td>
+            <td>会聚光线（反射）</td>
+            <td>太阳灶、汽车前灯反光碗、探照灯</td>
+        </tr>
+        <tr>
+            <td><strong>凸面镜</strong></td>
+            <td>发散光线（反射）</td>
+            <td>汽车后视镜、路口反光镜（扩大视野）</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="note-box no-break">
+    <div class="note-title">⚠️ 易混辨析</div>
+    <ul>
+        <li>平面镜成<strong>等大</strong>的像，人走近镜子时感觉像变大，是因为<strong>视角变大</strong>，像的实际大小<strong>不变</strong></li>
+        <li>人看到自己的全身像，镜子高度只需人身高的<strong>一半</strong>，且悬挂位置适当</li>
+    </ul>
+</div>
+
+<div class="section-title">4. 光的折射</div>
+
+<div class="subsection-title">(1) 定义</div>
+<div class="knowledge-point">
+    <p>光从一种介质<span class="highlight">斜射入</span>另一种介质时，传播方向发生<span class="highlight">偏折</span>的现象</p>
+    <p>⚠️ 垂直入射时，传播方向<strong>不变</strong></p>
+</div>
+
+<div class="subsection-title">(2) 折射规律（重点！）</div>
+<div class="knowledge-point">
+    <ol>
+        <li><strong>折射光线、入射光线和法线在同一平面内</strong>（三线共面）</li>
+        <li><strong>折射光线和入射光线分居法线两侧</strong>（两线分居）</li>
+        <li><strong>光从空气斜射入水或玻璃时，折射角小于入射角</strong>（空气中的角大）</li>
+        <li><strong>光从水或玻璃斜射入空气时，折射角大于入射角</strong>（空气中的角大）</li>
+        <li><strong>入射角增大时，折射角也随之增大</strong></li>
+        <li><strong>光垂直入射时，传播方向不变</strong>（折射角为0°）</li>
+    </ol>
+    <div class="tip-box">
+        <div class="tip-title">💡 终极记忆口诀</div>
+        <p><strong>"空大其大"</strong>——光在空气中的那个角是大的！<br>
+        即：不管是从空气进入水或玻璃，还是从水或玻璃进入空气，<strong>空气中的角总是大于</strong>另一种介质中的角<br>
+        简记：<strong>空大，水小；角大，角小</strong></p>
+    </div>
+</div>
+
+<div class="subsection-title">(3) 光路的可逆性</div>
+<div class="knowledge-point">
+    <p>在折射现象中，光路也是<span class="highlight">可逆</span>的</p>
+</div>
+
+<div class="subsection-title">(4) 折射现象实例</div>
+<table class="phenomenon-table">
+    <thead>
+        <tr>
+            <th width="30%">现象</th>
+            <th width="70%">解释</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>池水变浅</td>
+            <td>光从水斜射入空气，折射角大于入射角，人眼逆着折射光线看，觉得池底变浅了</td>
+        </tr>
+        <tr>
+            <td>筷子"折断"</td>
+            <td>同上，折射使筷子看起来向上弯折</td>
+        </tr>
+        <tr>
+            <td>海市蜃楼</td>
+            <td>空气密度不均匀，光在不均匀介质中折射</td>
+        </tr>
+        <tr>
+            <td>彩虹</td>
+            <td>光的折射 + 色散</td>
+        </tr>
+        <tr>
+            <td>叉鱼要对准鱼的下方</td>
+            <td>鱼的实际位置比看到的更深，折射使像变浅</td>
+        </tr>
+        <tr>
+            <td>日出日落提前看到</td>
+            <td>大气折射使光线弯曲，太阳还在地平线以下就能看到</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="note-box">
+    <div class="note-title">⚠️ 作图要点</div>
+    <ul>
+        <li>空气中的光线与法线的夹角<strong>更大</strong></li>
+        <li>从水看空气里的物体，物体看起来<strong>偏高</strong></li>
+        <li>从空气看水里的物体，物体看起来<strong>变浅</strong></li>
+    </ul>
+</div>
+
+<div class="section-title">5. 光的色散</div>
+
+<div class="subsection-title">(1) 光的色散</div>
+<div class="knowledge-point">
+    <p>• <strong>定义</strong>：太阳光（白光）被分解成多种色光的现象</p>
+    <p>• <strong>发现</strong>：牛顿用三棱镜将白光分解为七色光</p>
+    <p>• <strong>实质</strong>：不同颜色的光在介质中<span class="highlight">折射程度不同</span>（紫光偏折最大，红光最小）</p>
+    <p>• <strong>结论</strong>：白光是<span class="highlight">复色光</span>，由多种单色光混合而成</p>
+    <p>• <strong>七色光</strong>：红、橙、黄、绿、蓝、靛、紫（波长从长到短）</p>
+</div>
+
+<div class="subsection-title">(2) 光的三原色 vs 颜料的三原色</div>
+<table class="compare-table">
+    <thead>
+        <tr>
+            <th width="25%">类别</th>
+            <th width="25%">三原色</th>
+            <th width="50%">应用</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>光的三原色</strong></td>
+            <td><span class="highlight">红、绿、蓝（RGB）</span></td>
+            <td>彩色电视机、手机屏幕、显示器（加色混合，混合后更亮，全混合为白色）</td>
+        </tr>
+        <tr>
+            <td><strong>颜料三原色</strong></td>
+            <td><span class="highlight">品红、黄、青</span></td>
+            <td>绘画、印刷（减色混合，混合后更暗，全混合为黑色）</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="note-box">
+    <div class="note-title">⚠️ 常见错误</div>
+    <p>❌ 颜料三原色不是"红黄蓝"！标准说法是<strong>品红、黄、青</strong>。<br>
+    （小学美术课说的"红黄蓝"是简化说法，初中物理要求准确表述。）</p>
+</div>
+
+<div class="subsection-title">(3) 物体的颜色</div>
+<table class="compare-table">
+    <thead>
+        <tr>
+            <th width="30%">物体类型</th>
+            <th width="70%">颜色决定因素</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>透明物体</strong></td>
+            <td>透过什么颜色的光，就是什么颜色（吸收其他颜色的光）</td>
+        </tr>
+        <tr>
+            <td><strong>不透明物体</strong></td>
+            <td>反射什么颜色的光，就是什么颜色（吸收其他颜色的光）</td>
+        </tr>
+        <tr>
+            <td>白色物体</td>
+            <td>反射所有色光</td>
+        </tr>
+        <tr>
+            <td>黑色物体</td>
+            <td>吸收所有色光</td>
+        </tr>
+        <tr>
+            <td>红色玻璃</td>
+            <td>只让红光透过，吸收其他色光</td>
+        </tr>
+        <tr>
+            <td>红色不透明物体</td>
+            <td>只反射红光，吸收其他色光</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="note-box">
+    <div class="note-title">⚠️ 特殊现象（常考！）</div>
+    <ul>
+        <li>用红光照射白纸黑字：白纸反射红光呈<strong>红色</strong>，黑字吸收所有光呈<strong>黑色</strong></li>
+        <li>用蓝光照射红苹果：红苹果只反射红光，吸收蓝光，呈<strong>黑色</strong></li>
+        <li>电影幕布用<strong>白色粗糙</strong>布料：白色反射所有色光，粗糙发生漫反射，各个方向都能看清</li>
+    </ul>
+</div>
+
+<div class="subsection-title">(4) 看不见的光</div>
+<table class="compare-table">
+    <thead>
+        <tr>
+            <th width="15%">类型</th>
+            <th width="25%">定义</th>
+            <th width="25%">特点</th>
+            <th width="35%">应用</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>红外线</strong></td>
+            <td>红光之外的不可见光</td>
+            <td>热效应强、穿透云雾能力强</td>
+            <td>遥控器、红外测温仪、红外夜视仪、红外遥感、加热理疗</td>
+        </tr>
+        <tr>
+            <td><strong>紫外线</strong></td>
+            <td>紫光之外的不可见光</td>
+            <td>化学作用强、荧光效应、杀菌消毒</td>
+            <td>验钞机、灭菌灯、合成维生素D、使荧光物质发光</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="note-box">
+    <div class="note-title">⚠️ 注意</div>
+    <p>• 红外线和紫外线<strong>都是光</strong>，都遵循光的直线传播、反射、折射规律<br>
+    • 过量紫外线对人体有害（皮肤癌、白内障），臭氧层可吸收大部分紫外线</p>
+</div>
+
+<div class="section-title page-break">6. 常见解题要点</div>
+
+<table class="error-table">
+    <thead>
+        <tr>
+            <th width="35%">易错点</th>
+            <th width="30%">错误做法</th>
+            <th width="35%">正确做法</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>月亮是光源</td>
+            <td class="wrong">认为月亮能发光，是光源</td>
+            <td class="correct">月亮<strong>不是</strong>光源，是<strong>反射太阳光</strong></td>
+        </tr>
+        <tr>
+            <td>光年是什么单位</td>
+            <td class="wrong">认为是时间单位</td>
+            <td class="correct">是<strong>长度单位</strong>（光一年走的路程）</td>
+        </tr>
+        <tr>
+            <td>小孔成像的形状</td>
+            <td class="wrong">认为与孔的形状有关</td>
+            <td class="correct">与<strong>物体形状</strong>有关，与小孔形状<strong>无关</strong></td>
+        </tr>
+        <tr>
+            <td>小孔成像的正倒</td>
+            <td class="wrong">认为成正立的像</td>
+            <td class="correct">成<strong>倒立</strong>的像（上下左右都颠倒）</td>
+        </tr>
+        <tr>
+            <td>反射角等于入射角（表述）</td>
+            <td class="wrong">说"入射角等于反射角"</td>
+            <td class="correct">应说"<strong>反射角等于入射角</strong>"（因果关系）</td>
+        </tr>
+        <tr>
+            <td>漫反射是否遵循反射定律</td>
+            <td class="wrong">认为漫反射不遵循</td>
+            <td class="correct">漫反射<strong>也遵循</strong>光的反射定律</td>
+        </tr>
+        <tr>
+            <td>平面镜成像的大小</td>
+            <td class="wrong">认为人走近镜子像变大</td>
+            <td class="correct">像与物<strong>等大</strong>，感觉变大是因为<strong>视角变大</strong></td>
+        </tr>
+        <tr>
+            <td>平面镜成像原理</td>
+            <td class="wrong">认为是光的直线传播</td>
+            <td class="correct">是<strong>光的反射</strong></td>
+        </tr>
+        <tr>
+            <td>虚像能否呈现在光屏上</td>
+            <td class="wrong">认为虚像能呈现在光屏上</td>
+            <td class="correct">虚像<strong>不能</strong>呈现在光屏上</td>
+        </tr>
+        <tr>
+            <td>折射时光线偏折方向</td>
+            <td class="wrong">记不住哪边角大</td>
+            <td class="correct">记住"<strong>空大其大</strong>"：空气中的角总是大的</td>
+        </tr>
+        <tr>
+            <td>池水看起来深浅</td>
+            <td class="wrong">认为看起来更深</td>
+            <td class="correct">看起来<strong>变浅</strong>了（实际更深）</td>
+        </tr>
+        <tr>
+            <td>叉鱼要对准哪里</td>
+            <td class="wrong">对准看到的位置</td>
+            <td class="correct">对准鱼的<strong>下方</strong></td>
+        </tr>
+        <tr>
+            <td>光的三原色</td>
+            <td class="wrong">答红黄蓝</td>
+            <td class="correct"><strong>红、绿、蓝</strong>（RGB）</td>
+        </tr>
+        <tr>
+            <td>颜料三原色</td>
+            <td class="wrong">答红黄蓝</td>
+            <td class="correct"><strong>品红、黄、青</strong></td>
+        </tr>
+        <tr>
+            <td>白纸黑字在红光下</td>
+            <td class="wrong">认为黑字变红</td>
+            <td class="correct">白纸呈<strong>红色</strong>，黑字仍呈<strong>黑色</strong></td>
+        </tr>
+        <tr>
+            <td>红外线和紫外线</td>
+            <td class="wrong">认为看不见就不是光</td>
+            <td class="correct">都是<strong>不可见光</strong>，但<strong>都是光</strong>，遵循光的规律</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="section-title">7. 典型计算题型</div>
+
+<div class="knowledge-point">
+    <p>• <strong>光速计算</strong>：基本公式 <span class="formula">s = ct</span></p>
+    <p>• <strong>激光测距</strong>：t为往返时间，距离需除以2</p>
+    <p>• <strong>平面镜成像计算</strong>：像与物到镜面距离相等；人看到全身像所需镜子最小高度 = 身高/2</p>
+    <p>• <strong>折射率计算</strong>：<span class="formula">n = sin i / sin r = c/v</span>（i为空气中的角，r为介质中的角）</p>
+    <div class="note-box">
+        <div class="note-title">⚠️ 注意</div>
+        <p>光从一种介质进入另一种介质时，<strong>频率不变</strong>，波长和波速改变。</p>
+    </div>
+</div>
+
+<!-- 练习题 -->
+<div class="exercise-section page-break">
+    <div class="exercise-title">二、50道练习题</div>
+    
+    <div class="subsection-title">【填空题】（1～30题）</div>
+    
+    <div class="question"><span class="question-number">第1题</span> 能够__________的物体叫做光源。月亮______（选填"是"或"不是"）光源，因为它______。</div>
+    
+    <div class="question"><span class="question-number">第2题</span> 光在__________介质中沿直线传播。光在真空中的传播速度为__________m/s，合__________km/s。</div>
+    
+    <div class="question"><span class="question-number">第3题</span> 光年是__________单位（选填"时间"或"长度"），1光年表示________________________。</div>
+    
+    <div class="question"><span class="question-number">第4题</span> 小孔成像的原理是__________。所成的像是______（选填"正立"或"倒立"）的______（选填"实"或"虚"）像。像的形状与______的形状有关，与小孔的______无关。</div>
+    
+    <div class="question"><span class="question-number">第5题</span> 影子的形成、日食和月食、激光准直都是由于____________________产生的现象。</div>
+    
+    <div class="question"><span class="question-number">第6题</span> 光的反射定律内容为：反射光线、入射光线和______在同一平面内；反射光线和入射光线______法线两侧；______等于______。</div>
+    
+    <div class="question"><span class="question-number">第7题</span> 一束光垂直入射到平面镜上时，入射角为______°，反射角为______°，反射光线与入射光线的夹角为______°。</div>
+    
+    <div class="question"><span class="question-number">第8题</span> 镜面反射和漫反射______（选填"都"或"都不"）遵循光的反射定律。我们能从不同方向看到本身不发光的物体，是因为光在物体表面发生了______反射。</div>
+    
+    <div class="question"><span class="question-number">第9题</span> 平面镜成像的特点是：像与物大小______，像与物到平面镜的距离______，像与物的连线与镜面______，平面镜所成的像是______（选填"实"或"虚"）像。像与物关于平面镜______。</div>
+    
+    <div class="question"><span class="question-number">第10题</span> 平面镜成像的原理是__________。人站在平面镜前2 m处，他的像到他本人的距离是______m；若他向平面镜走近0.5 m，则他的像大小将______（选填"变大""变小"或"不变"）。</div>
+    
+    <div class="question"><span class="question-number">第11题</span> 人看到自己的全身像，平面镜的最小高度应为人身高的______。若某同学身高1.6 m，他至少需要______m高的平面镜才能看到自己的全身像。</div>
+    
+    <div class="question"><span class="question-number">第12题</span> 潜望镜是利用__________来改变光路的，需要经过______次反射。</div>
+    
+    <div class="question"><span class="question-number">第13题</span> 凹面镜对光线有______作用，应用有__________、__________；凸面镜对光线有______作用，应用有__________、__________。</div>
+    
+    <div class="question"><span class="question-number">第14题</span> 光从一种介质______入另一种介质时，传播方向发生偏折的现象叫光的折射。当光从空气斜射入水中时，折射角______（选填"大于"或"小于"）入射角；当光从水中斜射入空气中时，折射角______（选填"大于"或"小于"）入射角。</div>
+    
+    <div class="question"><span class="question-number">第15题</span> 光从空气斜射入玻璃时，入射角为60°，则折射角______（选填"大于""小于"或"等于"）60°；若入射角增大，折射角将______（选填"增大""减小"或"不变"）。</div>
+    
+    <div class="question"><span class="question-number">第16题</span> 池水看起来比实际的______（选填"深"或"浅"），这是因为光从______斜射入______时发生折射，折射角______入射角。叉鱼时应该对准鱼的______（选填"上方"或"下方"）才能叉到鱼。</div>
+    
+    <div class="question"><span class="question-number">第17题</span> 海市蜃楼是由于空气的______不均匀，光在传播时发生______而形成的现象。</div>
+    
+    <div class="question"><span class="question-number">第18题</span> 太阳光通过三棱镜后被分解成______________________________七种色光，这种现象叫光的______。这说明太阳光（白光）是______（选填"单色"或"复色"）光。</div>
+    
+    <div class="question"><span class="question-number">第19题</span> 光的三原色是______、______、______；颜料的三原色是______、______、______。</div>
+    
+    <div class="question"><span class="question-number">第20题</span> 透明物体的颜色由它______的色光决定；不透明物体的颜色由它______的色光决定。白色物体反射______色光，黑色物体吸收______色光。</div>
+    
+    <div class="question"><span class="question-number">第21题</span> 在暗室中用红光照射白纸上的蓝字，看到的是______色的纸上出现______色的字。（选填"红""蓝"或"黑"）</div>
+    
+    <div class="question"><span class="question-number">第22题</span> 雨后的天空出现彩虹，这是光的______和______共同作用的结果。</div>
+    
+    <div class="question"><span class="question-number">第23题</span> 红外线位于红光______（选填"之内"或"之外"），其主要特点是______效应强，应用有__________、__________、__________。</div>
+    
+    <div class="question"><span class="question-number">第24题</span> 紫外线位于紫光______（选填"之内"或"之外"），其主要特点有______、______、______，应用有__________、__________。</div>
+    
+    <div class="question"><span class="question-number">第25题</span> 验钞机是利用紫外线能使____________发光的原理工作的；医院里用紫外线______。</div>
+    
+    <div class="question"><span class="question-number">第26题</span> 光在真空中的传播速度是最______（选填"大"或"小"）的，在其他介质中的速度都比在真空中的______（选填"大"或"小"）。光在水中的速度约为真空中光速的______，在玻璃中的速度约为真空中光速的______。</div>
+    
+    <div class="question"><span class="question-number">第27题</span> 一束光线与镜面成30°角射到平面镜上，则入射角为______°，反射角为______°，反射光线与入射光线的夹角为______°。</div>
+    
+    <div class="question"><span class="question-number">第28题</span> 人站在河边看到水中的鱼，这是光的______现象；看到水中树的倒影，这是光的______现象；阳光下人在地面上的影子，这是光的______现象。</div>
+    
+    <div class="question"><span class="question-number">第29题</span> 当入射光线与镜面的夹角从30°增大到45°时，反射角将______（选填"增大"或"减小"）______°。</div>
+    
+    <div class="question"><span class="question-number">第30题</span> 一束光从空气斜射入水中，若入射光线逐渐靠拢法线，则折射光线将______（选填"靠拢"或"远离"）法线，折射角将______（选填"增大"或"减小"）。</div>
+    
+    <div class="subsection-title page-break">【计算题】（31～50题，要求写出计算过程）</div>
+    
+    <div class="question"><span class="question-number">第31题</span> 光在真空中的传播速度为3×10⁸ m/s，太阳到地球的平均距离约为1.5×10¹¹ m。求：<br>
+    （1）太阳光从太阳传到地球大约需要多长时间？<br>
+    （2）如果一辆赛车以108 km/h的速度不停行驶，从地球到太阳需要多少年？（一年按365天计算，结果保留整数）</div>
+    
+    <div class="question"><span class="question-number">第32题</span> 激光测距仪向月球发射激光脉冲，经过约2.56 s接收到从月球表面反射回来的信号。已知激光在真空和空气中的传播速度约为3×10⁸ m/s，求：<br>
+    （1）地球到月球的距离大约是多少？<br>
+    （2）如果航天员在月球上向地球发射一束激光，地球上的人多长时间后能收到信号？</div>
+    
+    <div class="question"><span class="question-number">第33题</span> 某同学站在平面镜前3 m处，试计算：<br>
+    （1）他的像到平面镜的距离是多少？<br>
+    （2）他的像到他本人的距离是多少？<br>
+    （3）若他以1 m/s的速度向平面镜走去，2 s后他与像的距离是多少？</div>
+    
+    <div class="question"><span class="question-number">第34题</span> 一面平面镜挂在墙壁上，镜面与水平地面垂直。一个人以0.5 m/s的速度沿镜面垂直方向走向平面镜，求：<br>
+    （1）像相对于平面镜的速度大小和方向；<br>
+    （2）像相对于人的速度大小和方向。</div>
+    
+    <div class="question"><span class="question-number">第35题</span> 某同学身高1.75 m，他站在平面镜前想看到自己的全身像。求：<br>
+    （1）平面镜的最小高度是多少？<br>
+    （2）若平面镜悬挂在墙上，镜子的下边缘离地面至少多高（已知该同学的眼睛离头顶的距离为10 cm）？</div>
+    
+    <div class="question"><span class="question-number">第36题</span> 一人站在竖直放置的平面镜前5 m处，沿着与平面镜平行的方向以2 m/s的速度运动了3 s。求：<br>
+    （1）此时他距离平面镜多远？<br>
+    （2）他的像距离他多远？<br>
+    （3）在这个过程中，像相对于人的速度是多少？</div>
+    
+    <div class="question"><span class="question-number">第37题</span> 某同学在做"探究平面镜成像特点"的实验中，将一块厚2 cm的玻璃板竖直架在水平桌面上，取两段相同的蜡烛A和B。若蜡烛A到玻璃板前表面的距离为10 cm，则蜡烛B应与玻璃板后表面距离多少厘米才能与A的像重合？此时A的像到A的距离是多少厘米？</div>
+    
+    <div class="question"><span class="question-number">第38题</span> 光在某种玻璃中的传播速度为2×10⁸ m/s。若一束光从空气斜射入该玻璃中，入射角为60°，已知光在空气中的折射角大于在玻璃中的折射角，且折射角正弦与入射角正弦之比等于两种介质中光速之比（即 n = sin i / sin r = c/v）。求：<br>
+    （1）光在该玻璃中的折射率；<br>
+    （2）折射角的正弦值（保留两位小数）。</div>
+    
+    <div class="question"><span class="question-number">第39题</span> 一束光从空气斜射入水中，入射角为45°，折射角为32°。求：<br>
+    （1）光在水中的传播速度约为多少？（已知光在空气中的速度为3×10⁸ m/s，折射率 n = sin i / sin r = c/v）<br>
+    （2）若入射角增大到60°，折射角将如何变化？</div>
+    
+    <div class="question"><span class="question-number">第40题</span> 某同学站在游泳池边，看到池底的深度为2.5 m。已知水的折射率约为4/3，光在空气中的速度为3×10⁸ m/s。求：<br>
+    （1）池底的实际深度约为多少米？<br>
+    （2）若池底有一块石头，该同学叉鱼时应对准石头的上方还是下方？</div>
+    
+    <div class="question"><span class="question-number">第41题</span> 一束激光从空气斜射入某种透明液体中，入射角为53°，折射角为37°。已知sin 53° ≈ 0.8，sin 37° ≈ 0.6。求：<br>
+    （1）该液体的折射率；<br>
+    （2）光在液体中的传播速度；<br>
+    （3）若一束光从液体斜射入空气中，入射角为30°，折射角约为多少？（可用反三角函数表示）</div>
+    
+    <div class="question"><span class="question-number">第42题</span> 某同学利用平面镜测量一座塔的高度。他站在距离平面镜2 m处，恰好从平面镜中看到塔的顶端。已知他的眼睛离地面1.6 m，他到塔的距离为58 m，平面镜水平放置在地面上。求塔的高度。</div>
+    
+    <div class="question"><span class="question-number">第43题</span> 光从太阳传到地球需要约500 s。已知光在真空中的速度为3×10⁸ m/s，地球半径约为6400 km。求：<br>
+    （1）太阳到地球的距离约为多少千米？<br>
+    （2）太阳光同时从太阳表面到达地球和到达月球（地月距离约3.84×10⁵ km），哪个先到达？时间差约为多少秒？</div>
+    
+    <div class="question"><span class="question-number">第44题</span> 一束光从空气垂直射入厚度为6 cm的玻璃砖中，已知光在玻璃中的速度为2×10⁸ m/s。求：<br>
+    （1）光在玻璃砖中传播的时间；<br>
+    （2）若光以30°的入射角从空气斜射入玻璃砖，在玻璃砖中的折射角约为多少？（已知折射率 n = c/v = 1.5，sin 30° = 0.5）</div>
+    
+    <div class="question"><span class="question-number">第45题</span> 某同学身高1.6 m，站在平面镜前1.2 m处。现平面镜以0.3 m/s的速度远离该同学，求：<br>
+    （1）2 s后该同学到平面镜的距离；<br>
+    （2）2 s后该同学的像到他的距离；<br>
+    （3）在此过程中像的大小如何变化？</div>
+    
+    <div class="question"><span class="question-number">第46题</span> 一束光从空气射入水中，入射角为30°，折射角为22°。已知光在空气中的速度为3×10⁸ m/s。求：<br>
+    （1）水的折射率；<br>
+    （2）光在水中的传播速度；<br>
+    （3）若光从水中以45°的入射角射向空气，折射角约为多少？（可用反三角函数表示，已知 sin 22° ≈ 0.37）</div>
+    
+    <div class="question"><span class="question-number">第47题</span> 某潜水员在水下看到岸边一棵树的顶端，树的实际高度为4 m，树到水边的水平距离为3 m，潜水员在水下2 m深处正对树的位置。已知水的折射率为4/3，求潜水员看到的树的像的仰角（即像与竖直方向的夹角，可用三角函数表示）。</div>
+    
+    <div class="question"><span class="question-number">第48题</span> 一面平面镜与水平面成45°角放置，一束光线垂直入射到镜面上。求：<br>
+    （1）反射光线与水平面的夹角；<br>
+    （2）若镜面绕入射点顺时针旋转15°，反射光线将旋转多少度？旋转后反射光线与水平面的夹角是多少？</div>
+    
+    <div class="question"><span class="question-number">第49题</span> 某同学用一个直径为10 cm的圆形平面镜观察自己的面部。他的眼睛距离镜子20 cm，瞳孔直径约为4 mm。求他能看到的面部区域的最大直径约为多少厘米？</div>
+    
+    <div class="question"><span class="question-number">第50题</span> 光从某种介质射向空气，当入射角为45°时恰好发生全反射（即折射角为90°，光线沿界面传播）。已知光在空气中的速度为3×10⁸ m/s，求该介质的折射率和光在该介质中的传播速度。</div>
+</div>
+
+<!-- 参考答案 -->
+<div class="answer-section page-break">
+    <div class="answer-title">三、参考答案</div>
+    
+    <div class="subsection-title">填空题答案</div>
+    
+    <table class="answer-table">
+        <thead>
+            <tr>
+                <th width="12%">题号</th>
+                <th>答案</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>1</td><td>自行发光；不是；反射太阳光</td></tr>
+            <tr><td>2</td><td>同种均匀；3×10⁸；3×10⁵</td></tr>
+            <tr><td>3</td><td>长度；光在真空中一年内传播的距离</td></tr>
+            <tr><td>4</td><td>光的直线传播；倒立；实；物体；形状</td></tr>
+            <tr><td>5</td><td>光沿直线传播</td></tr>
+            <tr><td>6</td><td>法线；分居；反射角；入射角</td></tr>
+            <tr><td>7</td><td>0；0；0</td></tr>
+            <tr><td>8</td><td>都；漫</td></tr>
+            <tr><td>9</td><td>相等；相等；垂直；虚；对称</td></tr>
+            <tr><td>10</td><td>光的反射；4；不变</td></tr>
+            <tr><td>11</td><td>一半；0.8</td></tr>
+            <tr><td>12</td><td>光的反射；2</td></tr>
+            <tr><td>13</td><td>会聚；太阳灶；汽车前灯反光碗；发散；汽车后视镜；路口反光镜</td></tr>
+            <tr><td>14</td><td>斜射；小于；大于</td></tr>
+            <tr><td>15</td><td>小于；增大</td></tr>
+            <tr><td>16</td><td>浅；水；空气；大于；下方</td></tr>
+            <tr><td>17</td><td>密度；折射</td></tr>
+            <tr><td>18</td><td>红、橙、黄、绿、蓝、靛、紫；色散；复色</td></tr>
+            <tr><td>19</td><td>红；绿；蓝；品红；黄；青</td></tr>
+            <tr><td>20</td><td>透过；反射；所有；所有</td></tr>
+            <tr><td>21</td><td>红；黑</td></tr>
+            <tr><td>22</td><td>折射；色散</td></tr>
+            <tr><td>23</td><td>之外；热；遥控器；红外测温仪；红外夜视仪</td></tr>
+            <tr><td>24</td><td>之外；化学作用强；荧光效应；杀菌消毒；验钞机；灭菌灯</td></tr>
+            <tr><td>25</td><td>荧光物质；杀菌消毒</td></tr>
+            <tr><td>26</td><td>大；小；3/4；2/3</td></tr>
+            <tr><td>27</td><td>60；60；120</td></tr>
+            <tr><td>28</td><td>折射；反射；直线传播</td></tr>
+            <tr><td>29</td><td>减小；15</td></tr>
+            <tr><td>30</td><td>靠拢；减小</td></tr>
+        </tbody>
+    </table>
+    
+    <div class="subsection-title page-break">计算题答案（含简要过程）</div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第31题</div>
+        <div class="process">（1）t = s/c = 1.5×10¹¹ ÷ (3×10⁸) = 500 s
+（2）v = 108 km/h = 30 m/s
+t = 1.5×10¹¹ ÷ 30 = 5×10⁹ s
+换算成年：5×10⁹ ÷ (365×24×3600) ≈ 5×10⁹ ÷ 3.15×10⁷ ≈ 159 年
+答：（1）太阳光从太阳传到地球约需500 s；（2）赛车需要约159年。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第32题</div>
+        <div class="process">（1）单程时间 t = 2.56 ÷ 2 = 1.28 s
+s = ct = 3×10⁸ × 1.28 = 3.84×10⁸ m
+（2）地球上的人收到信号的时间同样是 1.28 s
+答：（1）地球到月球的距离约为3.84×10⁸ m；（2）1.28 s后地球上的人能收到信号。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第33题</div>
+        <div class="process">（1）像到平面镜距离 = 物到平面镜距离 = 3 m
+（2）像到本人距离 = 3 + 3 = 6 m
+（3）2 s后，人向镜面走近了 1×2 = 2 m，距镜面 3-2 = 1 m
+像距镜面 1 m，人与像距离 = 1 + 1 = 2 m
+答：（1）3 m；（2）6 m；（3）2 m。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第34题</div>
+        <div class="process">（1）像相对于平面镜的速度大小为 0.5 m/s，方向朝向平面镜
+（2）像相对于人的速度大小为 1.0 m/s，方向朝向人
+（解析：人以0.5 m/s靠近镜面，像也以0.5 m/s靠近镜面，相对速度叠加为1.0 m/s）
+答：（1）0.5 m/s，朝向平面镜；（2）1.0 m/s，朝向人。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第35题</div>
+        <div class="process">（1）平面镜最小高度 = 1.75 ÷ 2 = 0.875 m
+（2）镜子上边缘应与人头顶和眼睛连线的中点等高
+眼睛离头顶10 cm，眼睛到脚底距离 = 1.75 - 0.10 = 1.65 m
+镜子下边缘离地面高度 = 1.65 ÷ 2 = 0.825 m
+答：（1）0.875 m；（2）至少0.825 m。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第36题</div>
+        <div class="process">（1）沿平行方向运动，距镜面距离不变，仍为 5 m
+（2）像距镜面5 m，像距人 = 5 + 5 = 10 m
+（3）像与人以相同速度沿平行方向运动，相对速度为 0 m/s（像相对于人静止）
+答：（1）5 m；（2）10 m；（3）0 m/s。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第37题</div>
+        <div class="process">玻璃板厚2 cm，前表面到后表面距离2 cm
+蜡烛A到前表面10 cm，像在后表面后10 cm处
+蜡烛B应与后表面距离 10 cm 才能重合
+A的像到A的距离 = 10 + 2 + 10 = 22 cm
+答：蜡烛B应与玻璃板后表面距离10 cm；A的像到A的距离为22 cm。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第38题</div>
+        <div class="process">（1）n = c/v = 3×10⁸ ÷ 2×10⁸ = 1.5
+（2）sin r = sin i / n = sin 60° / 1.5 = (√3/2) / 1.5 ≈ 0.577
+折射角正弦值约为 0.58
+答：（1）折射率为1.5；（2）折射角正弦值约为0.58。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第39题</div>
+        <div class="process">（1）n = sin 45° / sin 32° ≈ 0.707 / 0.53 ≈ 1.33
+v = c/n = 3×10⁸ ÷ 1.33 ≈ 2.26×10⁸ m/s
+（2）折射角将增大（入射角增大时折射角随之增大）
+答：（1）约2.26×10⁸ m/s；（2）折射角将增大。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第40题</div>
+        <div class="process">（1）视深 h' = h/n，所以实际深度 h = h' × n = 2.5 × 4/3 ≈ 3.3 m
+（2）应对准石头的下方（看到的像比实际位置浅）
+答：（1）约3.3 m；（2）下方。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第41题</div>
+        <div class="process">（1）n = sin 53° / sin 37° = 0.8 / 0.6 = 4/3 ≈ 1.33
+（2）v = c/n = 3×10⁸ ÷ (4/3) = 2.25×10⁸ m/s
+（3）由 n = sin i / sin r，sin r = n·sin i = (4/3) × sin 30° = (4/3) × 0.5 = 2/3
+折射角 r = arcsin(2/3) ≈ 41.8°
+答：（1）4/3；（2）2.25×10⁸ m/s；（3）约41.8°。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第42题</div>
+        <div class="process">根据相似三角形：塔高/人到塔距离 = 人眼高/人到镜距离
+H/58 = 1.6/2
+H = 1.6 × 58 ÷ 2 = 46.4 m
+答：塔的高度为46.4 m。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第43题</div>
+        <div class="process">（1）s = ct = 3×10⁸ × 500 = 1.5×10¹¹ m = 1.5×10⁸ km
+（2）到地球时间500 s
+到月球时间 = 3.84×10⁵ ÷ (3×10⁵) = 1.28 s
+太阳光先到达月球，时间差 = 500 - 1.28 ≈ 498.7 s
+答：（1）约1.5×10⁸ km；（2）先到达月球，时间差约498.7 s。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第44题</div>
+        <div class="process">（1）t = s/v = 0.06 ÷ 2×10⁸ = 3×10⁻¹⁰ s
+（2）n = c/v = 3×10⁸ ÷ 2×10⁸ = 1.5
+sin r = sin i / n = sin 30° / 1.5 = 0.5 / 1.5 = 1/3
+折射角 r = arcsin(1/3) ≈ 19.5°
+答：（1）3×10⁻¹⁰ s；（2）约19.5°。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第45题</div>
+        <div class="process">（1）2 s后，镜面远离了 0.3×2 = 0.6 m，距离 = 1.2 + 0.6 = 1.8 m
+（2）像距镜面1.8 m，像距人 = 1.8 + 1.8 = 3.6 m
+（3）像的大小不变（平面镜成像始终等大）
+答：（1）1.8 m；（2）3.6 m；（3）不变。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第46题</div>
+        <div class="process">（1）n = sin 30° / sin 22° = 0.5 / 0.37 ≈ 1.35
+（2）v = c/n = 3×10⁸ ÷ 1.35 ≈ 2.22×10⁸ m/s
+（3）由 n = sin i / sin r，sin r = n·sin i = 1.35 × sin 45° ≈ 1.35 × 0.707 ≈ 0.955
+折射角 r = arcsin(0.955) ≈ 72.7°
+答：（1）约1.35；（2）约2.22×10⁸ m/s；（3）约72.7°。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第47题</div>
+        <div class="process">设树的像的仰角为θ
+树顶到水面的垂直距离4 m，水平距离3 m
+由折射定律：sin i / sin r = n水 = 4/3
+其中i为水中的入射角（即仰角θ），r为空气中的折射角
+tan r = 3/4 = 0.75，r = arctan(0.75) ≈ 36.9°
+sin i = (4/3) × sin r = (4/3) × 0.6 = 0.8
+i = arcsin(0.8) ≈ 53.1°
+答：潜水员看到的树的像的仰角约为53.1°。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第48题</div>
+        <div class="process">（1）入射光线垂直入射，入射角为0°，反射角为0°，反射光线原路返回（竖直向下）
+镜面与水平面成45°，反射光线与水平面夹角为 45°（向下）
+（2）镜面旋转15°，反射光线旋转 30°（反射光线旋转角度是镜面旋转角度的2倍）
+旋转后反射光线与水平面夹角 = 45° + 30° = 75°
+答：（1）45°；（2）反射光线旋转30°，与水平面夹角75°。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第49题</div>
+        <div class="process">根据相似三角形：面部区域直径/镜子直径 = (眼睛到面部距离)/(眼睛到镜子距离)
+设眼睛到面部距离约为15 cm（估算值）
+面部区域直径 = 10 × (15/20) = 7.5 cm
+（本题为估算题，答案在7～8 cm范围内均可）
+答：约7.5 cm。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第50题</div>
+        <div class="process">恰好发生全反射时，折射角 = 90°，sin 90° = 1
+折射率 n = sin i / sin r = sin 45° / 1 = √2/2 ≈ 1.414（或写为√2）
+光在介质中速度 v = c/n = 3×10⁸ ÷ 1.414 ≈ 2.12×10⁸ m/s
+答：该介质的折射率约为1.414，光在其中传播速度约为2.12×10⁸ m/s。</div>
+    </div>
+    
+    <div style="text-align: center; margin-top: 40px; padding: 20px; color: #999; font-size: 13px; border-top: 1px solid #eee;">
+        —— 完 ——
+    </div>
+</div>
+
+</body>
+</html>

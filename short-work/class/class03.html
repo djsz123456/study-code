@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7月18日课程总结 - Java + Vue 实训</title>
+    <!-- 引入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 FontAwesome 图标 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- 设置默认字体 -->
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+            background-color: #f8fafc; /* 浅灰蓝背景 */
+            color: #334155;
+        }
+        /* 自定义滚动条 */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <div class="container mx-auto px-4 py-8 lg:py-12 max-w-6xl">
+
+        <!-- 顶部标题区 -->
+        <header class="mb-10 text-center lg:text-left">
+            <div class="inline-flex items-center justify-center px-4 py-1.5 mb-4 text-xs font-semibold text-indigo-600 bg-indigo-50 rounded-full border border-indigo-100">
+                JAVA + VUE 实训
+            </div>
+            <h1 class="text-4xl font-extrabold text-slate-800 mb-2 tracking-tight">7 月 18 日课程总结</h1>
+            <p class="text-lg text-slate-500 font-medium">登录功能全链路开发 · 前后端联调
+        </header>
+
+        <!-- 今日概览 -->
+        <div class="bg-emerald-50 border-l-4 border-emerald-400 p-5 rounded-r-lg mb-10 shadow-sm">
+            <p class="text-slate-700 leading-relaxed">
+                今天基本完成了登录功能：从 Vue 获取表单数据，经 Axios 发送到后端，再由 Controller、Service、Mapper 查询数据库，最后将结果返回前端并完成成功提示与页面跳转。
+            
+        </div>
+
+        <!-- 登录功能完整流程 -->
+        <section class="bg-white p-6 rounded-2xl shadow-md border border-slate-100 mb-10">
+            <h2 class="text-xl font-bold text-slate-800 mb-4 flex items-center">
+                <i class="fa-solid fa-diagram-project text-indigo-500 mr-3"></i>
+                登录功能完整流程
+            </h2>
+            <div class="bg-emerald-50/50 border border-emerald-100 rounded-xl p-5 text-center">
+                <p class="text-slate-700 font-medium">
+                    <span class="text-slate-900">输入用户名和密码</span> 
+                    <i class="fa-solid fa-arrow-right mx-2 text-slate-400"></i> 
+                    <span class="text-slate-900">Vue 双向绑定</span> 
+                    <i class="fa-solid fa-arrow-right mx-2 text-slate-400"></i> 
+                    <span class="text-slate-900">Axios 请求</span> 
+                    <i class="fa-solid fa-arrow-right mx-2 text-slate-400"></i> 
+                    <span class="text-slate-900">Controller 接收</span> 
+                    <i class="fa-solid fa-arrow-right mx-2 text-slate-400"></i> 
+                    <span class="text-slate-900">Service 判断</span> 
+                    <i class="fa-solid fa-arrow-right mx-2 text-slate-400"></i> 
+                    <span class="text-slate-900">Mapper 查询</span> 
+                    <i class="fa-solid fa-arrow-right mx-2 text-slate-400"></i> 
+                    <span class="text-slate-900">返回结果</span> 
+                    <i class="fa-solid fa-arrow-right mx-2 text-slate-400"></i> 
+                    <span class="text-slate-900">提示并跳转</span>
+                
+            </div>
+        </section>
+
+        <!-- 双列布局：数据对象设计与参数校验 -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+            
+            <!-- 左侧卡片：数据对象设计 -->
+            <div class="bg-white p-6 rounded-2xl shadow-md border border-slate-100 hover:shadow-lg transition-shadow duration-300">
+                <h2 class="text-xl font-bold text-slate-800 mb-4 flex items-center">
+                    <i class="fa-solid fa-database text-indigo-500 mr-3"></i>
+                    数据对象设计
+                </h2>
+                <ul class="space-y-3 text-slate-600 leading-relaxed">
+                    <li class="flex">
+                        <span class="font-semibold text-slate-700 w-12">Entity:</span>
+                        <span>与数据库表字段一一对应，直接和数据库交换数据。</span>
+                    </li>
+                    <li class="flex">
+                        <span class="font-semibold text-slate-700 w-12">DTO:</span>
+                        <span>在前端、Controller、Service 之间传输登录参数。</span>
+                    </li>
+                    <li class="flex">
+                        <span class="font-semibold text-slate-700 w-12">VO:</span>
+                        <span>将后端查询和处理结果传给前端展示。</span>
+                    </li>
+                    <li class="flex">
+                        <span class="font-semibold text-slate-700 w-12">登录 DTO:</span>
+                        <span>只包含用户名和密码，避免传输多余字段。</span>
+                    </li>
+                    <li class="flex">
+                        <span class="font-semibold text-slate-700 w-12">Lombok:</span>
+                        <span>使用 <span class="bg-slate-100 text-indigo-600 px-2 py-0.5 rounded text-sm font-medium">@Data</span> 自动生成常用方法。</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- 右侧卡片：参数校验 -->
+            <div class="bg-white p-6 rounded-2xl shadow-md border border-slate-100 hover:shadow-lg transition-shadow duration-300">
+                <h2 class="text-xl font-bold text-slate-800 mb-4 flex items-center">
+                    <i class="fa-solid fa-check-circle text-amber-500 mr-3"></i>
+                    参数校验
+                </h2>
+                <ul class="space-y-3 text-slate-600 leading-relaxed">
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-circle text-xs mt-1.5 mr-3 text-slate-400"></i>
+                        <span>用户名不能为空。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-circle text-xs mt-1.5 mr-3 text-slate-400"></i>
+                        <span>密码不能为空。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-circle text-xs mt-1.5 mr-3 text-slate-400"></i>
+                        <span>密码长度限制为 6 ~ 20 位。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-circle text-xs mt-1.5 mr-3 text-slate-400"></i>
+                        <span>Controller 配合校验注解触发验证。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-circle text-xs mt-1.5 mr-3 text-slate-400"></i>
+                        <span>前端校验改善体验，后端校验保障安全与业务可靠性。</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 后端分层与 Mapper -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+            
+            <!-- 左侧：后端分层实现 -->
+            <div class="bg-white p-6 rounded-2xl shadow-md border border-slate-100 hover:shadow-lg transition-shadow duration-300">
+                <h3 class="text-lg font-bold text-slate-800 mb-3">后端分层实现</h3>
+                
+                <div class="mb-4">
+                    <h4 class="font-semibold text-slate-700 mb-1">Controller</h4>
+                    <ul class="list-disc list-inside text-sm text-slate-600 space-y-1 pl-2">
+                        <li>配置用户模块和登录接口路径。</li>
+                        <li>使用 <span class="bg-slate-100 text-indigo-600 px-1.5 py-0.5 rounded text-xs font-medium">@RequestBody</span> 接收 JSON 登录参数。</li>
+                        <li>调用 Service，并向前端返回统一响应结果。</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold text-slate-700 mb-1">Service</h4>
+                    <ul class="list-disc list-inside text-sm text-slate-600 space-y-1 pl-2">
+                        <li>先判断用户名是否存在，再比较密码。</li>
+                        <li>用户名或密码错误时抛出统一业务异常。</li>
+                        <li>验证成功后返回用户信息。</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 右侧：Mapper 与 SQL -->
+            <div class="bg-white p-6 rounded-2xl shadow-md border border-slate-100 hover:shadow-lg transition-shadow duration-300">
+                <h3 class="text-lg font-bold text-slate-800 mb-3">Mapper 与 SQL</h3>
+                <ul class="space-y-3 text-sm text-slate-600 leading-relaxed">
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-circle text-xs mt-1.5 mr-3 text-slate-400"></i>
+                        <span>在 <span class="bg-slate-100 text-indigo-600 px-1.5 py-0.5 rounded text-xs font-medium">UserMapper</span> 中定义按用户名查询的方法。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-circle text-xs mt-1.5 mr-3 text-slate-400"></i>
+                        <span>在 Mapper XML 中编写对应的 <span class="bg-slate-100 text-indigo-600 px-1.5 py-0.5 rounded text-xs font-medium">select</span> SQL。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-circle text-xs mt-1.5 mr-3 text-slate-400"></i>
+                        <span>查询结果映射为用户 VO。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-circle text-xs mt-1.5 mr-3 text-slate-400"></i>
+                        <span>Mapper 扫描配置类需添加正确的配置注解。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-solid fa-circle text-xs mt-1.5 mr-3 text-slate-400"></i>
+                        <span>使用真实用户 <span class="bg-slate-100 text-indigo-600 px-1.5 py-0.5 rounded text-xs font-medium">TOM</span> 测试，成功查询到用户信息。</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 联调结果与前端处理 -->
+        <section class="bg-white p-6 rounded-2xl shadow-md border border-slate-100 mb-10">
+            <h2 class="text-xl font-bold text-slate-800 mb-6 flex items-center">
+                <i class="fa-solid fa-plug text-emerald-500 mr-3"></i>
+                联调结果
+            </h2>
+
+            <!-- 状态卡片 -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+                <div class="bg-emerald-50 border border-emerald-100 rounded-xl p-4 text-center">
+                    <div class="text-2xl font-bold text-emerald-600">2000</div>
+                    <div class="text-sm text-emerald-700 mt-1">登录成功</div>
+                    <div class="text-xs text-emerald-600 mt-1">返回用户数据</div>
+                </div>
+                <div class="bg-slate-50 border border-slate-100 rounded-xl p-4 text-center">
+                    <div class="text-lg font-bold text-slate-700">用户名错误</div>
+                    <div class="text-xs text-slate-600 mt-1">返回对应错误码</div>
+                    <div class="text-xs text-slate-500 mt-1">data 为 null</div>
+                </div>
+                <div class="bg-amber-50 border border-amber-100 rounded-xl p-4 text-center">
+                    <div class="text-lg font-bold text-amber-700">密码错误</div>
+                    <div class="text-xs text-amber-600 mt-1">返回对应错误码</div>
+                    <div class="text-xs text-amber-600 mt-1">显示错误提示</div>
+                </div>
+            </div>
+
+            <!-- 前端处理 -->
+            <div>
+                <h3 class="font-semibold text-slate-700 mb-2">前端处理</h3>
+                <ul class="list-disc list-inside text-sm text-slate-600 space-y-1 pl-2">
+                    <li>判断返回的 <span class="bg-slate-100 text-indigo-600 px-1.5 py-0.5 rounded text-xs font-medium">code === 2000</span>，使用 Element Plus 提示登录成功。</li>
+                    <li>通过 Vue Router 跳转到用户管理首页。</li>
+                    <li>登录失败时使用 <span class="bg-slate-100 text-indigo-600 px-1.5 py-0.5 rounded text-xs font-medium">ElMessage.error()</span> 显示后端返回的信息。</li>
+                    <li>真实账号测试已成功提示并跳转到首页。</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 遗留问题与注意事项 -->
+        <section class="bg-amber-50 border border-amber-100 rounded-2xl p-6 shadow-sm">
+            <h2 class="text-xl font-bold text-amber-800 mb-4 flex items-center">
+                <i class="fa-solid fa-exclamation-triangle text-amber-500 mr-3"></i>
+                遗留问题与注意事项
+            </h2>
+            <ul class="space-y-3 text-amber-900/80 leading-relaxed">
+                <li class="flex items-start">
+                    <i class="fa-solid fa-circle text-xs mt-1.5 mr-3"></i>
+                    <span>课程结束前测试错误账号时，失败提示未正常显示，需检查前端失败分支。</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fa-solid fa-circle text-xs mt-1.5 mr-3"></i>
+                    <span>核对失败状态码，以及 <span class="bg-amber-100 text-amber-800 px-1.5 py-0.5 rounded text-xs font-medium">response.data.message</span> 的读取位置。</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fa-solid fa-circle text-xs mt-1.5 mr-3"></i>
+                    <span>用户名错误与密码错误的编号顺序有调整，以最新状态码枚举为准。</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fa-solid fa-circle text-xs mt-1.5 mr-3"></i>
+                    <span>代码出现红色波浪线时必须先排错，不要直接运行。</span>
+                </li>
+                <li class="flex items-start">
+                    <i class="fa-solid fa-circle text-xs mt-1.5 mr-3"></i>
+                    <span>应先测试 Mapper 和业务逻辑，再进行完整页面联调。</span>
+                </li>
+            </ul>
+        </section>
+
+        <!-- 底部日期 -->
+        <footer class="mt-12 pt-6 border-t border-slate-200 text-center text-sm text-slate-400">
+            课程日期: 2026 年 7 月 18 日 - 7 月 19 日按通知休息
+        </footer>
+
+    </div>
+
+</body>
+</html>

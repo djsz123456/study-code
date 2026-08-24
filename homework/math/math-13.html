@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>八年级数学上册 第十三章 轴对称 · 知识总结与填空题</title>
+
+<style>
+/* ====== 全局与PDF模拟 ====== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", Arial, sans-serif;
+    background: #eee;
+    color: #222;
+    font-size: 14px;
+    line-height: 1.75;
+}
+
+.page {
+    width: 210mm;
+    min-height: 297mm;
+    padding: 20mm;
+    margin: 20px auto;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,.15);
+    box-sizing: border-box;
+    position: relative;
+}
+
+/* 打印设置 */
+@media print {
+    body {
+        background: #fff;
+    }
+    .page {
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+        width: 210mm;
+        height: 297mm;
+        page-break-after: always;
+    }
+    .no-print {
+        display: none;
+    }
+}
+
+/* ====== 排版 ====== */
+h1 {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 16px;
+}
+h2 {
+    font-size: 18px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    border-left: 4px solid #3498db;
+    padding-left: 8px;
+}
+h3 {
+    font-size: 15px;
+    margin-top: 14px;
+    margin-bottom: 8px;
+}
+p {
+    margin: 6px 0;
+    text-align: justify;
+}
+ul, ol {
+    margin-left: 22px;
+    margin-bottom: 10px;
+}
+li {
+    margin-bottom: 4px;
+}
+
+/* 填空题样式 */
+.fill-list {
+    list-style-type: none;
+    margin-left: 0;
+}
+.fill-list li {
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    border-bottom: 1px dotted #bbb;
+}
+.blank {
+    display: inline-block;
+    width: 100px;
+    border-bottom: 1px solid #000;
+    margin: 0 4px;
+    vertical-align: middle;
+}
+
+/* 答案区 */
+.answer-box {
+    background: #f6f8fa;
+    border: 1px solid #ddd;
+    padding: 14px;
+    margin-top: 20px;
+    border-radius: 4px;
+}
+.answer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px 20px;
+    font-size: 13px;
+}
+.answer-grid span {
+    margin-bottom: 2px;
+}
+
+/* 页脚 */
+.footer {
+    position: absolute;
+    bottom: 15mm;
+    left: 20mm;
+    right: 20mm;
+    text-align: center;
+    font-size: 12px;
+    color: #777;
+    border-top: 1px solid #eee;
+    padding-top: 8px;
+}
+
+/* 封面 */
+.cover {
+    text-align: center;
+    padding-top: 90px;
+}
+.cover h1 {
+    font-size: 28px;
+    border: none;
+}
+.cover h2 {
+    font-size: 20px;
+    color: #555;
+    border: none;
+    margin-top: 10px;
+}
+.cover .note {
+    margin-top: 60px;
+    font-size: 16px;
+    color: #666;
+}
+
+.no-print {
+    position: fixed;
+    top: 18px;
+    right: 18px;
+    background: #3498db;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 4px;
+    z-index: 999;
+}
+.no-print:hover {
+    background: #2c80b9;
+}
+</style>
+</head>
+
+<body>
+
+<button class="no-print" onclick="window.print()">打印 / 保存 PDF</button>
+
+<!-- 封面 -->
+<div class="page cover">
+    <h1>八年级数学上册</h1>
+    <h2>第十三章　轴对称</h2>
+    <div class="note">
+        全章知识总结<br>与<br>50 道填空题专项训练
+    </div>
+    <div class="footer">
+        内部复习资料 | 人教版八年级上册
+    </div>
+</div>
+
+<!-- 第1页：知识总结（一）（二） -->
+<div class="page">
+    <h1>第十三章 轴对称 · 知识总结</h1>
+
+    <h2>一、轴对称与轴对称图形</h2>
+
+    <h3>1. 轴对称</h3>
+    <p><strong>定义：</strong>把一个图形沿着某一条直线折叠，如果它能够与另一个图形重合，就说这两个图形关于这条直线对称，这条直线叫做对称轴。</p>
+    <p><strong>性质：</strong></p>
+    <ul>
+        <li>对称轴是任意一对对应点连线的垂直平分线。</li>
+        <li>成轴对称的两个图形全等，对应边相等、对应角相等。</li>
+    </ul>
+
+    <h3>2. 轴对称图形</h3>
+    <p><strong>定义：</strong>如果一个图形沿某条直线折叠，直线两旁的部分能够完全重合，这个图形就是轴对称图形，这条直线叫做它的对称轴。</p>
+    <p><strong>常见轴对称图形：</strong>线段（2条）、角（1条）、等腰三角形（1条）、等边三角形（3条）、矩形（2条）、菱形（2条）、正方形（4条）、圆（无数条）。</p>
+
+    <h3>3. 区别与联系</h3>
+    <ul>
+        <li>轴对称是指两个图形的位置关系；轴对称图形是指一个图形自身的属性。</li>
+        <li>若把成轴对称的两个图形看成一个整体，则它是一个轴对称图形。</li>
+    </ul>
+
+    <h2>二、画轴对称图形</h2>
+    <p><strong>作图原理：</strong>利用“对称轴是对应点连线的垂直平分线”。</p>
+    <p><strong>步骤：</strong></p>
+    <ul>
+        <li>找：在原图形上选取关键点（顶点、端点等）；</li>
+        <li>作：分别过各关键点作对称轴的垂线，并延长至另一侧，使对应点到对称轴的距离相等；</li>
+        <li>连：按原图形的顺序连接各对应点。</li>
+    </ul>
+
+    <p><strong>坐标系中的轴对称：</strong></p>
+    <ul>
+        <li>关于 \(x\) 轴对称：\((x,y)\to(x,-y)\)；</li>
+        <li>关于 \(y\) 轴对称：\((x,y)\to(-x,y)\)；</li>
+        <li>关于原点对称：\((x,y)\to(-x,-y)\)（为后续学习铺垫）。</li>
+    </ul>
+
+    <div class="footer">第 1 页 / 共 4 页</div>
+</div>
+
+<!-- 第2页：知识总结（三）（四）+ 填空基础 -->
+<div class="page">
+    <h2>三、等腰三角形</h2>
+
+    <h3>1. 性质</h3>
+    <ul>
+        <li>等边对等角：等腰三角形的两个底角相等。</li>
+        <li>三线合一：顶角平分线、底边上的中线、底边上的高互相重合。</li>
+        <li>对称性：等腰三角形是轴对称图形，对称轴是顶角平分线所在直线。</li>
+    </ul>
+
+    <h3>2. 判定</h3>
+    <ul>
+        <li>等角对等边：如果一个三角形有两个角相等，那么这两个角所对的边也相等。</li>
+    </ul>
+
+    <h3>3. 等边三角形</h3>
+    <ul>
+        <li>性质：三边相等，三个内角都是 \(60^\circ\)，有三条对称轴。</li>
+        <li>判定：
+            <ol>
+                <li>三边都相等的三角形是等边三角形；</li>
+                <li>三个角都相等的三角形是等边三角形；</li>
+                <li>有一个角是 \(60^\circ\) 的等腰三角形是等边三角形。</li>
+            </ol>
+        </li>
+    </ul>
+
+    <h3>4. 拓展：三角形中的不等关系</h3>
+    <ul>
+        <li>三角形两边之和大于第三边，两边之差小于第三边；</li>
+        <li>大边对大角，大角对大边；</li>
+        <li>直角三角形中，斜边大于任意直角边。</li>
+    </ul>
+
+    <h2>四、最短路径问题（轴对称的应用）</h2>
+
+    <h3>1. 两点在一条直线同侧——将军饮马模型</h3>
+    <p><strong>问题：</strong>在直线 \(l\) 上找一点 \(P\)，使 \(PA+PB\) 最小（\(A,B\) 在 \(l\) 同侧）。</p>
+    <p><strong>方法：</strong>作其中一点关于直线 \(l\) 的对称点，连接对称点与另一点，与 \(l\) 的交点即为所求。</p>
+
+    <h3>2. 造桥选址问题</h3>
+    <p><strong>核心思想：</strong>通过平移或轴对称，将“折线”转化为“直线”，利用“两点之间线段最短”求解。</p>
+
+    <div class="footer">第 2 页 / 共 4 页</div>
+</div>
+
+<!-- 第3页：填空题 1–45 -->
+<div class="page">
+    <h1>轴对称 · 填空题（共50道，含答案）</h1>
+
+    <h2>【基础概念】（第1–15题）</h2>
+    <ol class="fill-list" start="1">
+        <li>如果一个图形沿一条直线折叠，直线两旁的部分能够完全重合，这个图形就叫做<span class="blank"></span>。</li>
+        <li>成轴对称的两个图形，对应点的连线被对称轴<span class="blank"></span>。</li>
+        <li>线段有<span class="blank"></span>条对称轴，分别是<span class="blank"></span>。</li>
+        <li>角是轴对称图形，它的对称轴是<span class="blank"></span>。</li>
+        <li>等腰三角形至少有<span class="blank"></span>条对称轴，等边三角形有<span class="blank"></span>条对称轴。</li>
+        <li>圆是轴对称图形，它有<span class="blank"></span>条对称轴。</li>
+        <li>在平面直角坐标系中，点 \((2,-3)\) 关于 \(x\) 轴对称的点的坐标是<span class="blank"></span>。</li>
+        <li>点 \((-1,4)\) 关于 \(y\) 轴对称的点的坐标是<span class="blank"></span>。</li>
+        <li>等腰三角形的两个底角<span class="blank"></span>（填“相等”或“不相等”）。</li>
+        <li>等腰三角形的顶角为 \(80^\circ\)，则它的底角为<span class="blank"></span>°。</li>
+        <li>等边三角形的每个内角都是<span class="blank"></span>°。</li>
+        <li>若一个三角形两边的垂直平分线的交点在第三边上，则这个三角形是<span class="blank"></span>三角形。</li>
+        <li>“三角形中，大边对大角”这一结论可以通过<span class="blank"></span>（填“轴对称”或“平移”）进行验证。</li>
+        <li>轴对称变换不改变图形的<span class="blank"></span>（填“形状”“大小”或“位置”）。</li>
+        <li>两个图形关于某直线对称，若它们的对应线段相交，则交点一定在<span class="blank"></span>上。</li>
+    </ol>
+
+    <h2>【性质应用】（第16–30题）</h2>
+    <ol class="fill-list" start="16">
+        <li>已知 \(\triangle ABC\) 与 \(\triangle A'B'C'\) 关于直线 \(l\) 对称，若 \(AB=5\ \text{cm}\)，则 \(A'B'=\)<span class="blank"></span>\(\text{cm}\)。</li>
+        <li>等腰三角形的一边长为 \(3\ \text{cm}\)，另一边长为 \(5\ \text{cm}\)，则它的周长为<span class="blank"></span>\(\text{cm}\)。</li>
+        <li>等腰三角形的顶角是底角的2倍，则顶角为<span class="blank"></span>°，底角为<span class="blank"></span>°。</li>
+        <li>等边三角形的边长为 \(a\)，则它的高为<span class="blank"></span>（用含 \(a\) 的代数式表示）。</li>
+        <li>在 \(\triangle ABC\) 中，\(AB=AC\)，\(AD\perp BC\) 于 \(D\)，若 \(BC=6\)，则 \(BD=\)<span class="blank"></span>。</li>
+        <li>若点 \(P(a-1,2)\) 与点 \(Q(3,b+1)\) 关于 \(y\) 轴对称，则 \(a=\)<span class="blank"></span>，\(b=\)<span class="blank"></span>。</li>
+        <li>如图，\(\angle AOB=30^\circ\)，点 \(P\) 在 \(OA\) 上，\(OP=6\)，点 \(M,N\) 分别在 \(OB,OA\) 上，则 \(PM+MN\) 的最小值为<span class="blank"></span>。</li>
+        <li>等腰三角形的腰长为 \(10\)，底边长为 \(12\)，则其底边上的高为<span class="blank"></span>。</li>
+        <li>已知 \(\triangle ABC\) 中，\(AB=AC\)，\(\angle BAC=120^\circ\)，\(AD\perp BC\) 于 \(D\)，则 \(AD:BC=\)<span class="blank"></span>。</li>
+        <li>等边三角形是特殊的<span class="blank"></span>三角形，它满足“三线合一”的性质吗？<span class="blank"></span>（填“是”或“否”）。</li>
+        <li>若等腰三角形的一个角是 \(70^\circ\)，则它的另外两个角为<span class="blank"></span>。</li>
+        <li>点 \((m,n)\) 关于直线 \(x=1\) 对称的点的坐标为<span class="blank"></span>（用含 \(m,n\) 的代数式表示）。</li>
+        <li>在直角三角形中，若斜边上的中线等于斜边的一半，则该三角形是<span class="blank"></span>三角形。</li>
+        <li>等腰三角形的周长为 \(20\)，一边长为 \(8\)，则另两边长为<span class="blank"></span>。</li>
+        <li>已知 \(\triangle ABC\) 中，\(AB=AC\)，\(D\) 为 \(BC\) 中点，若 \(\angle BAD=25^\circ\)，则 \(\angle C=\)<span class="blank"></span>°。</li>
+    </ol>
+
+    <div class="footer">第 3 页 / 共 4 页</div>
+</div>
+
+<!-- 第4页：填空题 31–50 + 参考答案 -->
+<div class="page">
+    <h2>【综合提升】（第31–45题）</h2>
+    <ol class="fill-list" start="31">
+        <li>在平面直角坐标系中，点 \(A(2,3)\) 关于直线 \(y=x\) 对称的点的坐标是<span class="blank"></span>。</li>
+        <li>等腰三角形的底边长为 \(8\)，且腰长大于 \(5\)，则腰长的取值范围是<span class="blank"></span>。</li>
+        <li>已知 \(\triangle ABC\) 中，\(AB=AC\)，\(AD\) 是角平分线，\(DE\perp AB\) 于 \(E\)，\(DF\perp AC\) 于 \(F\)，则 \(DE\)<span class="blank"></span>\(DF\)（填“>”“<”或“=”）。</li>
+        <li>等边三角形的一条角平分线长为 \(3\sqrt{3}\)，则它的边长为<span class="blank"></span>。</li>
+        <li>若两个成轴对称的图形对应边的夹角为 \(60^\circ\)，则对称轴与这组对应边的夹角为<span class="blank"></span>°。</li>
+        <li>如图，直线 \(l\) 同侧有 \(A,B\) 两点，作 \(A\) 关于 \(l\) 的对称点 \(A'\)，连接 \(A'B\) 交 \(l\) 于 \(P\)，则 \(PA+PB=A'B\)，依据是<span class="blank"></span>。</li>
+        <li>等腰三角形的一个外角是 \(100^\circ\)，则它的顶角为<span class="blank"></span>°。</li>
+        <li>已知点 \(P(2a+b,-3)\) 与 \(P'(1,b-a)\) 关于 \(x\) 轴对称，则 \(a=\)<span class="blank"></span>，\(b=\)<span class="blank"></span>。</li>
+        <li>在 \(\triangle ABC\) 中，\(AB=AC\)，\(AB\) 的垂直平分线交 \(AC\) 于 \(D\)，若 \(\angle A=40^\circ\)，则 \(\angle DBC=\)<span class="blank"></span>°。</li>
+        <li>等边三角形的面积为 \(9\sqrt{3}\)，则它的边长为<span class="blank"></span>。</li>
+        <li>若等腰三角形的底边上的高等于腰长的一半，则该等腰三角形的顶角为<span class="blank"></span>°。</li>
+        <li>如图，\(\angle MON=40^\circ\)，点 \(P\) 在 \(\angle MON\) 内，点 \(A,B\) 分别在 \(OM,ON\) 上，则 \(\triangle PAB\) 周长最小时，\(\angle APB=\)<span class="blank"></span>°。</li>
+        <li>坐标系中，点 \(A(-2,1)\)，\(B(3,2)\)，在 \(x\) 轴上找一点 \(P\)，使 \(PA+PB\) 最小，则 \(P\) 点坐标为<span class="blank"></span>。</li>
+        <li>等腰三角形的周长为 \(18\)，底边上的高为 \(3\)，则腰长为<span class="blank"></span>。</li>
+        <li>已知 \(\triangle ABC\) 中，\(AB=AC\)，\(D\) 为 \(BC\) 上一点，且 \(AD=BD\)，\(AC=CD\)，则 \(\angle BAC=\)<span class="blank"></span>°。</li>
+    </ol>
+
+    <h2>【拓展探究】（第46–50题）</h2>
+    <ol class="fill-list" start="46">
+        <li>若一个多边形的对称轴有 \(4\) 条，则这个多边形可能是<span class="blank"></span>（写一个即可）。</li>
+        <li>在 \(\triangle ABC\) 中，\(AB=AC\)，\(D,E\) 在 \(BC\) 上，且 \(AD=AE\)，则 \(BD\)<span class="blank"></span>\(CE\)（填“>”“<”或“=”）。</li>
+        <li>如图，直线 \(l_1,l_2\) 交于点 \(O\)，点 \(P\) 在 \(l_1\) 上，点 \(Q\) 在 \(l_2\) 上，要使 \(PQ\) 长度最小，则 \(PQ\) 应满足<span class="blank"></span>。</li>
+        <li>等腰三角形一腰上的高与另一腰的夹角为 \(30^\circ\)，则顶角的度数为<span class="blank"></span>°。</li>
+        <li>已知 \(\triangle ABC\) 中，\(AB=AC\)，\(BC=6\)，\(S_{\triangle ABC}=12\)，则 \(AB\) 的长为<span class="blank"></span>。</li>
+    </ol>
+
+    <div class="answer-box">
+        <h3>参考答案</h3>
+        <div class="answer-grid">
+            <span>1. 轴对称图形</span><span>26. \(55^\circ,55^\circ\) 或 \(70^\circ,40^\circ\)</span>
+            <span>2. 垂直平分</span><span>27. \((2-m,n)\)</span>
+            <span>3. 2；线段所在的直线和线段的垂直平分线</span><span>28. 等腰</span>
+            <span>4. 角平分线所在的直线</span><span>29. 8,4 或 6,6</span>
+            <span>5. 1；3</span><span>30. 65</span>
+            <span>6. 无数</span><span>31. \((3,2)\)</span>
+            <span>7. \((2,3)\)</span><span>32. \(>4\)</span>
+            <span>8. \((1,4)\)</span><span>33. =</span>
+            <span>9. 相等</span><span>34. 6</span>
+            <span>10. 50</span><span>35. 30</span>
+            <span>11. 60</span><span>36. 两点之间线段最短</span>
+            <span>12. 直角</span><span>37. 80 或 20</span>
+            <span>13. 轴对称</span><span>38. \(-1\)；\(-2\)</span>
+            <span>14. 形状、大小</span><span>39. 30</span>
+            <span>15. 对称轴</span><span>40. 6</span>
+            <span>16. 5</span><span>41. 120</span>
+            <span>17. 11 或 13</span><span>42. 100</span>
+            <span>18. 90；45</span><span>43. \((\frac{4}{3},0)\)</span>
+            <span>19. \(\frac{\sqrt{3}}{2}a\)</span><span>44. 6</span>
+            <span>20. 3</span><span>45. 108</span>
+            <span>21. \(-2\)；1</span><span>46. 矩形（或正方形、菱形等）</span>
+            <span>22. 3</span><span>47. =</span>
+            <span>23. 8</span><span>48. 垂直于两条直线的夹角平分线</span>
+            <span>24. \(1:2\sqrt{3}\)</span><span>49. 60 或 120</span>
+            <span>25. 等腰；是</span><span>50. 5</span>
+        </div>
+    </div>
+
+    <div class="footer">第 4 页 / 共 4 页</div>
+</div>
+
+</body>
+</html>

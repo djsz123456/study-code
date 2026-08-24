@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>八年级上册物理第二章《声现象》知识点总结+练习题</title>
+    <style>
+        @page {
+            margin: 2.5cm;
+            size: A4;
+        }
+        
+        * {
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", "SimSun", sans-serif;
+            line-height: 1.8;
+            color: #333;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+        }
+        
+        /* 打印样式 */
+        @media print {
+            body {
+                padding: 0;
+                margin: 0;
+                max-width: 100%;
+            }
+            .page-break {
+                page-break-before: always;
+            }
+            .no-break {
+                page-break-inside: avoid;
+            }
+            .chapter-title {
+                page-break-after: avoid;
+            }
+            table {
+                page-break-inside: auto;
+            }
+            tr {
+                page-break-inside: avoid;
+                page-break-after: auto;
+            }
+        }
+        
+        /* 封面 */
+        .cover {
+            text-align: center;
+            padding: 60px 0 40px;
+            border-bottom: 3px solid #2c5282;
+            margin-bottom: 30px;
+        }
+        
+        .cover h1 {
+            font-size: 28px;
+            color: #2c5282;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        
+        .cover h2 {
+            font-size: 20px;
+            color: #4a5568;
+            font-weight: normal;
+        }
+        
+        .cover .subtitle {
+            font-size: 16px;
+            color: #718096;
+            margin-top: 20px;
+        }
+        
+        /* 章节标题 */
+        .chapter-title {
+            font-size: 22px;
+            color: #2c5282;
+            border-left: 5px solid #2c5282;
+            padding-left: 15px;
+            margin: 35px 0 20px;
+            font-weight: bold;
+        }
+        
+        /* 小节标题 */
+        .section-title {
+            font-size: 17px;
+            color: #2d3748;
+            margin: 20px 0 12px;
+            font-weight: bold;
+        }
+        
+        /* 知识点列表 */
+        .knowledge-point {
+            margin: 8px 0;
+            padding-left: 20px;
+        }
+        
+        .knowledge-point ul {
+            margin: 5px 0 5px 20px;
+            padding: 0;
+        }
+        
+        .knowledge-point li {
+            margin: 6px 0;
+        }
+        
+        /* 单位换算框 */
+        .unit-box {
+            background: #f0f4f8;
+            border: 1px solid #cbd5e0;
+            border-radius: 6px;
+            padding: 15px 20px;
+            margin: 15px 0;
+        }
+        
+        .unit-box .label {
+            font-weight: bold;
+            color: #2c5282;
+            margin-bottom: 8px;
+        }
+        
+        .unit-box .content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 8px;
+        }
+        
+        /* 步骤说明 */
+        .steps {
+            counter-reset: step-counter;
+            margin: 15px 0;
+        }
+        
+        .step-item {
+            counter-increment: step-counter;
+            margin: 8px 0;
+            padding-left: 35px;
+            position: relative;
+        }
+        
+        .step-item::before {
+            content: counter(step-counter);
+            position: absolute;
+            left: 0;
+            top: 0;
+            background: #2c5282;
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            font-weight: bold;
+        }
+        
+        /* 特性表格 */
+        .property-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .property-table th {
+            background: #2c5282;
+            color: white;
+            padding: 12px 15px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .property-table td {
+            padding: 12px 15px;
+            border: 1px solid #cbd5e0;
+            text-align: center;
+        }
+        
+        .property-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        /* 噪声控制表格 */
+        .noise-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .noise-table th {
+            background: #2c5282;
+            color: white;
+            padding: 12px 15px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .noise-table td {
+            padding: 12px 15px;
+            border: 1px solid #cbd5e0;
+            text-align: center;
+        }
+        
+        .noise-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        /* 易错点表格 */
+        .error-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 14px;
+        }
+        
+        .error-table th {
+            background: #2c5282;
+            color: white;
+            padding: 12px 15px;
+            text-align: left;
+            font-weight: bold;
+        }
+        
+        .error-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        .error-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        .error-table .wrong {
+            color: #e53e3e;
+        }
+        
+        .error-table .correct {
+            color: #38a169;
+            font-weight: bold;
+        }
+        
+        /* 练习题区域 */
+        .exercise-section {
+            margin-top: 40px;
+            border-top: 2px dashed #cbd5e0;
+            padding-top: 30px;
+        }
+        
+        .exercise-title {
+            font-size: 22px;
+            color: #2c5282;
+            text-align: center;
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+        
+        .subsection-title {
+            font-size: 18px;
+            color: #4a5568;
+            margin: 25px 0 15px;
+            font-weight: bold;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 5px;
+        }
+        
+        .question {
+            margin: 12px 0;
+            padding: 10px 15px;
+            background: #fafbfc;
+            border-radius: 4px;
+            border-left: 3px solid #4299e1;
+        }
+        
+        .question-number {
+            font-weight: bold;
+            color: #2c5282;
+        }
+        
+        /* 参考答案 */
+        .answer-section {
+            margin-top: 40px;
+            border-top: 3px solid #2c5282;
+            padding-top: 30px;
+        }
+        
+        .answer-title {
+            font-size: 22px;
+            color: #2c5282;
+            text-align: center;
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+        
+        .answer-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .answer-table th {
+            background: #2c5282;
+            color: white;
+            padding: 10px 12px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .answer-table td {
+            padding: 10px 12px;
+            border: 1px solid #cbd5e0;
+            text-align: center;
+        }
+        
+        .answer-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        .calc-answer {
+            margin: 15px 0;
+            padding: 15px;
+            background: #f0f9ff;
+            border-radius: 6px;
+            border: 1px solid #90cdf4;
+        }
+        
+        .calc-answer .q-num {
+            font-weight: bold;
+            color: #2c5282;
+            margin-bottom: 8px;
+        }
+        
+        .calc-answer .process {
+            font-size: 14px;
+            color: #4a5568;
+            white-space: pre-line;
+        }
+        
+        
+        .print-btn:hover {
+            background: #1a365d;
+        }
+        
+        @media print {
+            .print-btn {
+                display: none;
+            }
+        }
+        
+        /* 强调文字 */
+        .highlight {
+            color: #2c5282;
+            font-weight: bold;
+        }
+        
+        .formula {
+            background: #fffbeb;
+            padding: 8px 15px;
+            border-radius: 4px;
+            font-weight: bold;
+            display: inline-block;
+            margin: 5px 0;
+            border: 1px solid #fbd38d;
+        }
+        
+        /* 注意事项框 */
+        .note-box {
+            background: #fff5f5;
+            border-left: 4px solid #e53e3e;
+            padding: 12px 15px;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .note-box .note-title {
+            font-weight: bold;
+            color: #c53030;
+            margin-bottom: 5px;
+        }
+        
+        /* 记忆口诀 */
+        .tip-box {
+            background: #f0fff4;
+            border-left: 4px solid #38a169;
+            padding: 12px 15px;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .tip-box .tip-title {
+            font-weight: bold;
+            color: #276749;
+            margin-bottom: 5px;
+        }
+        
+        /* 页脚页码 */
+        .footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 25px;
+            font-size: 11px;
+            color: #999;
+            text-align: center;
+            border-top: 1px solid #eee;
+            padding-top: 5px;
+        }
+        
+        @media print {
+            .footer::after {
+                content: counter(page);
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+<!-- 封面 -->
+<div class="cover">
+    <h1>八年级上册物理</h1>
+    <h2>第二章《声现象》</h2>
+    <p class="subtitle">知识点总结 + 50道精选练习题（含参考答案）</p>
+    <p class="subtitle" style="margin-top: 40px; font-size: 14px;">适用教材：人教版初中物理 · 八年级上册</p>
+</div>
+
+<!-- 知识点总结 -->
+<div class="chapter-title">一、知识点总结</div>
+
+<div class="section-title">1. 声音的产生与传播</div>
+
+<div class="subsection-title">(1) 声音的产生</div>
+<div class="knowledge-point">
+    <p>• <span class="highlight">声音是由物体振动产生的</span></p>
+    <p>• 正在发声的物体叫做<span class="highlight">声源</span></p>
+    <p>• <strong>振动停止，发声也停止</strong>（但声音可能已经传播出去，不会立即停止）</p>
+    <p>• 常见发声实例：</p>
+    <ul>
+        <li>人说话：声带振动</li>
+        <li>鼓发声：鼓面振动</li>
+        <li>琴弦发声：琴弦振动</li>
+        <li>蝉鸣：腹部的发音器振动</li>
+    </ul>
+</div>
+
+<div class="subsection-title">(2) 声音的传播</div>
+<div class="knowledge-point">
+    <p>• 声音的传播需要<span class="highlight">介质</span>，<span class="highlight">真空不能传声</span></p>
+    <p>• 介质可以是固体、液体、气体</p>
+    <p>• 声音在介质中以<span class="highlight">声波</span>的形式传播（类似于水波向外扩散）</p>
+    <p>• <strong>真空不能传声</strong>——月球上（真空）宇航员只能通过无线电交谈</p>
+    <p>• 声音在不同介质中传播速度不同：</p>
+    <div class="unit-box">
+        <div class="label">速度关系：v<sub>固</sub> > v<sub>液</sub> > v<sub>气</sub></div>
+        <div class="content">
+            <div>15℃空气中声速：<span class="highlight">340 m/s</span>（必背！）</div>
+            <div>温度越高，声速越大</div>
+        </div>
+    </div>
+</div>
+
+<div class="subsection-title">(3) 回声</div>
+<div class="knowledge-point">
+    <p>• <strong>定义：</strong>声音遇到障碍物被反射回来的现象</p>
+    <p>• <strong>回声测距原理：</strong><span class="formula">s = vt/2</span></p>
+    <p style="font-size: 13px; color: #666;">（t为发出到接收回声的时间，除以2是因为声音走了一个来回）</p>
+    <p>• <strong>人耳区分原声和回声的条件：</strong>回声比原声晚到达<span class="highlight">0.1 s以上</span></p>
+    <p style="font-size: 13px; color: #666;">即距离障碍物至少 340×0.1÷2 = <span class="highlight">17 m</span> 以上</p>
+</div>
+
+<div class="section-title page-break">2. 声音的特性（三要素）</div>
+
+<table class="property-table">
+    <thead>
+        <tr>
+            <th width="15%">特性</th>
+            <th width="25%">决定因素</th>
+            <th width="25%">物理含义</th>
+            <th width="35%">生活实例</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>音调</strong></td>
+            <td>频率（f）</td>
+            <td>声音的<strong>高低</strong></td>
+            <td>女高音、男低音、尖细vs低沉</td>
+        </tr>
+        <tr>
+            <td><strong>响度</strong></td>
+            <td>振幅 + 距离</td>
+            <td>声音的<strong>强弱/大小</strong></td>
+            <td>大声说话、轻声细语、调音量</td>
+        </tr>
+        <tr>
+            <td><strong>音色</strong></td>
+            <td>材料、结构</td>
+            <td>声音的<strong>品质/特色</strong></td>
+            <td>闻其声知其人、分辨不同乐器</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="subsection-title">(1) 音调</div>
+<div class="knowledge-point">
+    <p>• <strong>定义：</strong>声音的<span class="highlight">高低</span></p>
+    <p>• <strong>决定因素：</strong>频率（物体每秒振动的次数）</p>
+    <p>• <strong>频率单位：</strong>赫兹（<span class="highlight">Hz</span>）</p>
+    <p>• <strong>关系：</strong>频率越高，音调越高；频率越低，音调越低</p>
+    <p>• <strong>人耳听觉范围：</strong><span class="highlight">20 Hz ～ 20000 Hz</span></p>
+    <div class="unit-box">
+        <div class="label">超出人耳听觉范围的声音：</div>
+        <div class="content">
+            <div><strong>次声波：</strong>f < 20 Hz（地震、海啸、台风、大象交流）</div>
+            <div><strong>超声波：</strong>f > 20000 Hz（蝙蝠、海豚、B超、声呐）</div>
+        </div>
+    </div>
+    <p>• <strong>弦乐器音调调节：</strong></p>
+    <ul>
+        <li>长短：越短音调越高（手指按弦改变有效长度）</li>
+        <li>松紧：越紧音调越高</li>
+        <li>粗细：越细音调越高</li>
+    </ul>
+</div>
+
+<div class="subsection-title">(2) 响度</div>
+<div class="knowledge-point">
+    <p>• <strong>定义：</strong>声音的<span class="highlight">强弱/大小</span></p>
+    <p>• <strong>决定因素：</strong>振幅（振动的幅度）+ 距离声源的远近</p>
+    <p>• <strong>振幅越大，响度越大</strong></p>
+    <p>• <strong>单位：</strong>分贝（<span class="highlight">dB</span>）</p>
+    <div class="note-box">
+        <div class="note-title">⚠️ 注意</div>
+        <p>用力拨动琴弦 → 振幅增大 → 响度变大（<strong>音调不变</strong>）</p>
+    </div>
+</div>
+
+<div class="subsection-title">(3) 音色</div>
+<div class="knowledge-point">
+    <p>• <strong>定义：</strong>声音的<span class="highlight">品质和特色</span></p>
+    <p>• <strong>决定因素：</strong>发声体的<span class="highlight">材料、结构</span></p>
+    <p>• <strong>作用：</strong>区分不同发声体（即使音调和响度相同，音色也不同）</p>
+    <p>• <strong>实例：</strong>闻其声知其人、不同乐器演奏同一音符</p>
+</div>
+
+<div class="note-box no-break">
+    <div class="note-title">⚠️ 易混辨析（高频考点！）</div>
+    <ul>
+        <li>"高声喧哗" → <strong>响度大</strong>；"女高音" → <strong>音调高</strong></li>
+        <li>用力敲鼓 → <strong>响度大</strong>（不是音调高）</li>
+        <li>调音量旋钮 → 改变<strong>响度</strong>；调吉他弦的松紧 → 改变<strong>音调</strong></li>
+    </ul>
+</div>
+
+<div class="section-title">3. 声的利用</div>
+
+<div class="subsection-title">(1) 声可以传递信息</div>
+<div class="knowledge-point">
+    <ul>
+        <li>回声定位：蝙蝠、声呐、倒车雷达</li>
+        <li>B超（超声波检查）</li>
+        <li>听诊器</li>
+        <li>地震、海啸前的次声波预警</li>
+        <li>声纹锁（利用音色识别身份）</li>
+    </ul>
+</div>
+
+<div class="subsection-title">(2) 声可以传递能量</div>
+<div class="knowledge-point">
+    <ul>
+        <li>超声波清洗眼镜、精密仪器</li>
+        <li>超声波碎石（击碎体内结石）</li>
+        <li>超声波除垢</li>
+        <li>超声波焊接</li>
+        <li>超声波加湿器</li>
+    </ul>
+</div>
+
+<div class="tip-box">
+    <div class="tip-title">💡 快速判断方法</div>
+    <p>听到声音后"知道"了某事 → 传递<strong>信息</strong>；<br>
+    听到声音后看到物体"动了"或"碎了" → 传递<strong>能量</strong>。</p>
+</div>
+
+<div class="section-title">4. 噪声的危害和控制</div>
+
+<div class="subsection-title">(1) 噪声的定义</div>
+<div class="knowledge-point">
+    <p>• <strong>物理学角度：</strong>发声体做<span class="highlight">无规则振动</span>时发出的声音</p>
+    <p>• <strong>环保角度：</strong>凡是妨碍人们正常休息、学习和工作的声音，以及对人们要听的声音产生干扰的声音</p>
+</div>
+
+<div class="subsection-title">(2) 噪声的等级</div>
+<div class="knowledge-point">
+    <p>• <strong>单位：</strong>分贝（<span class="highlight">dB</span>）</p>
+    <div class="unit-box">
+        <div class="content">
+            <div><strong>0 dB：</strong>人耳刚能听到的声音（<span style="color:#e53e3e;">不是没有声音！</span>）</div>
+            <div><strong>30～40 dB：</strong>较为理想的安静环境</div>
+            <div><strong>70 dB：</strong>会干扰谈话和影响工作</div>
+            <div><strong>90 dB：</strong>长期生活在其中，听力受损</div>
+            <div><strong>150 dB：</strong>鼓膜破裂出血，双耳完全失去听力</div>
+        </div>
+    </div>
+</div>
+
+<div class="subsection-title">(3) 噪声的控制（三个途径）</div>
+
+<table class="noise-table">
+    <thead>
+        <tr>
+            <th width="35%">控制途径</th>
+            <th width="65%">具体措施</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>在声源处减弱</strong><br><span style="font-size:12px; color:#666;">（最根本、最彻底）</span></td>
+            <td>禁止鸣笛、安装消声器、用手捂住发声部位、改造发声体</td>
+        </tr>
+        <tr>
+            <td><strong>在传播过程中减弱</strong></td>
+            <td>植树造林、设置隔音墙、关闭门窗、隔音房间模型、软包吸音材料</td>
+        </tr>
+        <tr>
+            <td><strong>在人耳处减弱</strong></td>
+            <td>戴耳塞、耳罩、防噪声头盔</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="section-title">5. 跨学科实践：制作隔音房间模型</div>
+
+<div class="knowledge-point">
+    <p>• <strong>核心思路：</strong>减弱从室外传入室内的噪声</p>
+    <p>• <strong>原理：</strong>利用<span class="highlight">在传播过程中减弱噪声</span>的思路</p>
+    <p>• <strong>常用材料：</strong>海绵、泡沫塑料、棉絮、毛毯等<span class="highlight">多孔、松软</span>的材料（能吸收声波能量）</p>
+    <p>• <strong>评价标准：</strong></p>
+    <ul>
+        <li>隔音效果（主要指标）</li>
+        <li>成本</li>
+        <li>美观</li>
+        <li>可行性</li>
+    </ul>
+    <p>• <strong>实验方法：</strong></p>
+    <ul>
+        <li><strong>控制变量法：</strong>保持声源、接收装置、距离不变，只改变隔音材料</li>
+        <li>比较不同材料的降噪效果</li>
+    </ul>
+</div>
+
+<div class="note-box no-break">
+    <div class="note-title">⚠️ 实验选材提醒</div>
+    <p>隔音房模型选材料时，应选<span style="color:#e53e3e;"><strong>多孔、松软、密度小</strong></span>的材料，<strong>不是越硬越好</strong>！硬而光滑的表面会反射声音，反而隔音效果差。</p>
+</div>
+
+<div class="section-title">6. 常见解题要点</div>
+
+<table class="error-table">
+    <thead>
+        <tr>
+            <th width="35%">易错点</th>
+            <th width="30%">错误做法</th>
+            <th width="35%">正确做法</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>混淆音调和响度</td>
+            <td class="wrong">看到"高"就认为是音调高</td>
+            <td class="correct">"高音"→音调；"大声"→响度；看决定因素是频率还是振幅</td>
+        </tr>
+        <tr>
+            <td>0 dB的理解</td>
+            <td class="wrong">认为0 dB是没有声音</td>
+            <td class="correct">0 dB是人耳听觉下限，不是无声</td>
+        </tr>
+        <tr>
+            <td>真空不能传声</td>
+            <td class="wrong">认为月球上可以大声呼救</td>
+            <td class="correct">月球上是真空，必须用电台/无线电交流</td>
+        </tr>
+        <tr>
+            <td>回声测距除以2</td>
+            <td class="wrong">直接用vt计算距离</td>
+            <td class="correct">声音走了一个来回，单程距离要除以2：s = vt/2</td>
+        </tr>
+        <tr>
+            <td>声速的影响因素</td>
+            <td class="wrong">认为声速与音调、响度、音色有关</td>
+            <td class="correct">声速只与介质种类和温度有关，与声音特性无关</td>
+        </tr>
+        <tr>
+            <td>超声波/次声波</td>
+            <td class="wrong">认为它们不是声音</td>
+            <td class="correct">它们也是声音，只是人耳听不到，遵循声音的一切规律</td>
+        </tr>
+        <tr>
+            <td>隔音房模型选材料</td>
+            <td class="wrong">选坚硬致密的石材、金属</td>
+            <td class="correct">选多孔、松软、密度小的材料，能吸收声波能量</td>
+        </tr>
+        <tr>
+            <td>振动停止发声停止</td>
+            <td class="wrong">认为振动停止声音立刻消失</td>
+            <td class="correct">已经传播出去的声音不会立即停止，还能继续传播</td>
+        </tr>
+    </tbody>
+</table>
+
+<!-- 练习题 -->
+<div class="exercise-section page-break">
+    <div class="exercise-title">二、50道练习题</div>
+    
+    <div class="subsection-title">【填空题】（1～30题）</div>
+    
+    <div class="question"><span class="question-number">第1题</span> 声音是由物体的______产生的，正在发声的物体叫做______。</div>
+    
+    <div class="question"><span class="question-number">第2题</span> 声音的传播需要______，______不能传声。声音在介质中以______的形式传播。</div>
+    
+    <div class="question"><span class="question-number">第3题</span> 声音在不同介质中的传播速度一般满足：v<sub>固</sub> ___ v<sub>液</sub> ___ v<sub>气</sub>（选填">""<"或"="）。15℃时空气中的声速为______m/s。</div>
+    
+    <div class="question"><span class="question-number">第4题</span> 完成下列单位换算：① 1 MHz = ______ Hz；② 5000 Hz = ______ kHz。</div>
+    
+    <div class="question"><span class="question-number">第5题</span> 人耳能听到的声音频率范围是______Hz到______Hz。频率高于______Hz的声波叫超声波，频率低于______Hz的声波叫次声波。</div>
+    
+    <div class="question"><span class="question-number">第6题</span> 声音的三个特性是______、______和______。其中由频率决定的是______，由振幅决定的是______，由材料和结构决定的是______。</div>
+    
+    <div class="question"><span class="question-number">第7题</span> 女高音的"高"指的是声音的______高，震耳欲聋的"震耳"指的是声音的______大，闻其声知其人是因为不同人的______不同。</div>
+    
+    <div class="question"><span class="question-number">第8题</span> 调节小提琴琴弦的松紧可以改变声音的______，调节二胡弦的长短可以改变声音的______，用力拉琴弓可以改变声音的______。</div>
+    
+    <div class="question"><span class="question-number">第9题</span> 蝙蝠靠______（选填"超声波"或"次声波"）发现昆虫，这种方法叫______。B超利用的是______（选填"超声波"或"次声波"）。</div>
+    
+    <div class="question"><span class="question-number">第10题</span> 声既可以传递______，也可以传递______。超声波清洗眼镜是利用声可以传递______，听诊器是利用声可以传递______。</div>
+    
+    <div class="question"><span class="question-number">第11题</span> 噪声的两种定义：从物理学角度看，噪声是发声体做______振动产生的；从环境保护角度看，凡是妨碍人们正常______、______和______的声音都属于噪声。</div>
+    
+    <div class="question"><span class="question-number">第12题</span> 噪声等级的单位是______，符号是______。______dB是人耳刚能听到的声音；______dB是较为理想的安静环境；超过______dB就会影响听力。</div>
+    
+    <div class="question"><span class="question-number">第13题</span> 控制噪声的三个途径：在______处减弱（如禁止鸣笛），在______中减弱（如植树造林），在______处减弱（如戴耳塞）。</div>
+    
+    <div class="question"><span class="question-number">第14题</span> 人耳区分开原声和回声的时间间隔至少为______s，对应距离障碍物的距离至少为______m（已知声速340 m/s）。</div>
+    
+    <div class="question"><span class="question-number">第15题</span> 回声测距的原理公式是s = ______，其中t是声音从发出到接收到回声所用的总时间。</div>
+    
+    <div class="question"><span class="question-number">第16题</span> 往保温瓶里灌开水时，随着水位升高，听到声音的音调逐渐变______（选填"高"或"低"），这利用了声可以传递______。</div>
+    
+    <div class="question"><span class="question-number">第17题</span> 医生用"B超"给病人检查身体，说明声音可以传递______；用超声波除去人体内的结石，说明声音可以传递______。</div>
+    
+    <div class="question"><span class="question-number">第18题</span> 某种昆虫的翅膀在2 s内振动了700次，则它的振动频率为______Hz，人耳______（选填"能"或"不能"）听到这种声音。</div>
+    
+    <div class="question"><span class="question-number">第19题</span> 甲、乙两个发声体，甲的振动频率是乙的2倍，甲的振幅是乙的1/2，则甲的音调比乙的______（选填"高"或"低"），甲的响度比乙的______（选填"大"或"小"）。</div>
+    
+    <div class="question"><span class="question-number">第20题</span> 声音在海水中的传播速度约为1500 m/s，从海面发出超声波经4 s后接收到回波，此处海深______m。</div>
+    
+    <div class="question"><span class="question-number">第21题</span> 某同学在长铁管的一端敲击一下，在另一端听到两次响声，第一次是通过______传来的，第二次是通过______传来的。</div>
+    
+    <div class="question"><span class="question-number">第22题</span> 地震、火山喷发时会伴随产生______（选填"超声波"或"次声波"），利用这种波可以提前预警。</div>
+    
+    <div class="question"><span class="question-number">第23题</span> 要使正在发声的锣立刻停止发声，应该______，这是因为______。</div>
+    
+    <div class="question"><span class="question-number">第24题</span> 在隔音房间模型的制作中，应选用______（选填"坚硬致密"或"多孔松软"）的材料，理由是______。</div>
+    
+    <div class="question"><span class="question-number">第25题</span> 男低音歌手放声歌唱，女高音为他轻声伴唱，则______的音调高，______的响度大。</div>
+    
+    <div class="question"><span class="question-number">第26题</span> 声音在真空中传播速度为______m/s。登月宇航员在月球表面不能直接交谈的原因是______。</div>
+    
+    <div class="question"><span class="question-number">第27题</span> 超声波加湿器是通过超声波振动将水打碎成雾滴，这说明声音可以传递______。</div>
+    
+    <div class="question"><span class="question-number">第28题</span> 某种苍蝇飞行时翅膀的振动频率为147～200 Hz，则它翅膀每分钟振动的次数最少为______次。</div>
+    
+    <div class="question"><span class="question-number">第29题</span> 成语"掩耳盗铃"是在______（选填"声源处""传播过程中"或"人耳处"）减弱噪声，这种做法______（选填"有效"或"无效"）防止别人听到铃声。</div>
+    
+    <div class="question"><span class="question-number">第30题</span> 声音在钢铁中的传播速度约为5200 m/s，比在空气中快得多，因此铁路工人可以通过耳朵贴在铁轨上提前判断远处是否有火车驶来，这是利用了声可以传递______。</div>
+    
+    <div class="subsection-title page-break">【计算题】（31～50题，要求写出计算过程）</div>
+    
+    <div class="question"><span class="question-number">第31题</span> 某同学对着一座高山大喊一声，经过2 s后听到回声。已知当时气温为15℃，求这位同学距离高山有多远？</div>
+    
+    <div class="question"><span class="question-number">第32题</span> 一艘科考船向海底发射超声波探测鱼群，经过0.8 s后接收到回波信号。已知超声波在海水中的传播速度为1500 m/s，求此处海水的深度。</div>
+    
+    <div class="question"><span class="question-number">第33题</span> 某同学站在两平行峭壁间的山谷中鸣枪，经过0.4 s听到第一次回声，经过1.2 s听到第二次回声。已知声速为340 m/s，求：<br>
+    （1）该同学距离较近的峭壁有多远？<br>
+    （2）该同学距离较远的峭壁有多远？<br>
+    （3）两峭壁间的距离是多少？</div>
+    
+    <div class="question"><span class="question-number">第34题</span> 一辆汽车以20 m/s的速度匀速驶向一座高山，司机按了一下喇叭，经过4 s后听到回声。已知声速为340 m/s，求：<br>
+    （1）声音4 s内传播的路程；<br>
+    （2）汽车4 s内行驶的路程；<br>
+    （3）按喇叭时汽车距离高山有多远？</div>
+    
+    <div class="question"><span class="question-number">第35题</span> 一辆汽车以15 m/s的速度匀速远离一座高山，司机按了一下喇叭，经过3 s后听到回声。已知声速为340 m/s，求：<br>
+    （1）声音3 s内传播的路程；<br>
+    （2）汽车3 s内行驶的路程；<br>
+    （3）按喇叭时汽车距离高山有多远？</div>
+    
+    <div class="question"><span class="question-number">第36题</span> 某同学在一根足够长且装满水的铁管一端敲击一下，另一端的同学听到三次响声，第一次和第二次的时间间隔为0.1 s，第二次和第三次的时间间隔也为0.1 s。已知声音在铁管中的传播速度为5200 m/s，在水中为1500 m/s，空气中为340 m/s，求铁管的长度。</div>
+    
+    <div class="question"><span class="question-number">第37题</span> 某同学用停表测得声音从空气中传播到墙壁再反射回来共用了0.2 s，已知声速为340 m/s，求他距离墙壁多远？若他向墙壁走近了17 m，再次测量回声时间，回声时间变为多少？</div>
+    
+    <div class="question"><span class="question-number">第38题</span> 一架超音速飞机以680 m/s的速度水平飞行，当它飞过地面上某一观察者的正上方时，观察者多久后才能听到飞机的声音？（已知飞机高度为2040 m，声速为340 m/s）</div>
+    
+    <div class="question"><span class="question-number">第39题</span> 某同学对着一个竖直的峭壁大喊一声，经过1.2 s听到回声。已知当时气温为15℃，求：<br>
+    （1）该同学距离峭壁多远？<br>
+    （2）若他向峭壁走近了68 m后再喊一声，听到回声的时间变为多少？</div>
+    
+    <div class="question"><span class="question-number">第40题</span> 一辆救护车以30 m/s的速度匀速驶向医院，途中鸣笛，司机在鸣笛后经2.5 s听到前方路口的回声。已知声速为340 m/s，求：<br>
+    （1）鸣笛时救护车距离路口多远？<br>
+    （2）司机听到回声时，救护车距离路口还有多远？</div>
+    
+    <div class="question"><span class="question-number">第41题</span> 某次地震中，震中距离某城市约140 km。已知地震产生的次声波传播速度约为300 m/s，纵波（P波）在地壳中传播速度约为6 km/s，横波（S波）在地壳中传播速度约为3.5 km/s。问：<br>
+    （1）次声波大约多久能传到该城市？<br>
+    （2）纵波和横波分别多久能传到该城市？<br>
+    （3）若地震预警系统利用纵波和横波的时间差发出警报，该城市有多少秒的预警时间？</div>
+    
+    <div class="question"><span class="question-number">第42题</span> 某同学在百米赛跑中，站在终点的计时员如果在听到发令枪声才开始计时，记录的成绩会比实际成绩少多少秒？（已知声速为340 m/s）</div>
+    
+    <div class="question"><span class="question-number">第43题</span> 声音在某种合金中的传播速度为5000 m/s。用锤子敲击合金棒的一端，另一端的人听到两次敲击声，时间间隔为1.5 s。已知声音在空气中速度为340 m/s，求合金棒的长度。</div>
+    
+    <div class="question"><span class="question-number">第44题</span> 某渔船利用声呐探测鱼群，向海底发射超声波后0.6 s接收到回波。若该处海水深度为1050 m，求超声波在海水中的传播速度。</div>
+    
+    <div class="question"><span class="question-number">第45题</span> 一列火车以20 m/s的速度匀速驶向一座桥，司机鸣笛后经过3 s听到桥的回声。已知声速为340 m/s，求：<br>
+    （1）鸣笛时火车距离桥头多远？<br>
+    （2）司机听到回声时，火车距离桥头多远？</div>
+    
+    <div class="question"><span class="question-number">第46题</span> 某同学站在两座山之间，他喊了一声，听到第一个回声用时2 s，第二个回声比第一个晚了3 s。已知声速为340 m/s，求两座山之间的距离。</div>
+    
+    <div class="question"><span class="question-number">第47题</span> 声音在空气中的传播速度与温度有关，关系式近似为 v = 331 + 0.6t（其中t为摄氏温度，v单位为m/s）。求：<br>
+    （1）25℃时空气中的声速；<br>
+    （2）若某同学在此温度下对着峭壁喊话，0.8 s后听到回声，求他距离峭壁多远。</div>
+    
+    <div class="question"><span class="question-number">第48题</span> 某同学做了一个实验：在长为680 m的装满水的直铁管一端敲击，另一端的人听到三次响声的时间间隔均为0.5 s。已知声音在空气中的速度为340 m/s，求声音在水中的传播速度和在铁管中的传播速度各是多少？</div>
+    
+    <div class="question"><span class="question-number">第49题</span> 一辆汽车以72 km/h的速度匀速驶向一座高山，司机按喇叭后经过3 s听到回声。求：<br>
+    （1）按喇叭时汽车距离高山多远？<br>
+    （2）司机听到回声时，汽车距离高山还有多远？</div>
+    
+    <div class="question"><span class="question-number">第50题</span> 某同学想测量声音在钢管中的传播速度。他将耳朵贴在长为102 m的钢管一端，另一端用锤子敲击，听到两次响声，时间间隔为0.28 s。已知当时气温下声音在空气中的速度为340 m/s，求声音在钢管中的传播速度。</div>
+</div>
+
+<!-- 参考答案 -->
+<div class="answer-section page-break">
+    <div class="answer-title">三、参考答案</div>
+    
+    <div class="subsection-title">填空题答案</div>
+    
+    <table class="answer-table">
+        <thead>
+            <tr>
+                <th width="12%">题号</th>
+                <th>答案</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>1</td><td>振动；声源</td></tr>
+            <tr><td>2</td><td>介质；真空；声波</td></tr>
+            <tr><td>3</td><td>>；>；340</td></tr>
+            <tr><td>4</td><td>10⁶；5</td></tr>
+            <tr><td>5</td><td>20；20000；20000；20</td></tr>
+            <tr><td>6</td><td>音调；响度；音色；音调；响度；音色</td></tr>
+            <tr><td>7</td><td>音调；响度；音色</td></tr>
+            <tr><td>8</td><td>音调；音调；响度</td></tr>
+            <tr><td>9</td><td>超声波；回声定位；超声波</td></tr>
+            <tr><td>10</td><td>信息；能量；能量；信息</td></tr>
+            <tr><td>11</td><td>无规则（杂乱无章）；休息；学习；工作</td></tr>
+            <tr><td>12</td><td>分贝；dB；0；30～40；90</td></tr>
+            <tr><td>13</td><td>声源；传播过程；人耳</td></tr>
+            <tr><td>14</td><td>0.1；17</td></tr>
+            <tr><td>15</td><td>vt/2</td></tr>
+            <tr><td>16</td><td>高；信息</td></tr>
+            <tr><td>17</td><td>信息；能量</td></tr>
+            <tr><td>18</td><td>350；能</td></tr>
+            <tr><td>19</td><td>高；小</td></tr>
+            <tr><td>20</td><td>3000</td></tr>
+            <tr><td>21</td><td>铁管（固体）；空气（气体）</td></tr>
+            <tr><td>22</td><td>次声波</td></tr>
+            <tr><td>23</td><td>用手按住锣面（使其停止振动）；振动停止，发声也停止</td></tr>
+            <tr><td>24</td><td>多孔松软；多孔材料能吸收声波能量，减弱声音的传播</td></tr>
+            <tr><td>25</td><td>女高音；男低音</td></tr>
+            <tr><td>26</td><td>0；月球上是真空，真空不能传声</td></tr>
+            <tr><td>27</td><td>能量</td></tr>
+            <tr><td>28</td><td>8820</td></tr>
+            <tr><td>29</td><td>人耳处；无效</td></tr>
+            <tr><td>30</td><td>信息</td></tr>
+        </tbody>
+    </table>
+    
+    <div class="subsection-title page-break">计算题答案（含简要过程）</div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第31题</div>
+        <div class="process">t = 2 s ÷ 2 = 1 s（单程）
+s = vt = 340 × 1 = 340 m
+答：这位同学距离高山 340 m。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第32题</div>
+        <div class="process">t = 0.8 s ÷ 2 = 0.4 s
+s = 1500 × 0.4 = 600 m
+答：此处海水深度为 600 m。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第33题</div>
+        <div class="process">（1）较近峭壁：s₁ = 340 × 0.4 ÷ 2 = 68 m
+（2）较远峭壁：s₂ = 340 × 1.2 ÷ 2 = 204 m
+（3）两峭壁间距：s总 = 68 + 204 = 272 m
+答：该同学距较近峭壁68 m，距较远峭壁204 m，两峭壁相距272 m。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第34题</div>
+        <div class="process">（1）s声 = 340 × 4 = 1360 m
+（2）s车 = 20 × 4 = 80 m
+（3）设按喇叭时距山为s，则 2s = s声 + s车 = 1360 + 80 = 1440
+s = 720 m
+答：按喇叭时汽车距离高山720 m。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第35题</div>
+        <div class="process">（1）s声 = 340 × 3 = 1020 m
+（2）s车 = 15 × 3 = 45 m
+（3）设按喇叭时距山为s，则 2s = s声 - s车 = 1020 - 45 = 975
+s = 487.5 m
+答：按喇叭时汽车距离高山487.5 m。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第36题</div>
+        <div class="process">设铁管长为L
+t铁 = L/5200，t水 = L/1500，t空 = L/340
+由 t水 - t铁 = 0.1 得：
+L(1/1500 - 1/5200) = 0.1
+L × 0.000474 ≈ 0.1
+L ≈ 211 m
+答：铁管长度约为 211 m。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第37题</div>
+        <div class="process">初始距离：s = 340 × 0.2 ÷ 2 = 34 m
+走近17 m后，距离 = 34 - 17 = 17 m
+t' = 2 × 17 ÷ 340 = 0.1 s
+答：他距离墙壁34 m；走近后回声时间为0.1 s。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第38题</div>
+        <div class="process">声音从高空传到地面的时间：
+t = 2040 ÷ 340 = 6 s
+答：观察者6 s后才能听到飞机的声音。
+（飞机以2倍音速飞行，声音传到地面时飞机早已飞过观察者正上方）</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第39题</div>
+        <div class="process">（1）s = 340 × 1.2 ÷ 2 = 204 m
+（2）走近68 m后，距离 = 204 - 68 = 136 m
+t' = 2 × 136 ÷ 340 = 0.8 s
+答：该同学距离峭壁204 m；走近后听到回声的时间为0.8 s。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第40题</div>
+        <div class="process">（1）2s = 340×2.5 + 30×2.5 = 850 + 75 = 925
+s = 462.5 m
+（2）剩余距离 = 462.5 - 30×2.5 = 462.5 - 75 = 387.5 m
+答：鸣笛时救护车距离路口462.5 m，听到回声时距离路口387.5 m。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第41题</div>
+        <div class="process">（1）t次 = 140000 ÷ 300 ≈ 467 s
+（2）t纵 = 140 ÷ 6 ≈ 23.3 s；t横 = 140 ÷ 3.5 = 40 s
+（3）Δt = 40 - 23.3 = 16.7 s
+答：次声波约467 s传到；纵波约23.3 s传到，横波40 s传到；预警时间约16.7 s。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第42题</div>
+        <div class="process">t = 100 ÷ 340 ≈ 0.29 s
+答：记录的成绩比实际成绩少约0.29 s。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第43题</div>
+        <div class="process">设合金棒长为L
+t空 - t合 = L/340 - L/5000 = 1.5
+L(1/340 - 1/5000) = 1.5
+L × 0.00276 ≈ 1.5
+L ≈ 543.5 m
+答：合金棒的长度约为544 m。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第44题</div>
+        <div class="process">v = 2s/t = 2 × 1050 ÷ 0.6 = 3500 m/s
+答：超声波在海水中的传播速度为3500 m/s。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第45题</div>
+        <div class="process">（1）2s = 340×3 + 20×3 = 1020 + 60 = 1080
+s = 540 m
+（2）剩余距离 = 540 - 20×3 = 480 m
+答：鸣笛时火车距离桥头540 m，司机听到回声时距离桥头480 m。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第46题</div>
+        <div class="process">第一座山距离：s₁ = 340×2÷2 = 340 m
+第二座山距离：s₂ = 340×(2+3)÷2 = 850 m
+两座山距离：s = 340 + 850 = 1190 m
+答：两座山之间的距离为1190 m。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第47题</div>
+        <div class="process">（1）v = 331 + 0.6×25 = 346 m/s
+（2）s = 346 × 0.8 ÷ 2 = 138.4 m
+答：25℃时声速为346 m/s；该同学距离峭壁138.4 m。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第48题</div>
+        <div class="process">t空 = 680 ÷ 340 = 2 s
+t水 = 2 - 0.5 = 1.5 s，v水 = 680 ÷ 1.5 ≈ 453.3 m/s
+t铁 = 1.5 - 0.5 = 1 s，v铁 = 680 ÷ 1 = 680 m/s
+答：声音在水中的传播速度约为453 m/s，在铁管中约为680 m/s。
+（注：本题为假设情境，实际铁中声速约5200 m/s，按题目条件计算即可）</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第49题</div>
+        <div class="process">v车 = 72 km/h = 20 m/s
+（1）2s = 340×3 + 20×3 = 1020 + 60 = 1080
+s = 540 m
+（2）剩余距离 = 540 - 20×3 = 480 m
+答：按喇叭时汽车距离高山540 m，司机听到回声时距离高山480 m。</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第50题</div>
+        <div class="process">t空 = 102 ÷ 340 = 0.3 s
+t钢 = 0.3 - 0.28 = 0.02 s
+v钢 = 102 ÷ 0.02 = 5100 m/s
+答：声音在钢管中的传播速度为5100 m/s。</div>
+    </div>
+    
+    <div style="text-align: center; margin-top: 40px; padding: 20px; color: #999; font-size: 13px; border-top: 1px solid #eee;">
+        —— 完 ——
+    </div>
+</div>
+
+</body>
+</html>

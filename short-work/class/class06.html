@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>7月22日课程总结</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #24324a; background: linear-gradient(135deg,#eef4ff 0%,#f8f5ff 55%,#edf9f5 100%); font-family: "Microsoft YaHei","PingFang SC",sans-serif; line-height: 1.72; }
+    .page { width: 960px; margin: 36px auto; padding: 52px 58px; background: rgba(255,255,255,.96); border: 1px solid #e3eaf5; border-radius: 24px; box-shadow: 0 18px 55px rgba(54,75,125,.14); }
+    header { padding-bottom: 26px; border-bottom: 2px solid #edf1f8; }
+    .tag { display: inline-block; padding: 5px 13px; color: #4d66c4; background: #eef1ff; border-radius: 999px; font-size: 14px; font-weight: 700; }
+    h1 { margin: 13px 0 5px; color: #1d2d50; font-size: 34px; letter-spacing: 1px; }
+    .subtitle { margin: 0; color: #75829a; font-size: 16px; }
+    .summary { margin: 28px 0; padding: 20px 24px; color: #344461; background: linear-gradient(110deg,#f3f6ff,#f2fbf8); border-left: 5px solid #667eea; border-radius: 12px; font-size: 17px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .card { padding: 23px 25px; background: #fff; border: 1px solid #e7ecf4; border-radius: 17px; box-shadow: 0 7px 20px rgba(65,83,125,.07); }
+    .card.full { grid-column: 1 / -1; }
+    h2 { margin: 0 0 13px; color: #334a88; font-size: 21px; }
+    h3 { margin: 14px 0 6px; color: #40547a; font-size: 17px; }
+    ul,ol { margin: 0; padding-left: 22px; }
+    li { margin: 5px 0; }
+    code { padding: 2px 6px; color: #4b58a8; background: #f0f2ff; border-radius: 5px; font-family: Consolas,monospace; }
+    .flow { padding: 15px 18px; text-align: center; color: #315b55; background: #effaf7; border: 1px dashed #9ed4c8; border-radius: 10px; font-weight: 700; }
+    .results { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; margin-top: 10px; }
+    .result { padding: 14px; text-align: center; background: #f8f9fd; border: 1px solid #e7ebf4; border-radius: 11px; }
+    .result strong { display: block; color: #4054a5; font-size: 17px; }
+    .warn { background: #fff9ef; border-color: #f2d8a8; }
+    .warn h2 { color: #a36b22; }
+    footer { margin-top: 25px; text-align: center; color: #9aa4b6; font-size: 13px; }
+    @media (max-width: 980px) { .page { width: calc(100% - 24px); margin: 12px; padding: 30px 25px; } .grid,.results { grid-template-columns: 1fr; } .card.full { grid-column: auto; } }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <span class="tag">JAVA + VUE 实训</span>
+      <h1>7 月 22 日课程总结</h1>
+      <p class="subtitle">新增用户 · 表单校验 · 前后端数据保存</p>
+    </header>
+
+    <section class="summary">
+      今天完成了“新增用户”的完整主流程：前端打开新增弹窗并收集表单数据，通过 Axios 发送给后端；后端依次经过 Controller、Service、Mapper 和 INSERT SQL，将用户成功保存到数据库。
+    </section>
+
+    <div class="grid">
+      <section class="card full">
+        <h2>新增用户完整流程</h2>
+        <div class="flow">打开新增弹窗 → 填写并校验表单 → Axios POST → Controller 接收 → Service 处理 → Mapper 新增 → INSERT SQL → 返回保存结果</div>
+      </section>
+
+      <section class="card">
+        <h2>前端新增页面</h2>
+        <ul>
+          <li>点击“新建用户”打开新增弹窗。</li>
+          <li>使用表单对象动态接收用户输入的数据。</li>
+          <li>表单包含用户名、手机号、邮箱、年龄、职位、领导、性别和状态等字段。</li>
+          <li>手机号、邮箱等字段加入格式校验。</li>
+          <li>校验通过后，通过 Axios 的 POST 请求提交到后端。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>UserSaveDTO</h2>
+        <ul>
+          <li>新增页面传来的数据由 DTO 对象统一接收。</li>
+          <li>DTO 只保存当前新增功能所需的字段。</li>
+          <li>用户名、手机号、邮箱等字段加入后端校验注解。</li>
+          <li>额外保留 ID 字段，后续编辑用户时可以继续复用该 DTO。</li>
+          <li>新增和修改都属于“保存数据”的业务场景，可共享部分对象设计。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Controller 控制器层</h2>
+        <ul>
+          <li>新增用户使用 POST 请求，因此配置对应的 POST 映射。</li>
+          <li>使用 <code>@RequestBody</code> 接收前端提交的 JSON。</li>
+          <li>使用校验注解触发 DTO 中的格式验证。</li>
+          <li>先通过控制台打印测试，确认后端能够收到完整表单数据。</li>
+          <li>测试成功后调用 Service 保存用户。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Service 业务层</h2>
+        <ul>
+          <li>新增方法通常不需要返回具体用户数据。</li>
+          <li>也可返回受影响行数，但项目已有统一状态响应，因此没有必要。</li>
+          <li>将 DTO 数据转换为 User 实体对象。</li>
+          <li>可使用属性复制工具一次性复制同名字段，减少逐个 Getter/Setter。</li>
+          <li>调用 Mapper 的新增方法完成持久化。</li>
+        </ul>
+      </section>
+
+      <section class="card full">
+        <h2>后端补充的默认数据</h2>
+        <div class="results">
+          <div class="result"><strong>初始密码</strong>由系统统一设置<br>用户不能自定</div>
+          <div class="result"><strong>创建时间</strong>使用新增时的<br>当前时间</div>
+          <div class="result"><strong>页面字段</strong>其余信息来自<br>新增表单</div>
+        </div>
+        <ul style="margin-top:12px">
+          <li>初始密码和创建时间不由页面传入，而是在业务层中自动补齐。</li>
+          <li>用户以后可通过修改密码功能更换初始密码。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Mapper 与 INSERT SQL</h2>
+        <ul>
+          <li>在 <code>UserMapper</code> 中定义新增用户接口。</li>
+          <li>Mapper 参数为转换完成的 User 实体对象。</li>
+          <li>在 Mapper XML 中新增独立的 <code>insert</code> 语句。</li>
+          <li>新增操作不需要查询结果映射类型。</li>
+          <li>字段与参数必须一一对应，避免遗漏或顺序错误。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>分步测试原则</h2>
+        <ul>
+          <li>先测试前端能否正确提交数据。</li>
+          <li>再测试 Controller 能否收到 DTO。</li>
+          <li>随后补充 Service、Mapper 和 SQL。</li>
+          <li>不确定 SQL 时，可先在测试类中单独验证持久层。</li>
+          <li>上一阶段测试未通过时，不应跳到最终页面继续测试。</li>
+        </ul>
+      </section>
+
+      <section class="card full">
+        <h2>最终测试结果</h2>
+        <ul>
+          <li>新增“张三”和“李四”时，页面均提示“保存成功”。</li>
+          <li>手动关闭弹窗并刷新页面后，新用户成功出现在列表中。</li>
+          <li>新数据按照创建时间倒序排列，因此显示在列表最前面。</li>
+          <li>输入格式不正确时会提示“参数校验失败”。</li>
+          <li>说明表单校验、后端接收、业务处理和数据库新增链路均已打通。</li>
+        </ul>
+      </section>
+
+      <section class="card full warn">
+        <h2>尚待优化</h2>
+        <ul>
+          <li>保存成功后，新增弹窗目前不会自动关闭，需要手动关闭。</li>
+          <li>新增成功后，用户列表目前不会自动重新加载，需要手动刷新页面。</li>
+          <li>以上两个交互问题留到下一次课程继续处理。</li>
+          <li>完成课堂功能后，可继续完善第一次平时作业和学校实践项目。</li>
+        </ul>
+      </section>
+    </div>
+
+    <footer>课程日期：2026 年 7 月 22 日</footer>
+  </main>
+</body>
+</html>

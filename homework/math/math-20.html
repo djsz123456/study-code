@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>高中数学 必修二 · 第十章 概率 知识点整理</title>
+    <!-- KaTeX CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+    <style>
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", serif;
+            line-height: 1.8;
+            color: #222;
+            background: #fff;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 60px;
+        }
+        h1 {
+            text-align: center;
+            font-size: 28px;
+            border-bottom: 3px solid #4a90d9;
+            padding-bottom: 15px;
+            margin-bottom: 40px;
+        }
+        h2 {
+            font-size: 22px;
+            color: #4a90d9;
+            border-left: 5px solid #4a90d9;
+            padding-left: 12px;
+            margin-top: 45px;
+            margin-bottom: 20px;
+        }
+        h3 {
+            font-size: 18px;
+            color: #333;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+        .section-num {
+            color: #4a90d9;
+            font-weight: bold;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 15px;
+        }
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px 14px;
+            text-align: left;
+        }
+        th {
+            background-color: #f5f7fa;
+            font-weight: 600;
+        }
+        tr:nth-child(even) {
+            background-color: #fafbfc;
+        }
+        .box {
+            background: #f8fafd;
+            border-left: 4px solid #4a90d9;
+            padding: 15px 20px;
+            margin: 20px 0;
+        }
+        .warning {
+            background: #fff8e6;
+            border-left: 4px solid #e6a700;
+            padding: 15px 20px;
+            margin: 20px 0;
+        }
+        .warning strong {
+            color: #b88600;
+        }
+        ul, ol {
+            padding-left: 24px;
+        }
+        li {
+            margin: 6px 0;
+        }
+        .formula {
+            text-align: center;
+            padding: 12px 0;
+        }
+        .katex-display {
+            margin: 0.8em 0 !important;
+        }
+        .framework {
+            background: #f0f4f8;
+            border-radius: 8px;
+            padding: 25px;
+            margin: 30px 0;
+            font-family: "Consolas", "Microsoft YaHei", monospace;
+            white-space: pre-line;
+            line-height: 2;
+        }
+        @media print {
+            body {
+                padding: 0;
+                font-size: 13pt;
+            }
+            h1 {
+                page-break-after: avoid;
+            }
+            h2, h3 {
+                page-break-after: avoid;
+            }
+            .box, .warning, .framework {
+                break-inside: avoid;
+            }
+            table {
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<h1>高中数学 · 必修二 第十章 概率 知识点整理</h1>
+
+<!-- ===== 10.1 ===== -->
+<h2><span class="section-num">10.1</span> 随机事件与概率</h2>
+
+<h3>1. 随机现象与随机事件</h3>
+<ul>
+    <li><strong>必然现象：</strong>在一定条件下必然发生（如水加热到 100℃ 沸腾）</li>
+    <li><strong>随机现象：</strong>结果不止一个，事先不能确定哪一个发生</li>
+    <li><strong>随机事件：</strong>在随机试验中，可能发生也可能不发生的事件</li>
+    <li><strong>样本点：</strong>随机试验的每一个可能结果（基本结果），记作 \(\omega\)</li>
+    <li><strong>样本空间：</strong>所有样本点的集合，记作 \(\Omega\)</li>
+    <li><strong>有限样本空间：</strong>样本点个数有限的样本空间</li>
+</ul>
+
+<table>
+    <tr><th>概念</th><th>符号</th><th>含义</th></tr>
+    <tr><td>样本点</td><td>\(\omega\)</td><td>一个基本结果</td></tr>
+    <tr><td>样本空间</td><td>\(\Omega\)</td><td>全体样本点</td></tr>
+    <tr><td>随机事件</td><td>\(A,B,C,\dots\)</td><td>\(\Omega\) 的子集</td></tr>
+    <tr><td>必然事件</td><td>\(\Omega\)</td><td>一定发生</td></tr>
+    <tr><td>不可能事件</td><td>\(\varnothing\)</td><td>一定不发生</td></tr>
+</table>
+
+<h3>2. 事件的关系与运算</h3>
+
+<p><strong>（1）包含关系</strong></p>
+<div class="formula">
+\[
+A \subseteq B
+\]
+</div>
+<p>含义：若 \(A\) 发生，则 \(B\) 一定发生。</p>
+
+<p><strong>（2）相等</strong></p>
+<div class="formula">
+\[
+A = B \iff A\subseteq B \text{ 且 } B\subseteq A
+\]
+</div>
+
+<p><strong>（3）并（和）事件</strong></p>
+<div class="formula">
+\[
+A\cup B
+\]
+</div>
+<p>含义：\(A\) 发生或 \(B\) 发生（含同时发生）。</p>
+
+<p><strong>（4）交（积）事件</strong></p>
+<div class="formula">
+\[
+A\cap B \quad (\text{也写作 } AB)
+\]
+</div>
+<p>含义：\(A\) 与 \(B\) 同时发生。</p>
+
+<p><strong>（5）互斥事件（互不相容）</strong></p>
+<div class="formula">
+\[
+A\cap B = \varnothing
+\]
+</div>
+<p>含义：两事件不能同时发生。</p>
+
+<p><strong>（6）对立事件</strong></p>
+<div class="formula">
+\[
+\overline{A} = \Omega \setminus A
+\]
+</div>
+<p>含义：\(A\) 不发生。满足：</p>
+<div class="formula">
+\[
+A\cap \overline{A}=\varnothing,\quad A\cup\overline{A}=\Omega
+\]
+</div>
+
+<div class="warning">
+    <p><strong>⚠️ 重要辨析：</strong></p>
+    <ul>
+        <li><strong>对立 ⇒ 互斥</strong>，但 <strong>互斥 ⇏ 对立</strong></li>
+        <li>对立要求 \(A\cup\overline{A}=\Omega\)，互斥只要求 \(A\cap B=\varnothing\)</li>
+    </ul>
+</div>
+
+<h3>3. 概率的定义与性质</h3>
+
+<p><strong>（1）概率的统计定义（直观）</strong></p>
+<p>在相同条件下重复试验，事件 \(A\) 发生的频率稳定在某个常数附近，这个常数叫概率 \(P(A)\)。</p>
+
+<p><strong>（2）概率的公理化性质</strong></p>
+<ul>
+    <li><strong>非负性：</strong>\(P(A)\ge 0\)</li>
+    <li><strong>规范性：</strong>\(P(\Omega)=1\)</li>
+    <li><strong>可加性：</strong>若 \(A\cap B=\varnothing\)，则
+    \[
+    P(A\cup B)=P(A)+P(B)
+    \]</li>
+</ul>
+
+<p><strong>（3）常用推论公式</strong></p>
+<div class="box">
+    <p><strong>对立事件：</strong></p>
+    <div class="formula">
+        \[
+        P(\overline{A})=1-P(A)
+        \]
+    </div>
+    <p><strong>一般并事件：</strong></p>
+    <div class="formula">
+        \[
+        P(A\cup B)=P(A)+P(B)-P(A\cap B)
+        \]
+    </div>
+    <p><strong>包含关系下的单调性：</strong>若 \(A\subseteq B\)，则 \(P(A)\le P(B)\)</p>
+</div>
+
+<h3>4. 古典概型（核心）</h3>
+
+<p><strong>两个必备条件：</strong></p>
+<ol>
+    <li><strong>有限性：</strong>样本空间只有有限个样本点</li>
+    <li><strong>等可能性：</strong>每个基本事件发生的概率相等</li>
+</ol>
+
+<p><strong>概率公式：</strong></p>
+<div class="formula">
+\[
+P(A)=\frac{\text{事件 }A\text{ 包含的样本点数}}{\text{样本空间的总样本点数}}=\frac{m}{n}
+\]
+</div>
+
+<p><strong>解题四步法：</strong></p>
+<ol>
+    <li>明确随机试验</li>
+    <li>写出样本空间 \(\Omega\)，数出总样本点数 \(n\)</li>
+    <li>写出事件 \(A\)，数出包含的样本点数 \(m\)</li>
+    <li>代入公式 \(P(A)=\dfrac{m}{n}\)</li>
+</ol>
+
+<p><strong>典型模型：</strong>掷骰子、抽牌、摸球、排队、密码、选人</p>
+
+<div class="warning">
+    <p><strong>⚠️ 易错提醒：</strong>使用古典概型前必须先验证"等可能性"！非等可能的情况不能用 \(P(A)=m/n\)。</p>
+</div>
+
+<!-- ===== 10.2 ===== -->
+<h2><span class="section-num">10.2</span> 事件的相互独立性</h2>
+
+<h3>1. 定义</h3>
+<p>若事件 \(A\) 与 \(B\) 满足：</p>
+<div class="formula">
+\[
+P(A\cap B)=P(A)P(B)
+\]
+</div>
+<p>则称 \(A\) 与 \(B\) <strong>相互独立</strong>（简称独立）。</p>
+
+<p><strong>直观理解：</strong>\(A\) 是否发生，<strong>不影响</strong> \(B\) 发生的概率：</p>
+<div class="formula">
+\[
+P(B|A)=P(B)
+\]
+</div>
+
+<h3>2. 独立性的判定</h3>
+<ul>
+    <li>已知公式成立 → 独立</li>
+    <li>实际问题中：有放回抽取、不同装置、互不干扰的试验 → 通常设独立</li>
+    <li><strong>互斥 ≠ 独立</strong>
+        <ul>
+            <li>互斥：\(AB=\varnothing\)，即不能同时发生</li>
+            <li>独立：\(P(AB)=P(A)P(B)\)，即互不影响</li>
+        </ul>
+    </li>
+</ul>
+
+<div class="box">
+    <p><strong>重要结论：</strong>若 \(0<P(A)<1\) 且 \(0<P(B)<1\)，则</p>
+    <p style="text-align:center;"><strong>互斥 ⇒ 不独立</strong></p>
+    <p>（因为若互斥，则 \(P(AB)=0\)，但 \(P(A)P(B)>0\)，不满足独立定义）</p>
+</div>
+
+<h3>3. 多个事件的独立性</h3>
+<p>\(A,B,C\) <strong>两两独立</strong> 不一定意味着 <strong>相互独立</strong>。</p>
+<p>三者相互独立需要满足：</p>
+<div class="formula">
+\[
+\begin{aligned}
+&P(AB)=P(A)P(B)\\
+&P(AC)=P(A)P(C)\\
+&P(BC)=P(B)P(C)\\
+&P(ABC)=P(A)P(B)P(C)
+\end{aligned}
+\]
+</div>
+
+<h3>4. 独立事件的概率计算</h3>
+<div class="box">
+    <p><strong>交事件：</strong></p>
+    <div class="formula">
+        \[
+        P(A\cap B)=P(A)P(B)
+        \]
+    </div>
+    <p><strong>并事件（常用技巧）：</strong></p>
+    <div class="formula">
+        \[
+        P(A\cup B)=1-P(\overline{A})P(\overline{B})
+        \]
+    </div>
+    <p><strong>推导来源：</strong>\(\overline{A\cup B}=\overline{A}\cap\overline{B}\)，再由独立性得到。</p>
+</div>
+
+<!-- ===== 10.3 ===== -->
+<h2><span class="section-num">10.3</span> 频率与概率</h2>
+
+<h3>1. 频率</h3>
+<p>在 \(n\) 次重复试验中，事件 \(A\) 发生 \(m\) 次，则频率为：</p>
+<div class="formula">
+\[
+f_n(A)=\frac{m}{n}
+\]
+</div>
+
+<h3>2. 频率的稳定性</h3>
+<p>当试验次数 \(n\) 很大时，频率 \(f_n(A)\) 会在某个常数附近摆动，这个常数就是概率 \(P(A)\)。</p>
+
+<div class="box">
+    <p><strong>频率 vs 概率：</strong></p>
+    <ul>
+        <li>频率是<strong>实验值</strong>，随试验结果变化</li>
+        <li>概率是<strong>理论值</strong>，是客观存在的常数</li>
+        <li>频率稳定于概率，但不等于概率</li>
+    </ul>
+</div>
+
+<h3>3. 随机模拟（蒙特卡洛思想）</h3>
+<p>用计算机或随机数表模拟随机试验，通过大量重复试验的频率来估计概率。</p>
+
+<p><strong>解题步骤：</strong></p>
+<ol>
+    <li>建立概率模型</li>
+    <li>用随机数表示样本点</li>
+    <li>统计事件发生的频率</li>
+    <li>用频率估计概率</li>
+</ol>
+
+<p><strong>适用场景：</strong></p>
+<ul>
+    <li>古典概型计算过于复杂</li>
+    <li>几何概型</li>
+    <li>实际决策问题（如预测、风险评估）</li>
+</ul>
+
+<!-- ===== 公式速查 ===== -->
+<h2>本章核心公式速查</h2>
+<table>
+    <tr><th>内容</th><th>公式</th></tr>
+    <tr>
+        <td>对立事件</td>
+        <td>\(P(\overline{A})=1-P(A)\)</td>
+    </tr>
+    <tr>
+        <td>互斥并事件</td>
+        <td>\(P(A\cup B)=P(A)+P(B)\)</td>
+    </tr>
+    <tr>
+        <td>一般并事件</td>
+        <td>\(P(A\cup B)=P(A)+P(B)-P(A\cap B)\)</td>
+    </tr>
+    <tr>
+        <td>古典概型</td>
+        <td>\(P(A)=\dfrac{m}{n}\)</td>
+    </tr>
+    <tr>
+        <td>独立定义</td>
+        <td>\(P(AB)=P(A)P(B)\)</td>
+    </tr>
+    <tr>
+        <td>独立并事件</td>
+        <td>\(P(A\cup B)=1-P(\overline{A})P(\overline{B})\)</td>
+    </tr>
+    <tr>
+        <td>频率</td>
+        <td>\(f_n(A)=\dfrac{m}{n}\)</td>
+    </tr>
+</table>
+
+<!-- ===== 易错点 ===== -->
+<h2>易错点提醒（考试高频）</h2>
+<div class="warning">
+<table>
+    <tr><th>易错点</th><th>正确做法</th></tr>
+    <tr>
+        <td>把"互斥"当成"独立"</td>
+        <td>互斥是不能同时发生；独立是互不影响<br>互斥事件（非零概率）一定不独立</td>
+    </tr>
+    <tr>
+        <td>古典概型不验证"等可能"</td>
+        <td>必须先确认每个基本事件等可能才能用 \(P=m/n\)</td>
+    </tr>
+    <tr>
+        <td>样本空间数错（顺序/重复/组合混淆）</td>
+        <td>先确定：是否有序？是否有放回？</td>
+    </tr>
+    <tr>
+        <td>用 \(P(A\cup B)=P(A)+P(B)\) 时不检查互斥</td>
+        <td>不互斥一定要减去交集 \(P(A\cap B)\)</td>
+    </tr>
+    <tr>
+        <td>认为频率 = 概率</td>
+        <td>频率是实验值，稳定于概率但不等于概率</td>
+    </tr>
+    <tr>
+        <td>对立事件写成 \(A\cap B=\varnothing\)</td>
+        <td>还需满足 \(A\cup B=\Omega\)</td>
+    </tr>
+</table>
+</div>
+
+<!-- KaTeX JS -->
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {
+        delimiters: [
+            {left: '$$', right: '$$', display: true},
+            {left: '$', right: '$', display: false},
+            {left: '\\[', right: '\\]', display: true},
+            {left: '\\(', right: '\\)', display: false}
+        ],
+        throwOnError: false
+    });"></script>
+
+</body>
+</html>

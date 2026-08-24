@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7月17日课程总结 - Java + Vue 实训</title>
+    <!-- 引入 Tailwind CSS 进行快速样式构建 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 FontAwesome 图标 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- 引入 Google 字体 -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind 配置 -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3B82F6', // 科技蓝
+                        secondary: '#8B5CF6', // 优雅紫
+                        accent: '#10B981', // 成功绿
+                        neutral: '#6B7280', // 中性灰
+                        'light-bg': '#F8FAFC',
+                        'card-bg': '#FFFFFF',
+                        'border-soft': '#E5E7EB',
+                    },
+                    fontFamily: {
+                        sans: ['Noto Sans SC', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'card': '0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.025)',
+                        'card-hover': '0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)',
+                    }
+                },
+            }
+        }
+    </script>
+
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .content-auto {
+                content-visibility: auto;
+            }
+            .text-shadow {
+                text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+            }
+            .bg-grid {
+                background-image: linear-gradient(rgba(59, 130, 246, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(59, 130, 246, 0.05) 1px, transparent 1px);
+                background-size: 20px 20px;
+            }
+            .glass {
+                background: rgba(255, 255, 255, 0.8);
+                backdrop-filter: blur(10px);
+                -webkit-backdrop-filter: blur(10px);
+            }
+        }
+    </style>
+</head>
+<body class="bg-light-bg min-h-screen font-sans text-gray-700 leading-relaxed">
+
+    <!-- 顶部导航/头部 -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md shadow-sm border-b border-border-soft">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <span class="px-3 py-1 bg-blue-100 text-primary text-xs font-semibold rounded-full">JAVA + VUE 实训</span>
+            </div>
+            <div class="text-neutral text-sm hidden md:block">
+                <i class="fa-regular fa-clock mr-1"></i> 2026年7月17日
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-8 max-w-4xl">
+        
+        <!-- 主标题区域 -->
+        <section class="mb-10 animate-fade-in">
+            <h1 class="text-[clamp(2rem,5vw,2.8rem)] font-bold text-gray-800 mb-3 text-shadow">
+                7 月 17 日课程总结
+            </h1>
+            <p class="text-lg text-neutral font-medium">
+                项目环境收尾 · 正式进入登录功能开发
+            
+            <div class="w-24 h-1 bg-gradient-to-r from-primary to-secondary mt-4 rounded-full"></div>
+        </section>
+
+        <!-- 摘要卡片 -->
+        <section class="mb-12 animate-slide-up">
+            <div class="bg-gradient-to-r from-blue-50 to-indigo-50 p-6 rounded-xl border-l-4 border-primary shadow-card">
+                <p class="text-gray-700">
+                    今天完成了前后端基础环境的收尾，成功连接 MySQL，并开始开发第一个业务功能——登录。目前登录页面、数据绑定和 Axios 请求框架已经完成，后端分层结构也已创建。
+                
+            </div>
+        </section>
+
+        <!-- 上午 & 下午 双栏布局 -->
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12 animate-slide-up" style="animation-delay: 0.2s">
+            
+            <!-- 上午 -->
+            <div class="bg-card-bg p-6 rounded-xl shadow-card hover:shadow-card-hover transition-all duration-300 transform hover:-translate-y-1 border border-border-soft">
+                <h2 class="text-xl font-bold text-gray-800 mb-4 flex items-center">
+                    <i class="fa-solid fa-sun text-amber-500 mr-2"></i>
+                    上午 | 后端基础环境
+                </h2>
+                <ul class="space-y-3 text-gray-600">
+                    <li class="flex items-start">
+                        <i class="fa-regular fa-check-circle text-accent mt-1 mr-2"></i>
+                        <span>复习 Vue 与 Spring Boot 工程的创建过程。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-regular fa-check-circle text-accent mt-1 mr-2"></i>
+                        <span>检查 Web、MyBatis、MySQL、Lombok、Validation 等依赖。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-regular fa-check-circle text-accent mt-1 mr-2"></i>
+                        <span>配置数据库连接、Mapper 路径、驼峰映射和日志。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-regular fa-check-circle text-accent mt-1 mr-2"></i>
+                        <span>后端使用 <span class="bg-blue-50 text-primary px-2 py-0.5 rounded text-sm font-medium">8080</span>，前端使用 <span class="bg-blue-50 text-primary px-2 py-0.5 rounded text-sm font-medium">9090</span>。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-regular fa-check-circle text-accent mt-1 mr-2"></i>
+                        <span>创建 <span class="bg-blue-50 text-primary px-2 py-0.5 rounded text-sm font-medium">base.config</span>、<span class="bg-blue-50 text-primary px-2 py-0.5 rounded text-sm font-medium">base.exception</span>、<span class="bg-blue-50 text-primary px-2 py-0.5 rounded text-sm font-medium">base.response</span>。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-regular fa-check-circle text-accent mt-1 mr-2"></i>
+                        <span>加入 Mapper 扫描、统一状态码、JSON 响应和异常处理类。</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- 下午 -->
+            <div class="bg-card-bg p-6 rounded-xl shadow-card hover:shadow-card-hover transition-all duration-300 transform hover:-translate-y-1 border border-border-soft">
+                <h2 class="text-xl font-bold text-gray-800 mb-4 flex items-center">
+                    <i class="fa-solid fa-moon text-indigo-500 mr-2"></i>
+                    下午 | 数据库与登录页
+                </h2>
+                <ul class="space-y-3 text-gray-600">
+                    <li class="flex items-start">
+                        <i class="fa-regular fa-check-circle text-accent mt-1 mr-2"></i>
+                        <span>创建 <span class="bg-blue-50 text-primary px-2 py-0.5 rounded text-sm font-medium">ivos</span> 数据库、用户表及测试数据。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-regular fa-check-circle text-accent mt-1 mr-2"></i>
+                        <span>修改后端配置中的 MySQL 密码并测试数据库连接。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-regular fa-check-circle text-accent mt-1 mr-2"></i>
+                        <span>导入登录页图片和老师下发的页面样式代码。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-regular fa-check-circle text-accent mt-1 mr-2"></i>
+                        <span>在 <span class="bg-blue-50 text-primary px-2 py-0.5 rounded text-sm font-medium">Login.vue</span> 中定义用户名、密码和登录方法。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-regular fa-check-circle text-accent mt-1 mr-2"></i>
+                        <span>使用 <span class="bg-blue-50 text-primary px-2 py-0.5 rounded text-sm font-medium">v-model</span> 完成输入框双向绑定。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-regular fa-check-circle text-accent mt-1 mr-2"></i>
+                        <span>点击登录后，可在控制台打印用户名和密码。</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 登录流程 -->
+        <section class="mb-12 animate-slide-up" style="animation-delay: 0.4s">
+            <div class="bg-card-bg p-6 rounded-xl shadow-card border border-border-soft">
+                <h2 class="text-xl font-bold text-gray-800 mb-4">登录功能的整体流程</h2>
+                <div class="bg-gradient-to-r from-emerald-50 to-teal-50 p-4 rounded-lg border border-emerald-100">
+                    <p class="text-center text-gray-700 font-medium">
+                        <i class="fa-solid fa-arrow-right-long text-emerald-400 mx-2"></i>
+                        输入用户名和密码 
+                        <i class="fa-solid fa-arrow-right-long text-emerald-400 mx-2"></i>
+                        Vue 获取数据 
+                        <i class="fa-solid fa-arrow-right-long text-emerald-400 mx-2"></i>
+                        Axios 发送请求 
+                        <i class="fa-solid fa-arrow-right-long text-emerald-400 mx-2"></i>
+                        Controller 接收 
+                        <i class="fa-solid fa-arrow-right-long text-emerald-400 mx-2"></i>
+                        查询数据库 
+                        <i class="fa-solid fa-arrow-right-long text-emerald-400 mx-2"></i>
+                        返回登录结果
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- 接口准备 -->
+        <section class="mb-12 animate-slide-up" style="animation-delay: 0.6s">
+            <div class="bg-card-bg p-6 rounded-xl shadow-card border border-border-soft">
+                <h2 class="text-xl font-bold text-gray-800 mb-4">今天完成的接口准备</h2>
+                <ul class="space-y-3 text-gray-600">
+                    <li class="flex items-start">
+                        <i class="fa-regular fa-check-circle text-accent mt-1 mr-2"></i>
+                        <span>安装并引入 Axios，使用 <span class="bg-blue-50 text-primary px-2 py-0.5 rounded text-sm font-medium">axios.post()</span> 编写请求框架。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-regular fa-check-circle text-accent mt-1 mr-2"></i>
+                        <span>创建 <span class="bg-blue-50 text-primary px-2 py-0.5 rounded text-sm font-medium">UserController</span>、<span class="bg-blue-50 text-primary px-2 py-0.5 rounded text-sm font-medium">UserMapper</span>、<span class="bg-blue-50 text-primary px-2 py-0.5 rounded text-sm font-medium">UserService</span> 和业务实现类。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-regular fa-check-circle text-accent mt-1 mr-2"></i>
+                        <span>在用户模块下准备实体类、VO、DTO 等分层目录。</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i class="fa-regular fa-circle-dot text-neutral mt-1 mr-2"></i>
+                        <span>具体的登录查询及判断逻辑留到下一次继续完成。</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 检查清单 -->
+        <section class="animate-slide-up" style="animation-delay: 0.8s">
+            <div class="bg-card-bg p-6 rounded-xl shadow-card border border-border-soft">
+                <h2 class="text-xl font-bold text-gray-800 mb-4">完成情况与检查清单</h2>
+                <ul class="space-y-3">
+                    <li class="flex items-center">
+                        <i class="fa-solid fa-check text-accent mr-2"></i>
+                        <span class="text-gray-700">Vue 和 Spring Boot 基础环境基本完成。</span>
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fa-solid fa-check text-accent mr-2"></i>
+                        <span class="text-gray-700">MySQL 服务正常，<span class="bg-blue-50 text-primary px-2 py-0.5 rounded text-sm font-medium">ivos</span> 数据库和用户表已创建。</span>
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fa-solid fa-check text-accent mr-2"></i>
+                        <span class="text-gray-700">后端能够成功获取数据库连接。</span>
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fa-solid fa-check text-accent mr-2"></i>
+                        <span class="text-gray-700">登录页可在 <span class="bg-blue-50 text-primary px-2 py-0.5 rounded text-sm font-medium">9090</span> 访问并读取输入数据。</span>
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fa-solid fa-check text-accent mr-2"></i>
+                        <span class="text-gray-700">Axios 已安装，前端请求代码框架已完成。</span>
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fa-regular fa-square text-neutral/40 mr-2"></i>
+                        <span class="text-gray-500 line-through">检查后端包、接口和类是否与老师截图一致。</span>
+                    </li>
+                    <li class="flex items-center">
+                        <i class="fa-regular fa-square text-neutral/40 mr-2"></i>
+                        <span class="text-gray-500 line-through">包名使用小写，下发代码中的根包名要改成自己的项目包名。</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 底部 -->
+    <footer class="mt-16 py-6 border-t border-border-soft bg-white/50 backdrop-blur-sm">
+        <div class="container mx-auto px-4 text-center text-neutral text-sm">
+            课程日期: 2026 年 7 月 17 日
+            <p class="mt-1"><i class="fa-solid fa-heart text-red-400"></i> 祝学习愉快，代码无 Bug
+        </div>
+    </footer>
+
+    <!-- 简单动画 -->
+    <script>
+        // 添加淡入和上滑动画
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-4');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('opacity-0', 'translate-y-4', 'transition-all', 'duration-700');
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>

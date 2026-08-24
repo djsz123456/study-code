@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>九年级数学·二次函数三式（交点式专题）复习</title>
+
+<!-- MathJax 公式渲染 -->
+<script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+<script id="MathJax-script" async
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+</script>
+
+<style>
+    body {
+        font-family: "PingFang SC", "Microsoft YaHei", "SimSun", serif;
+        background: #fff;
+        color: #222;
+        line-height: 1.8;
+        margin: 0;
+        padding: 40px;
+        max-width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    h1 {
+        text-align: center;
+        font-size: 22px;
+        margin-bottom: 10px;
+    }
+    h2 {
+        border-left: 4px solid #2b6cb0;
+        padding-left: 8px;
+        font-size: 18px;
+        margin-top: 36px;
+    }
+    h3 {
+        font-size: 16px;
+        margin-top: 20px;
+        color: #2b6cb0;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 12px 0;
+        font-size: 14px;
+    }
+    table, th, td {
+        border: 1px solid #888;
+    }
+    th, td {
+        padding: 6px 8px;
+        text-align: center;
+    }
+    .note {
+        background: #f0f7ff;
+        border-left: 4px solid #4299e1;
+        padding: 10px 14px;
+        margin: 12px 0;
+        font-size: 14px;
+    }
+    .prob {
+        margin: 6px 0;
+        padding-left: 1em;
+        text-indent: -1em;
+    }
+    .ans {
+        font-size: 13px;
+        color: #555;
+        margin-bottom: 10px;
+    }
+    .section {
+        page-break-inside: avoid;
+    }
+    @media print {
+        body { padding: 0; }
+        h1 { font-size: 20px; }
+        h2 { font-size: 16px; }
+    }
+</style>
+</head>
+
+<body>
+
+<h1>九年级上册·二次函数三式（交点式专题）</h1>
+<p style="text-align:center; font-size:14px;">人教版 第22章 · 中等难度 · 可直接打印</p>
+
+<div class="section">
+<h2>一、三种解析式核心对比</h2>
+
+<table>
+<tr>
+    <th>形式</th>
+    <th>表达式</th>
+    <th>适用条件</th>
+    <th>关键信息</th>
+</tr>
+<tr>
+    <td>一般式</td>
+    <td>\( y = ax^2 + bx + c \quad (a \neq 0) \)</td>
+    <td>任意抛物线</td>
+    <td>\(c\)：与 y 轴交点</td>
+</tr>
+<tr>
+    <td>顶点式</td>
+    <td>\( y = a(x-h)^2 + k \)</td>
+    <td>已知顶点 / 对称轴</td>
+    <td>顶点 \((h,k)\)，对称轴 \(x=h\)</td>
+</tr>
+<tr>
+    <td><b>交点式</b></td>
+    <td>\( y = a(x-x_1)(x-x_2) \)</td>
+    <td>与 x 轴有两交点</td>
+    <td>交点 \((x_1,0),(x_2,0)\)</td>
+</tr>
+</table>
+
+<div class="note">
+<b>交点式前提：</b> \(\Delta = b^2-4ac > 0\)，否则不能用。<br>
+对称轴：\( x = \dfrac{x_1+x_2}{2} \)
+</div>
+</div>
+
+<div class="section">
+<h2>二、交点式核心结论</h2>
+
+<ul>
+    <li><b>设解析式：</b>已知交点 → 先设 \( y = a(x-x_1)(x-x_2) \)</li>
+    <li><b>求 a：</b>代入任意一个非交点坐标</li>
+    <li><b>展开：</b> \( y = a[x^2 - (x_1+x_2)x + x_1x_2] \)</li>
+    <li><b>与方程关系：</b> \(x_1,x_2\) 即 \(ax^2+bx+c=0\) 的两根</li>
+</ul>
+
+<h3>✅ 标准解题三步</h3>
+<p>
+例：过 \((1,0),(3,0)\)，且过 \((0,-3)\)<br>
+① 设 \(y=a(x-1)(x-3)\)<br>
+② \(-3=a(-1)(-3)\Rightarrow a=-1\)<br>
+③ \(y=-(x-1)(x-3)=-x^2+4x-3\)
+</p>
+</div>
+
+<div class="section">
+<h2>三、交点式专项训练（20 题）</h2>
+
+<div class="prob">1. 与 x 轴交于 \((-2,0),(4,0)\)，过 \((0,4)\)，求解析式。</div>
+<div class="prob">2. 与 x 轴交于 \((1,0),(5,0)\)，顶点纵坐标为 \(-4\)，求解析式。</div>
+<div class="prob">3. 与 x 轴交于 \((-1,0),(3,0)\)，过 \((2,3)\)。</div>
+<div class="prob">4. 过 \((-3,0),(1,0)\)，与 y 轴交于 \((0,6)\)。</div>
+<div class="prob">5. 交点横坐标为 \(-4\) 和 \(2\)，\(a=1\)，写解析式。</div>
+<div class="prob">6. 对称轴 \(x=1\)，一交点 \((3,0)\)，过 \((0,-3)\)。</div>
+<div class="prob">7. 过 \((2,0),(6,0)\)，最小值为 \(-2\)。</div>
+<div class="prob">8. 过 \((-2,0),(5,0)\)，且过 \((1,-6)\)。</div>
+<div class="prob">9. 已知 \(y=a(x-1)(x-3)\) 过 \((4,5)\)，求 a 并展开。</div>
+<div class="prob">10. 两交点距离 6，对称轴 \(x=2\)，过 \((0,-9)\)。</div>
+<div class="prob">11. 过 \((-5,0),(-1,0)\)，\(a=-2\)，求解析式。</div>
+<div class="prob">12. \(y=a(x+2)(x-4)\) 顶点纵坐标为 \(-8\)，求 a。</div>
+<div class="prob">13. 交点 \((-3,0),(3,0)\)，形状同 \(y=2x^2\)，写解析式（两解）。</div>
+<div class="prob">14. 过 \((-1,0),(2,0)\)，与直线 \(y=x\) 交于 \((1,m)\)。</div>
+<div class="prob">15. 交点横坐标和为 4，积为 \(-5\)，过 \((0,5)\)。</div>
+<div class="prob">16. \(m+n=6,mn=8\)，过 \((0,12)\)，求解析式。</div>
+<div class="prob">17. 两交点重合于 \((-2,0)\)，说明什么？</div>
+<div class="prob">18. 过 \((-4,0),(2,0),(0,8)\)，求顶点。</div>
+<div class="prob">19. \(y=a(x-1)(x+3)\) 顶点在 x 轴上方，a 正负？</div>
+<div class="prob">20. 过 \((-2,0),(4,0)\)，顶点纵坐标 9，求解析式。</div>
+</div>
+
+<div class="section">
+<h2>四、二次函数综合题（50 题 · 中等）</h2>
+
+<h3>（一）一般式 ↔ 顶点式 / 交点式（10）</h3>
+<div class="prob">21. \(y=x^2-6x+5\) 化为交点式、顶点式。</div>
+<div class="prob">22. \(y=-2x^2+8x-6\) 求与 x 轴交点。</div>
+<div class="prob">23. \(y=x^2+4x+3\) 顶点坐标。</div>
+<div class="prob">24. \(y=3x^2-12x+9\) 顶点式。</div>
+<div class="prob">25. \(y=-x^2+2x+8\) 与坐标轴交点。</div>
+<div class="prob">26. 过 \((0,2)(1,0)(2,0)\)，求解析式。</div>
+<div class="prob">27. 与 x 轴交于 \((-1,0)(3,0)\)，求 b,c。</div>
+<div class="prob">28. \(y=2x^2-4x+k\) 与 x 轴仅一交点，求 k。</div>
+<div class="prob">29. \(c=-3\)，对称轴 \(x=2\)，过 \((1,-4)\)。</div>
+<div class="prob">30. 顶点在 x 轴，过 \((1,2)\)，求 p,q。</div>
+
+<h3>（二）顶点式 → 其他式（10）</h3>
+<div class="prob">31. \(y=(x-2)^2-9\) 交点式。</div>
+<div class="prob">32. 顶点 \((1,4)\)，过 \((0,3)\)。</div>
+<div class="prob">33. \(y=a(x+1)^2-2\) 过 \((1,6)\)。</div>
+<div class="prob">34. 顶点 \((3,-5),a=2\)，求交点。</div>
+<div class="prob">35. 对称轴 \(x=-2\)，顶点 y=-3，过 \((-3,-2)\)。</div>
+<div class="prob">36. \(y=-(x-4)^2+16\) 与坐标轴围成面积。</div>
+<div class="prob">37. 顶点在 y 轴，过 \((2,-4)\)。</div>
+<div class="prob">38. 顶点 \((-1,0)\)，过 \((0,-1)\)，交点个数？</div>
+<div class="prob">39. 形状同 \(y=-x^2\)，顶点 \((2,3)\)。</div>
+<div class="prob">40. 顶点与 \(y=-x^2+4x-3\) 相同，求 h,k。</div>
+
+<h3>（三）交点式 → 其他式（10）</h3>
+<div class="prob">41. \(y=2(x-1)(x+3)\) 对称轴、顶点。</div>
+<div class="prob">42. 交点 \(-2,5\)，\(a=-1\)，顶点纵坐标。</div>
+<div class="prob">43. \(y=a(x-2)(x-6)\)，过 \((0,-12)\)。</div>
+<div class="prob">44. 展开后一次项系数 \(-8\)，\(x_1=1\)，求 \(x_2\)。</div>
+<div class="prob">45. 交点 \((-3,0)(1,0)\)，过 \((0,-6)\)，求顶点式。</div>
+<div class="prob">46. \(m=-1,n=4\)，求最小值。</div>
+<div class="prob">47. 两根为 \(x^2-5x+6=0\)，\(a=-1\)。</div>
+<div class="prob">48. 交点 \((-4,0)(2,0)\)，\(a=\frac12\)，y 轴交点。</div>
+<div class="prob">49. \(y=a(x+5)(x-1)\) 顶点在 \(x=-2\)，求 a。</div>
+<div class="prob">50. 交点距离 8，对称轴 \(x=3\)，求交点。</div>
+
+<h3>（四）图像性质（10）</h3>
+<div class="prob">51. a>0，对称轴 x=-1，比较 y(2) 与 y(-3)。</div>
+<div class="prob">52. 交点 (a,0)(b,0)，对称轴 x=2，求 a+b。</div>
+<div class="prob">53. a<0,b>0,c<0，画草图。</div>
+<div class="prob">54. 交点 (-2,0)(4,0)，方程解？</div>
+<div class="prob">55. \(y=-x^2+mx+n\) 交点 (-1,0)，对称轴 x=1。</div>
+<div class="prob">56. \(y=a(x-1)(x-3)\) 在 x=2 时 y=4，a 正负？</div>
+<div class="prob">57. 顶点在 x 轴下方，开口向上，Δ 符号？</div>
+<div class="prob">58. (0,5) 关于 x=2 对称点。</div>
+<div class="prob">59. 形状同 \(y=-2x^2\)，a=？</div>
+<div class="prob">60. 交点式与一般式 a 一定相同？</div>
+
+<h3>（五）小应用题（10）</h3>
+<div class="prob">61. \(h=-5t^2+20t+1\) 最高高度。</div>
+<div class="prob">62. 矩形周长 20，求最大面积。</div>
+<div class="prob">63. 拱桥 \(y=a(x-5)(x+5)\)，拱高 4m，求 a。</div>
+<div class="prob">64. 利润 \(w=(x-10)(-2x+40)\)，求最大利润。</div>
+<div class="prob">65. \(h=-4.9t^2+14t\)，落地时间。</div>
+<div class="prob">66. 拱桥水面宽 6m，拱高 4m，求解析式。</div>
+<div class="prob">67. 销量 y=-2x+50，成本 10，最大利润。</div>
+<div class="prob">68. x=1 最大 5，过 (0,3)。</div>
+<div class="prob">69. 交点 (-3,0)(2,0)，x=-1 时 y=4，求三角形面积。</div>
+<div class="prob">70. \(y=-(x-2)^2+k\) 与 x 轴交点距离 4，求 k。</div>
+</div>
+
+<div class="section">
+<h2>五、简答参考（交点式 20 题）</h2>
+<div class="ans">
+1. \(y=(x+2)(x-4)\)　2. \(y=(x-1)(x-5)\)　3. \(y=-(x+1)(x-3)\)　4. \(y=-2(x+3)(x-1)\)<br>
+5. \(y=x^2-2x-8\)　6. \(y=-(x-3)(x+1)\)　7. \(y=\frac12(x-2)(x-6)\)　8. \(y=-(x+2)(x-5)\)<br>
+9. \(a=5,\ y=5x^2-20x+15\)　10. \(y=-(x+1)(x-5)\)　11. \(y=-2(x+5)(x+1)\)　12. \(a=1\)<br>
+13. \(y=\pm2(x-3)(x+3)\)　14. \(y=-(x+1)(x-2)\)　15. \(y=-(x-5)(x+1)\)　16. \(m=2,n=4,a=-1\)<br>
+17. Δ=0，顶点式　18. 顶点 \((-1,-4)\)　19. \(a<0\)　20. \(y=-(x+2)(x-4)\)
+</div>
+</div>
+
+<p style="text-align:center; font-size:12px; color:#888; margin-top:40px;">
+—— 九年级数学 · 二次函数交点式专题 ——
+</p>
+
+</body>
+</html>

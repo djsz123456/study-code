@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>人教版八年级上册数学 第十一章 三角形 知识点与习题</title>
+    <style>
+        /* PDF 样式模拟 */
+        body {
+            background-color: #f0f2f5;
+            font-family: "PingFang SC", "Microsoft YaHei", "SimSun", serif;
+            color: #333;
+            line-height: 1.8;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .page {
+            max-width: 800px;
+            margin: 0 auto 20px;
+            background-color: white;
+            padding: 80px 100px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        /* 模拟纸张边缘效果 */
+        .page::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            box-shadow: inset 0 0 0 1px #e0e0e0;
+            pointer-events: none;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 40px;
+            color: #000;
+            border-bottom: 2px solid #000;
+            padding-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 22px;
+            font-weight: bold;
+            margin-top: 35px;
+            margin-bottom: 15px;
+            color: #1a1a1a;
+        }
+
+        h3 {
+            font-size: 18px;
+            font-weight: bold;
+            margin-top: 25px;
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        p {
+            margin-bottom: 10px;
+            text-align: justify;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            position: relative;
+            padding-left: 20px;
+        }
+
+        li::before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #555;
+            font-weight: bold;
+        }
+
+        .section-title {
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 40px;
+            margin-bottom: 20px;
+            padding: 8px 15px;
+            background-color: #f8f9fa;
+            border-left: 5px solid #0056b3;
+            color: #0056b3;
+        }
+
+        .sub-section {
+            font-size: 16px;
+            font-weight: bold;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            color: #444;
+        }
+
+        .question-list ol {
+            list-style-type: decimal;
+            padding-left: 25px;
+        }
+
+        .question-list li {
+            padding-left: 5px;
+            margin-bottom: 12px;
+        }
+
+        .question-list li::before {
+            display: none; /* 移除默认的圆点，使用数字序号 */
+        }
+
+        .answer {
+            color: #d93026; /* Google Red for answers */
+            font-weight: bold;
+        }
+
+        .footer-note {
+            text-align: center;
+            margin-top: 50px;
+            font-size: 14px;
+            color: #777;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
+        }
+
+        /* 打印优化 */
+        @media print {
+            body {
+                background-color: white;
+                padding: 0;
+            }
+            .page {
+                box-shadow: none;
+                margin: 0;
+                padding: 0;
+                width: 210mm; /* A4 Width */
+                min-height: 297mm; /* A4 Height */
+                padding: 20mm; /* A4 Margins */
+                page-break-after: always;
+            }
+            .page:last-child {
+                page-break-after: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 第一页：封面与知识点 -->
+    <div class="page">
+        <h1>人教版八年级上册数学<br>第十一章《三角形》</h1>
+        
+        <div style="text-align: center; margin-top: 60px;">
+            <p style="font-size: 18px;">知识点系统梳理</p>
+            <p style="font-size: 18px;">配套50道填空题专项训练</p>
+        </div>
+
+        <div style="margin-top: 100px; text-align: center; color: #666;">
+            <p>适用教材：人民教育出版社</p>
+            <p>年级：八年级上册</p>
+            <p>整理：学习资料汇编</p>
+        </div>
+    </div>
+
+    <!-- 第二页：知识点详细内容 -->
+    <div class="page">
+        <h2>一、知识点梳理</h2>
+
+        <div class="section-title">11.1 与三角形有关的线段</div>
+        
+        <p><strong>1. 三角形的定义</strong></p>
+        <p>由不在同一条直线上的三条线段首尾顺次相接所组成的图形叫做三角形。</p>
+
+        <p><strong>2. 三角形的分类</strong></p>
+        <ul>
+            <li><strong>按边分：</strong>不等边三角形、等腰三角形（底边和腰不相等的等腰三角形、等边三角形）。</li>
+            <li><strong>按角分：</strong>锐角三角形、直角三角形、钝角三角形。</li>
+        </ul>
+
+        <p><strong>3. 三角形三边关系</strong></p>
+        <ul>
+            <li>三角形任意两边之和大于第三边。</li>
+            <li>三角形任意两边之差小于第三边。</li>
+            <li><strong>推论：</strong>已知两边 $a$、$b$（$a \ge b$），则第三边 $c$ 的取值范围是 $a - b < c < a + b$。</li>
+        </ul>
+
+        <p><strong>4. 三角形的高</strong></p>
+        <p>从三角形一个顶点向它的对边所在直线作垂线，顶点和垂足之间的线段。</p>
+        <ul>
+            <li>锐角三角形：三条高都在内部。</li>
+            <li>直角三角形：两条高是直角边，一条在内部（交于直角顶点）。</li>
+            <li>钝角三角形：一条高在内部，两条高在外部。</li>
+        </ul>
+
+        <p><strong>5. 三角形的中线</strong></p>
+        <p>连接三角形一个顶点和它对边中点的线段。三条中线交于<strong>重心</strong>，中线把三角形分成面积相等的两个小三角形。</p>
+
+        <p><strong>6. 三角形的角平分线</strong></p>
+        <p>三角形一个内角的平分线与对边相交，顶点与交点之间的线段。三条角平分线交于<strong>内心</strong>。</p>
+
+        <p><strong>7. 三角形的稳定性</strong></p>
+        <p>三角形具有稳定性，四边形及边数更多的多边形不具有稳定性（实际生活中常用三角结构加固）。</p>
+
+        <div class="section-title">11.2 与三角形有关的角</div>
+
+        <p><strong>1. 三角形内角和定理</strong></p>
+        <p>三角形三个内角的和等于 <strong>180°</strong>。</p>
+
+        <p><strong>2. 直角三角形性质</strong></p>
+        <p>直角三角形的两个锐角互余；反之，有两个角互余的三角形是直角三角形。</p>
+
+        <p><strong>3. 三角形外角的意义</strong></p>
+        <p>三角形的一边与另一边的延长线组成的角叫做三角形的外角。</p>
+
+        <p><strong>4. 三角形外角的性质</strong></p>
+        <ul>
+            <li>三角形的一个外角等于与它不相邻的两个内角的和。</li>
+            <li>三角形的一个外角大于任何一个与它不相邻的内角。</li>
+            <li>三角形的外角和等于 <strong>360°</strong>（每个顶点取一个外角）。</li>
+        </ul>
+
+        <p><strong>5. “为什么要证明”思想</strong></p>
+        <p>通过画图、观察得到的结论不一定可靠，需要通过推理证明来确认其正确性。</p>
+    </div>
+
+    <!-- 第三页：多边形知识点与填空题前半部分 -->
+    <div class="page">
+        <div class="section-title">11.3 多边形及其内角和</div>
+
+        <p><strong>1. 多边形的定义</strong></p>
+        <p>在平面内，由一些线段首尾顺次相接组成的图形叫做多边形。各边相等、各角也相等的多边形叫做正多边形。</p>
+
+        <p><strong>2. 多边形的对角线</strong></p>
+        <ul>
+            <li>从 $n$ 边形的一个顶点出发，可以引 <strong>$(n-3)$</strong> 条对角线。</li>
+            <li>$n$ 边形对角线的总条数为 <strong>$\dfrac{n(n-3)}{2}$</strong>。</li>
+            <li>从 $n$ 边形的一个顶点出发的对角线把 $n$ 边形分成 <strong>$(n-2)$</strong> 个三角形。</li>
+        </ul>
+
+        <p><strong>3. 多边形内角和公式</strong></p>
+        <p>$n$ 边形的内角和为 <strong>$(n-2) \times 180°$（$n \ge 3$）</strong>。</p>
+
+        <p><strong>4. 多边形外角和定理</strong></p>
+        <p>任意多边形的外角和都等于 <strong>360°</strong>（与边数无关）。</p>
+
+        <p><strong>5. 正多边形内角度数</strong></p>
+        <p>正 $n$ 边形每个内角的度数为 $\dfrac{(n-2) \times 180°}{n}$。</p>
+
+        <hr style="margin: 40px 0; border: none; border-top: 1px dashed #ccc;">
+
+        <h2>二、50道填空题专项训练</h2>
+        
+        <div class="sub-section">▲ 三角形定义与分类（1~5）</div>
+        <div class="question-list">
+            <ol start="1">
+                <li>由不在同一直线上的三条线段__________所组成的图形叫做三角形。（<span class="answer">首尾顺次相接</span>）</li>
+                <li>三角形按角分类可分为锐角三角形、__________和钝角三角形。（<span class="answer">直角三角形</span>）</li>
+                <li>三角形按边分类，可分为不等边三角形和__________。（<span class="answer">等腰三角形</span>）</li>
+                <li>等腰三角形中，若底边和腰相等，则该三角形又称为__________。（<span class="answer">等边三角形</span>）</li>
+                <li>一个三角形中至少有__________个锐角。（<span class="answer">2</span>）</li>
+            </ol>
+        </div>
+
+        <div class="sub-section">▲ 三角形三边关系（6~12）</div>
+        <div class="question-list">
+            <ol start="6">
+                <li>三角形任意两边之和__________第三边。（<span class="answer">大于</span>）</li>
+                <li>三角形任意两边之差__________第三边。（<span class="answer">小于</span>）</li>
+                <li>已知三角形两边长为3和7，则第三边 $c$ 的取值范围是__________。（<span class="answer">4 &lt; c &lt; 10</span>）</li>
+                <li>以下三组线段能构成三角形的是（填“能”或“不能”）：5，7，12 → __________。（<span class="answer">不能</span>）</li>
+                <li>若等腰三角形两边长分别为4和9，则它的周长为__________。（<span class="answer">22</span>）</li>
+                <li>若等腰三角形两边长分别为3和6，则它的周长为__________。（<span class="answer">15</span>）</li>
+                <li>一个三角形的周长为18，其中两边分别为7和5，则第三边为__________。（<span class="answer">6</span>）</li>
+            </ol>
+        </div>
+    </div>
+
+    <!-- 第四页：填空题后半部分 -->
+    <div class="page">
+        <div class="question-list">
+            <ol start="12">
+                <li>若三角形的三边均为正整数，且两边长为2和5，则第三边长可能为__________（写一个即可）。（<span class="answer">4或5或6</span>）</li>
+            </ol>
+        </div>
+
+        <div class="sub-section">▲ 三角形的高、中线、角平分线（13~22）</div>
+        <div class="question-list">
+            <ol start="13">
+                <li>三角形的三条高所在直线相交于一点，这一点叫做三角形的__________。（<span class="answer">垂心</span>）</li>
+                <li>锐角三角形的三条高都在三角形的__________。（<span class="answer">内部</span>）</li>
+                <li>钝角三角形有__________条高在三角形外部。（<span class="answer">2</span>）</li>
+                <li>直角三角形的两条高正好是它的__________。（<span class="answer">两条直角边</span>）</li>
+                <li>三角形三条中线的交点叫做三角形的__________。（<span class="answer">重心</span>）</li>
+                <li>三角形的中线把三角形分成两个面积__________的部分。（<span class="answer">相等</span>）</li>
+                <li>三角形三条角平分线的交点叫做三角形的__________。（<span class="answer">内心</span>）</li>
+                <li>三角形的高、中线、角平分线都是__________（填“线段”“射线”或“直线”）。（<span class="answer">线段</span>）</li>
+                <li>在△ABC中，若AD是BC边上的中线，则BD = __________ = $\dfrac{1}{2}$BC。（<span class="answer">CD</span>）</li>
+                <li>在△ABC中，若AE是∠BAC的平分线，则∠BAE = __________ = $\dfrac{1}{2}$∠BAC。（<span class="answer">∠CAE</span>）</li>
+            </ol>
+        </div>
+
+        <div class="sub-section">▲ 三角形的稳定性（23~24）</div>
+        <div class="question-list">
+            <ol start="23">
+                <li>三角形具有__________性，四边形不具有该性质。（<span class="answer">稳定</span>）</li>
+                <li>生活中的自行车架、屋顶钢架常用三角形结构，是利用了__________。（<span class="answer">三角形的稳定性</span>）</li>
+            </ol>
+        </div>
+
+        <div class="sub-section">▲ 三角形内角和与外角（25~35）</div>
+        <div class="question-list">
+            <ol start="25">
+                <li>三角形三个内角的和等于__________°。（<span class="answer">180</span>）</li>
+                <li>直角三角形的两个锐角__________。（<span class="answer">互余</span>）</li>
+                <li>有两个角互余的三角形是__________三角形。（<span class="answer">直角</span>）</li>
+                <li>等边三角形的每个内角都是__________°。（<span class="answer">60</span>）</li>
+                <li>一个三角形中最多有__________个直角。（<span class="answer">1</span>）</li>
+                <li>一个三角形中最多有__________个钝角。（<span class="answer">1</span>）</li>
+                <li>三角形的一个外角等于与它不相邻的__________内角和。（<span class="answer">两个</span>）</li>
+                <li>三角形的一个外角__________（填“大于”“小于”或“等于”）与它不相邻的任意一个内角。（<span class="answer">大于</span>）</li>
+                <li>三角形的三个外角和是__________°。（<span class="answer">360</span>）</li>
+                <li>在△ABC中，∠A = 50°，∠B = 60°，则与它相对的∠C的外角度数为__________°。（<span class="answer">110</span>）</li>
+                <li>若△ABC中，∠A : ∠B : ∠C = 1 : 2 : 3，则∠C = __________°。（<span class="answer">90</span>）</li>
+            </ol>
+        </div>
+    </div>
+
+    <!-- 第五页：填空题结尾与数学活动 -->
+    <div class="page">
+        <div class="sub-section">▲ 多边形定义与对角线（36~41）</div>
+        <div class="question-list">
+            <ol start="36">
+                <li>在平面内，由一些线段首尾顺次相接组成的封闭图形叫做__________。（<span class="answer">多边形</span>）</li>
+                <li>各个角都相等，各条边也都相等的多边形叫做__________多边形。（<span class="answer">正</span>）</li>
+                <li>从n边形的一个顶点出发可以引__________条对角线。（<span class="answer">n-3</span>）</li>
+                <li>从n边形的一个顶点出发的对角线把n边形分成__________个三角形。（<span class="answer">n-2</span>）</li>
+                <li>n边形对角线的总条数为__________。（<span class="answer">$\dfrac{n(n-3)}{2}$</span>）</li>
+                <li>从六边形的一个顶点出发可引__________条对角线，将六边形分成__________个三角形。（<span class="answer">3；4</span>）</li>
+            </ol>
+        </div>
+
+        <div class="sub-section">▲ 多边形内角和与外角和（42~50）</div>
+        <div class="question-list">
+            <ol start="42">
+                <li>n边形的内角和公式为__________。（<span class="answer">(n-2)×180°</span>）</li>
+                <li>任意多边形的外角和都等于__________°。（<span class="answer">360</span>）</li>
+                <li>十边形的内角和为__________°。（<span class="answer">1440</span>）</li>
+                <li>若多边形内角和为720°，则该多边形是__________边形。（<span class="answer">六</span>）</li>
+                <li>若多边形内角和为900°，则该多边形是__________边形。（<span class="answer">七</span>）</li>
+                <li>正五边形的每个内角为__________°。（<span class="answer">108</span>）</li>
+                <li>正多边形的边数越多，它的每个内角越__________（填“大”或“小”），越接近180°。（<span class="answer">大</span>）</li>
+                <li>一个多边形的每个内角都是120°，它是__________边形。（<span class="answer">六</span>）</li>
+                <li>正n边形的一个外角度数为__________。（<span class="answer">360/n</span>）</li>
+            </ol>
+        </div>
+
+        <hr style="margin: 40px 0; border: none; border-top: 1px solid #ccc;">
+
+        <div class="section-title">数学活动与小节</div>
+        <ul>
+            <li>综合运用三角形三边关系、高/中线/角平分线、内外角性质及多边形知识解决几何问题。</li>
+            <li>体会“从特殊到一般”（三角形 → 多边形）的数学归纳思想。</li>
+        </ul>
+
+        <div class="footer-note">
+            文档结束 · 祝学习进步
+        </div>
+    </div>
+
+</body>
+</html>

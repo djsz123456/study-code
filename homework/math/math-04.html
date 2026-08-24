@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>七年级上册数学 第四章 几何图形初步</title>
+
+    <!-- MathJax 数学公式 -->
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <style>
+        /* ========== A4 页面基础 ========== */
+        body {
+            background: #fff;
+            color: #000;
+            font-family: "SimSun", "Songti SC", serif;
+            margin: 0;
+            padding: 0;
+        }
+        .page {
+            width: 210mm;
+            min-height: 297mm;
+            padding: 20mm;
+            margin: auto;
+            box-sizing: border-box;
+            page-break-after: always;
+        }
+
+        /* ========== 标题样式 ========== */
+        h1 {
+            text-align: center;
+            font-size: 22pt;
+            margin-bottom: 10pt;
+        }
+        h2 {
+            font-size: 16pt;
+            margin-top: 18pt;
+            margin-bottom: 8pt;
+            border-left: 6pt solid #000;
+            padding-left: 6pt;
+        }
+        h3 {
+            font-size: 13pt;
+            margin-top: 12pt;
+            margin-bottom: 6pt;
+        }
+
+        /* ========== 正文与列表 ========== */
+        p {
+            font-size: 11pt;
+            line-height: 1.6;
+            margin: 4pt 0;
+            text-align: justify;
+        }
+        ul, ol {
+            margin: 4pt 0 4pt 24pt;
+        }
+        li {
+            font-size: 11pt;
+            line-height: 1.6;
+        }
+
+        /* ========== 表格 ========== */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 8pt 0;
+            font-size: 10.5pt;
+        }
+        table, th, td {
+            border: 1px solid #000;
+        }
+        th, td {
+            padding: 4pt;
+            text-align: left;
+        }
+
+        /* ========== 题号强调 ========== */
+        .question {
+            font-weight: bold;
+        }
+
+        /* ========== 打印优化 ========== */
+        @media print {
+            body {
+                background: #fff;
+            }
+            .page {
+                margin: 0;
+                border: none;
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ================= 第1页：知识梳理（几何图形 + 点线面） ================= -->
+<div class="page">
+
+    <h1>七年级上册数学 第四章 几何图形初步</h1>
+    <p style="text-align:center;">知识梳理 · 易错归纳 · 难题汇编</p>
+
+    <h2>一、几何图形</h2>
+
+    <h3>1. 立体图形与平面图形</h3>
+    <ul>
+        <li><b>立体图形：</b>各部分不都在同一平面内，如长方体、球、圆柱、圆锥。</li>
+        <li><b>平面图形：</b>各部分都在同一平面内，如三角形、长方形、圆。</li>
+        <li><b>常见展开图：</b>
+            <ul>
+                <li>正方体：11 种（“1-4-1”“2-3-1”“2-2-2”“3-3”型）</li>
+                <li>圆柱：两个圆 + 一个长方形</li>
+                <li>圆锥：一个圆 + 一个扇形</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h3>2. 从不同方向看</h3>
+    <p>从正面、左面、上面观察同一物体，得到的平面图形可能不同。</p>
+
+    <h2>二、点、线、面、体</h2>
+    <ul>
+        <li><b>体：</b>由面围成。</li>
+        <li><b>面：</b>分为平面和曲面，面与面相交得到线。</li>
+        <li><b>线：</b>分为直线和曲线，线与线相交得到点。</li>
+        <li><b>点：</b>构成图形的基本元素。</li>
+        <li><b>几何变换：</b>
+            <ul>
+                <li>点动成线</li>
+                <li>线动成面</li>
+                <li>面动成体</li>
+            </ul>
+        </li>
+    </ul>
+
+</div>
+
+<!-- ================= 第2页：直线射线线段 + 角 ================= -->
+<div class="page">
+
+    <h2>三、直线、射线、线段</h2>
+    <table>
+        <tr>
+            <th>图形</th>
+            <th>端点个数</th>
+            <th>能否度量</th>
+            <th>表示方法</th>
+        </tr>
+        <tr>
+            <td>直线</td>
+            <td>0</td>
+            <td>否</td>
+            <td>直线 \(l\)、直线 \(AB\)</td>
+        </tr>
+        <tr>
+            <td>射线</td>
+            <td>1</td>
+            <td>否</td>
+            <td>射线 \(OA\)</td>
+        </tr>
+        <tr>
+            <td>线段</td>
+            <td>2</td>
+            <td>是</td>
+            <td>线段 \(a\)、线段 \(AB\)</td>
+        </tr>
+    </table>
+
+    <ul>
+        <li><b>直线公理：</b>两点确定一条直线。</li>
+        <li><b>线段公理：</b>两点之间，线段最短。</li>
+        <li><b>中点：</b>若 \(C\) 是 \(AB\) 中点，则 \(AC=CB=\dfrac{1}{2}AB\)。</li>
+    </ul>
+
+    <h2>四、角</h2>
+    <ul>
+        <li><b>定义：</b>有公共端点的两条射线组成的图形。</li>
+        <li><b>度量：</b>\(1^\circ=60'\)，\(1'=60''\)。</li>
+        <li><b>角平分线：</b>若 \(OC\) 平分 \(\angle AOB\)，则 \(\angle AOC=\angle COB=\dfrac{1}{2}\angle AOB\)。</li>
+        <li><b>余角：</b>和为 \(90^\circ\) 的两角互余。</li>
+        <li><b>补角：</b>和为 \(180^\circ\) 的两角互补。</li>
+        <li><b>性质：</b>同角（或等角）的余角相等；同角（或等角）的补角相等。</li>
+    </ul>
+
+    <h2>五、易错点汇总</h2>
+    <table>
+        <tr>
+            <th>易错点</th>
+            <th>正确做法</th>
+        </tr>
+        <tr>
+            <td>射线表示顺序错误</td>
+            <td>端点必须写在前面（射线 \(OA\)）</td>
+        </tr>
+        <tr>
+            <td>角度换算进率错误</td>
+            <td>牢记 \(1^\circ=60',\;1'=60''\)</td>
+        </tr>
+        <tr>
+            <td>线段、角计算漏情况</td>
+            <td>考虑“在线段上”“在延长线上”等多种位置</td>
+        </tr>
+        <tr>
+            <td>折叠问题中角度关系不清</td>
+            <td>折叠前后对应角相等</td>
+        </tr>
+    </table>
+
+</div>
+
+<!-- ================= 第3页：难题（1–20） ================= -->
+<div class="page">
+
+    <h1>第四章 几何图形初步·较难题汇编（1–20）</h1>
+
+    <h3>（一）立体图形与展开图</h3>
+    <ol>
+        <li class="question">下列图形中，不是正方体表面展开图的是（ ）（“田”字形、“凹”字形）</li>
+        <p><b>答：</b>“田”字形、“凹”字形均不是。</p>
+
+        <li class="question">一个正方体的展开图为“1-4-1”型，与“建”字相对的面上的字是“设”，说明理由。</li>
+        <p><b>答：</b>间隔一个面为对面，“建”对“设”。</p>
+
+        <li class="question">一个几何体从正面、左面、上面看到的形状相同，这个几何体可能是什么？</li>
+        <p><b>答：</b>球、正方体。</p>
+
+        <li class="question">将三角形绕其中一条边旋转一周，得到的几何体是？</li>
+        <p><b>答：</b>圆锥。</p>
+    </ol>
+
+    <h3>（二）点、线、面、体</h3>
+    <ol start="5">
+        <li class="question">流星划过夜空形成亮光，说明什么几何原理？</li>
+        <p><b>答：</b>点动成线。</p>
+
+        <li class="question">汽车雨刷在挡风玻璃上画出扇面，说明什么几何原理？</li>
+        <p><b>答：</b>线动成面。</p>
+
+        <li class="question">一枚硬币旋转形成一个球，说明什么几何原理？</li>
+        <p><b>答：</b>面动成体。</p>
+    </ol>
+
+    <h3>（三）直线、射线、线段</h3>
+    <ol start="8">
+        <li class="question">已知点 A、B、C 在同一直线上，AB=8cm，BC=5cm，求 AC 的长。</li>
+        <p><b>答：</b>C 在线段 AB 上时，AC=3cm；C 在 AB 延长线上时，AC=13cm。</p>
+
+        <li class="question">点 C 是线段 AB 的中点，D 是 BC 的中点，AB=12cm，求 AD 的长。</li>
+        <p><b>答：</b>AC=6cm，CD=3cm，AD=9cm。</p>
+
+        <li class="question">在直线 l 上顺次取 A、B、C，AB=5cm，BC=3cm，O 是 AC 中点，求 OB。</li>
+        <p><b>答：</b>AO=4cm，OB=AB-AO=1cm。</p>
+
+        <li class="question">平面上有四点 A、B、C、D，过任意两点画直线，最多、最少各几条？</li>
+        <p><b>答：</b>最多 6 条（无三点共线），最少 1 条（四点共线）。</p>
+
+        <li class="question">已知 AB=6cm，反向延长 AB 到 C，使 BC=4cm，D 是 BC 中点，求 AD。</li>
+        <p><b>答：</b>AC=10cm，AD=AC-CD=8cm。</p>
+    </ol>
+
+    <h3>（四）角的度量与计算</h3>
+    <ol start="13">
+        <li class="question">计算：\(48^\circ39'+67^\circ41'\)</li>
+        <p><b>答：</b>\(116^\circ20'\)</p>
+
+        <li class="question">计算：\(90^\circ-54^\circ48'6''\)</li>
+        <p><b>答：</b>\(35^\circ11'54''\)</p>
+
+        <li class="question">计算：\(15^\circ24'\times5\)</li>
+        <p><b>答：</b>\(77^\circ\)</p>
+
+        <li class="question">一个角的补角比它的余角的 3 倍少 \(20^\circ\)，求这个角。</li>
+        <p><b>答：</b>设这个角为 \(x\)，则 \(180-x=3(90-x)-20\)，解得 \(x=35^\circ\)。</p>
+
+        <li class="question">已知 \(\angle AOB=80^\circ\)，\(\angle BOC=30^\circ\)，求 \(\angle AOC\)。</li>
+        <p><b>答：</b>OC 在内部时 \(50^\circ\)，在外部时 \(110^\circ\)。</p>
+    </ol>
+
+</div>
+
+<!-- ================= 第4页：难题（21–40） ================= -->
+<div class="page">
+
+    <h1>第四章 几何图形初步·较难题汇编（21–40）</h1>
+
+    <h3>（五）角平分线与角度推理</h3>
+    <ol start="21">
+        <li class="question">已知 OC 平分 \(\angle AOB=70^\circ\)，\(\angle BOD=30^\circ\)，求 \(\angle COD\)。</li>
+        <p><b>答：</b>\(\angle AOC=35^\circ\)，\(\angle COD=65^\circ\)（分类讨论）。</p>
+
+        <li class="question">O 是直线 AB 上一点，OD 平分 \(\angle AOC\)，OE 平分 \(\angle BOC\)，求 \(\angle DOE\)。</li>
+        <p><b>答：</b>\(\angle DOE=90^\circ\)。</p>
+
+        <li class="question">已知 \(\angle AOB=120^\circ\)，OC 在内部，OD、OE 分别平分 \(\angle AOC\)、\(\angle BOC\)，求 \(\angle DOE\)。</li>
+        <p><b>答：</b>\(\angle DOE=60^\circ\)（定值）。</p>
+
+        <li class="question">将长方形纸片沿 EF 折叠，若 \(\angle EFC'=65^\circ\)，求 \(\angle AEF\)。</li>
+        <p><b>答：</b>\(\angle AEF=115^\circ\)。</p>
+
+        <li class="question">O 是直线 AB 上一点，\(\angle AOC=40^\circ\)，OD 平分 \(\angle AOC\)，\(\angle DOE=90^\circ\)，求 \(\angle BOE\)。</li>
+        <p><b>答：</b>\(\angle BOE=70^\circ\)。</p>
+    </ol>
+
+    <h3>（六）综合压轴题</h3>
+    <ol start="26">
+        <li class="question">C 在线段 AB 上，D、E 分别是 AC、BC 中点，AB=10cm，求 DE。</li>
+        <p><b>答：</b>\(DE=\dfrac{AB}{2}=5\text{cm}\)（定值）。</p>
+
+        <li class="question">将长方形纸条折叠，若 \(\angle1=20^\circ\)，求 \(\angle2\)。</li>
+        <p><b>答：</b>\(\angle2=80^\circ\)。</p>
+
+        <li class="question">已知 \(\angle AOB=90^\circ\)，\(\angle COD=90^\circ\)，OM、ON 分别平分 \(\angle AOC\)、\(\angle BOC\)，求 \(\angle MON\)。</li>
+        <p><b>答：</b>\(\angle MON=135^\circ\)。</p>
+
+        <li class="question">点 C 在线段 AB 上，M、N 分别是 AC、BC 中点。（1）AB=10cm，求 MN；（2）AB=a cm，求 MN；（3）若 C 在 AB 延长线上，结论是否变化？</li>
+        <p><b>答：</b>（1）5cm；（2）\(\dfrac{a}{2}\text{cm}\)；（3）不变，仍为 \(\dfrac{AB}{2}\)。</p>
+
+        <li class="question">O 是直线 AB 上一点，OC 为射线，OM、ON 分别平分 \(\angle AOC\)、\(\angle BOC\)，探究 \(\angle MON\) 与 \(\angle AOB\) 的关系。</li>
+        <p><b>答：</b>无论 OC 在内部还是外部，\(\angle MON=\dfrac{1}{2}\angle AOB\)。</p>
+
+        <li class="question">如图，O 是直线 AB 上一点，OF⊥OE，OF 平分 \(\angle AOD\)，试说明 OF 平分 \(\angle AOD\) 的理由。</li>
+        <p><b>答：</b>利用角平分线定义与垂直性质证明。</p>
+
+        <li class="question">已知 \(\angle AOB=\alpha\)，以 O 为顶点作射线 OC，OM、ON 分别平分 \(\angle AOC\)、\(\angle BOC\)，用含 \(\alpha\) 的代数式表示 \(\angle MON\)。</li>
+        <p><b>答：</b>\(\angle MON=\dfrac{\alpha}{2}\)。</p>
+
+        <li class="question">如图，O 是直线 AB 上一点，\(\angle AOC=30^\circ\)，\(\angle BOD=60^\circ\)，OM、ON 分别平分 \(\angle AOC\)、\(\angle BOD\)，求 \(\angle MON\)。</li>
+        <p><b>答：</b>分情况讨论，结果为 \(135^\circ\) 或 \(45^\circ\)。</p>
+
+        <li class="question">一个角的余角是它的补角的 \(\dfrac{1}{4}\)，求这个角。</li>
+        <p><b>答：</b>设这个角为 \(x\)，则 \(90-x=\dfrac{1}{4}(180-x)\)，解得 \(x=60^\circ\)。</p>
+
+        <li class="question">钟表上 3:15 时，时针与分针的夹角是多少度？</li>
+        <p><b>答：</b>时针每分钟走 \(0.5^\circ\)，分针每分钟走 \(6^\circ\)，夹角为 \(7.5^\circ\)。</p>
+    </ol>
+
+    <h2>六、本章思想方法</h2>
+    <ul>
+        <li><b>分类讨论：</b>线段、角的位置不确定时需分类</li>
+        <li><b>方程思想：</b>用代数方法解几何计算题</li>
+        <li><b>整体思想：</b>不求局部，整体代入求值</li>
+        <li><b>转化思想：</b>几何问题代数化</li>
+    </ul>
+
+</div>
+
+</body>
+</html>

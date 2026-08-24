@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>七年级上册数学 第三章 一元一次方程</title>
+
+    <!-- MathJax 数学公式 -->
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+    <style>
+        /* ========== A4 页面基础 ========== */
+        body {
+            background: #fff;
+            color: #000;
+            font-family: "SimSun", "Songti SC", serif;
+            margin: 0;
+            padding: 0;
+        }
+        .page {
+            width: 210mm;
+            min-height: 297mm;
+            padding: 20mm;
+            margin: auto;
+            box-sizing: border-box;
+            page-break-after: always;
+        }
+
+        /* ========== 标题样式 ========== */
+        h1 {
+            text-align: center;
+            font-size: 22pt;
+            margin-bottom: 10pt;
+        }
+        h2 {
+            font-size: 16pt;
+            margin-top: 18pt;
+            margin-bottom: 8pt;
+            border-left: 6pt solid #000;
+            padding-left: 6pt;
+        }
+        h3 {
+            font-size: 13pt;
+            margin-top: 12pt;
+            margin-bottom: 6pt;
+        }
+
+        /* ========== 正文与列表 ========== */
+        p {
+            font-size: 11pt;
+            line-height: 1.6;
+            margin: 4pt 0;
+            text-align: justify;
+        }
+        ul, ol {
+            margin: 4pt 0 4pt 24pt;
+        }
+        li {
+            font-size: 11pt;
+            line-height: 1.6;
+        }
+
+        /* ========== 表格 ========== */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 8pt 0;
+            font-size: 10.5pt;
+        }
+        table, th, td {
+            border: 1px solid #000;
+        }
+        th, td {
+            padding: 4pt;
+            text-align: left;
+        }
+
+        /* ========== 题号强调 ========== */
+        .question {
+            font-weight: bold;
+        }
+
+        /* ========== 打印优化 ========== */
+        @media print {
+            body {
+                background: #fff;
+            }
+            .page {
+                margin: 0;
+                border: none;
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ================= 第1页：知识梳理（概念 + 解法） ================= -->
+<div class="page">
+
+    <h1>七年级上册数学 第三章 一元一次方程</h1>
+    <p style="text-align:center;">知识梳理 · 易错归纳 · 难题汇编</p>
+
+    <h2>一、从算式到方程</h2>
+    <ul>
+        <li><b>方程：</b>含有未知数的等式。</li>
+        <li><b>一元一次方程：</b>只含一个未知数，未知数的次数都是 1，等号两边都是整式。</li>
+        <li><b>标准形式：</b>\(ax+b=0\;(a\neq0)\)</li>
+        <li><b>方程的解：</b>使方程左右两边相等的未知数的值。</li>
+        <li><b>列方程的一般步骤：</b>设未知数 → 找等量关系 → 列出方程。</li>
+    </ul>
+
+    <h2>二、解一元一次方程的步骤</h2>
+    <p>一般步骤：<b>去分母 → 去括号 → 移项 → 合并同类项 → 系数化为 1</b></p>
+
+    <table>
+        <tr>
+            <th>步骤</th>
+            <th>要点说明</th>
+        </tr>
+        <tr>
+            <td>去分母</td>
+            <td>两边同乘各分母的最小公倍数，不含分母的项也要乘</td>
+        </tr>
+        <tr>
+            <td>去括号</td>
+            <td>括号前是“−”号，括号内各项变号</td>
+        </tr>
+        <tr>
+            <td>移项</td>
+            <td>含未知数的项移到一边，常数项移到另一边，<b>移项要变号</b></td>
+        </tr>
+        <tr>
+            <td>合并同类项</td>
+            <td>化为 \(ax=b\) 的形式</td>
+        </tr>
+        <tr>
+            <td>系数化为 1</td>
+            <td>两边同除以 \(a\;(a\neq0)\)</td>
+        </tr>
+    </table>
+
+    <h2>三、实际问题与一元一次方程</h2>
+    <ul>
+        <li><b>行程问题：</b>相遇 \(s_{\text{甲}}+s_{\text{乙}}=s_{\text{总}}\)；追及 \(s_{\text{快}}-s_{\text{慢}}=s_{\text{差}}\)</li>
+        <li><b>工程问题：</b>工作总量 = 效率 × 时间，常设总量为 1</li>
+        <li><b>利润问题：</b>利润 = 售价 − 进价；利润率 = \(\dfrac{\text{利润}}{\text{进价}}\times100\%\)</li>
+        <li><b>数字问题：</b>两位数 = \(10a+b\)；三位数 = \(100a+10b+c\)</li>
+        <li><b>方案决策：</b>列出不同方案表达式，比较大小</li>
+    </ul>
+
+</div>
+
+<!-- ================= 第2页：易错点 + 难题（1–15） ================= -->
+<div class="page">
+
+    <h1>第三章 一元一次方程·较难题汇编（1–15）</h1>
+
+    <h3>（一）方程概念与解的理解</h3>
+    <ol>
+        <li class="question">若关于 \(x\) 的方程 \((m-2)x^{|m-1|}+3=0\) 是一元一次方程，求 \(m\)。</li>
+        <p><b>解：</b>\(|m-1|=1\Rightarrow m=0\) 或 \(2\)，又 \(m-2\neq0\)，故 \(m=0\)。</p>
+
+        <li class="question">已知 \(x=2\) 是方程 \(2x+a=7\) 的解，求 \(a\)。</li>
+        <p><b>解：</b>\(4+a=7\Rightarrow a=3\)。</p>
+
+        <li class="question">若关于 \(x\) 的方程 \(2x+3k=5\) 的解是非负数，求 \(k\) 的取值范围。</li>
+        <p><b>解：</b>\(x=\dfrac{5-3k}{2}\ge0\Rightarrow k\le\dfrac{5}{3}\)。</p>
+    </ol>
+
+    <h3>（二）含参方程与整数解</h3>
+    <ol start="4">
+        <li class="question">解关于 \(x\) 的方程：\(ax+3=2x-1\)。</li>
+        <p><b>解：</b>\((a-2)x=-4\)，当 \(a\neq2\) 时，\(x=\dfrac{-4}{a-2}\)；当 \(a=2\) 时，无解。</p>
+
+        <li class="question">若方程 \(3x-2k=4(x-k)+1\) 的解为 \(x=2\)，求 \(k\)。</li>
+        <p><b>解：</b>代入得 \(k=1\)。</p>
+
+        <li class="question">关于 \(x\) 的方程 \(mx+2=3x-1\) 有唯一解，求 \(m\) 的范围。</li>
+        <p><b>解：</b>\((m-3)x=-3\)，有唯一解则 \(m\neq3\)。</p>
+
+        <li class="question">若关于 \(x\) 的方程 \(2x-3=mx\) 的解为整数，求整数 \(m\) 的可能值。</li>
+        <p><b>解：</b>\(x=\dfrac{3}{2-m}\)，\(2-m=\pm1,\pm3\)，得 \(m=-1,1,3,5\)。</p>
+    </ol>
+
+    <h3>（三）解方程（含分数、小数）</h3>
+    <ol start="8">
+        <li class="question">解方程：\(\dfrac{2x-1}{3}=\dfrac{x+2}{2}-1\)。</li>
+        <p><b>解：</b>去分母得 \(4x-2=3x+6-6\Rightarrow x=2\)。</p>
+
+        <li class="question">解方程：\(x-\dfrac{x-1}{2}=2-\dfrac{x+2}{3}\)。</li>
+        <p><b>解：</b>\(x=1\)。</p>
+
+        <li class="question">解方程：\(\dfrac{x-1}{0.2}-\dfrac{x+1}{0.5}=2\)。</li>
+        <p><b>解：</b>化为整数系数得 \(x=3\)。</p>
+
+        <li class="question">解方程：\(0.5x-0.7=6.5-1.3x\)。</li>
+        <p><b>解：</b>\(x=4\)。</p>
+
+        <li class="question">解方程：\(3(x-2)+1=x-(2x-1)\)。</li>
+        <p><b>解：</b>\(x=3\)。</p>
+    </ol>
+
+</div>
+
+<!-- ================= 第3页：应用题（16–30） ================= -->
+<div class="page">
+
+    <h1>第三章 一元一次方程·较难题汇编（16–30）</h1>
+
+    <h3>（四）基础应用题</h3>
+    <ol start="16">
+        <li class="question">某商品进价为 120 元，标价 180 元，打八折销售，求利润率。</li>
+        <p><b>解：</b>售价 144 元，利润 24 元，利润率 \(20\%\)。</p>
+
+        <li class="question">一件衣服按标价八折出售，仍可获利 20%，若进价为 200 元，求标价。</li>
+        <p><b>解：</b>设标价为 \(x\)，则 \(0.8x=240\Rightarrow x=300\) 元。</p>
+
+        <li class="question">A、B 两地相距 360 km，甲、乙两车同时从 A、B 相向而行，甲速 60 km/h，乙速 40 km/h，几小时相遇？</li>
+        <p><b>解：</b>\(60t+40t=360\Rightarrow t=3.6\) 小时。</p>
+
+        <li class="question">一项工程，甲单独做需 10 天，乙单独做需 15 天，两人合作几天完成？</li>
+        <p><b>解：</b>\(\dfrac{1}{10}+\dfrac{1}{15}=\dfrac{1}{6}\)，需 6 天。</p>
+
+        <li class="question">一个两位数，十位数字比个位数字的 2 倍少 3，交换后新数比原数大 27，求原数。</li>
+        <p><b>解：</b>设个位为 \(x\)，则 \(10(2x-3)+x+27=10x+2x-3\Rightarrow x=6\)，原数为 96。</p>
+    </ol>
+
+    <h3>（五）综合应用题</h3>
+    <ol start="21">
+        <li class="question">某商店卖两件衣服，每件售价 60 元，一件盈利 20%，另一件亏损 20%，总体盈亏如何？</li>
+        <p><b>解：</b>成本分别为 50 元和 75 元，总成本 125 元，总售价 120 元，<b>亏损 5 元</b>。</p>
+
+        <li class="question">一列火车长 200 m，以 20 m/s 的速度匀速通过一座长 1800 m 的桥，求所需时间。</li>
+        <p><b>解：</b>\((200+1800)\div20=100\) 秒。</p>
+
+        <li class="question">某车间有 28 名工人，生产螺栓和螺母，每人每天生产螺栓 12 个或螺母 18 个，如何分配使 1 个螺栓配 2 个螺母？</li>
+        <p><b>解：</b>设 \(x\) 人生产螺栓，则 \(2\times12x=18(28-x)\Rightarrow x=12\)，12 人生产螺栓，16 人生产螺母。</p>
+
+        <li class="question">某公司租车：甲方案月租 300 元，每公里另付 0.5 元；乙方案无月租，每公里 1 元。行驶多少公里时费用相同？</li>
+        <p><b>解：</b>设行驶 \(x\) 公里，\(300+0.5x=x\Rightarrow x=600\) 公里。</p>
+
+        <li class="question">某工厂计划生产一批零件，若每天生产 20 个，到期差 100 个；若每天生产 25 个，到期超产 50 个，求计划天数和总数。</li>
+        <p><b>解：</b>设计划 \(x\) 天，\(20x+100=25x-50\Rightarrow x=30\)，总数 700 个。</p>
+    </ol>
+
+</div>
+
+<!-- ================= 第4页：压轴题 + 易错点 ================= -->
+<div class="page">
+
+    <h1>第三章 一元一次方程·压轴题（31–40）</h1>
+
+    <ol start="31">
+        <li class="question">已知关于 \(x\) 的方程 \(\dfrac{x}{2}+m=3(x-1)+1\) 的解是正整数，求整数 \(m\) 的最大值。</li>
+        <p><b>解：</b>化简得 \(x=\dfrac{2m+4}{5}\)，当 \(m=3\) 时，\(x=2\)，最大值为 \(3\)。</p>
+
+        <li class="question">若 \(|2x-1|+(3y+2)^2=0\)，求方程 \(x+ky=5\) 中 \(k\) 的值。</li>
+        <p><b>解：</b>\(x=\dfrac{1}{2},y=-\dfrac{2}{3}\)，代入得 \(k=-6\)。</p>
+
+        <li class="question">已知方程 \(ax+b=0\) 的解为 \(x=2\)，求方程 \(a(x-1)+b=0\) 的解。</li>
+        <p><b>解：</b>由 \(2a+b=0\Rightarrow b=-2a\)，代入得 \(x=3\)。</p>
+
+        <li class="question">某商店将 VCD 按进价提高 35% 定价，再“九折酬宾，外送 50 元车费”，每台仍获利 208 元，求进价。</li>
+        <p><b>解：</b>设进价 \(x\) 元，\(1.35x\times0.9-50-x=208\Rightarrow x=1200\) 元。</p>
+
+        <li class="question">甲、乙两仓共存粮 450 吨，从甲仓运出 60%，从乙仓运出 40%，乙仓余粮比甲仓多 30 吨，求原存粮。</li>
+        <p><b>解：</b>设甲仓 \(x\) 吨，则 \(0.4(450-x)-0.4x=30\Rightarrow x=150\)，甲 150 吨，乙 300 吨。</p>
+
+        <li class="question">已知关于 \(x\) 的方程 \(3x-2=a(x+1)\) 无解，求 \(a\)。</li>
+        <p><b>解：</b>整理得 \((3-a)x=a+2\)，无解则 \(3-a=0\) 且 \(a+2\neq0\Rightarrow a=3\)。</p>
+
+        <li class="question">小明买笔记本和钢笔共 8 件，花费 25 元，笔记本 2 元/本，钢笔 5 元/支，求各买多少？</li>
+        <p><b>解：</b>设笔记本 \(x\) 本，则 \(2x+5(8-x)=25\Rightarrow x=5\)，笔记本 5 本，钢笔 3 支。</p>
+
+        <li class="question">甲、乙从同一地点同向而行，甲速 5 km/h，乙速 3 km/h，甲晚出发 2 小时，几小时追上乙？</li>
+        <p><b>解：</b>\(5t=3(t+2)\Rightarrow t=3\) 小时。</p>
+
+        <li class="question">某书店“买三赠一”，小明买 12 本书，平均每本便宜 2 元，求原价。</li>
+        <p><b>解：</b>设原价 \(x\) 元，则 \(12x-9x=24\Rightarrow x=8\) 元。</p>
+
+        <li class="question">某商店促销：购物满 200 元减 50 元，小明实付 170 元，求标价。</li>
+        <p><b>解：</b>\(x-50=170\Rightarrow x=220\) 元。</p>
+    </ol>
+
+    <h2>四、易错点汇总表</h2>
+    <table>
+        <tr>
+            <th>易错点</th>
+            <th>正确做法</th>
+        </tr>
+        <tr>
+            <td>去分母漏乘常数项</td>
+            <td>每一项都要乘最小公倍数</td>
+        </tr>
+        <tr>
+            <td>移项不变号</td>
+            <td>移项必须改变符号</td>
+        </tr>
+        <tr>
+            <td>忽略 \(a\neq0\)</td>
+            <td>系数化为 1 时确保除数不为 0</td>
+        </tr>
+        <tr>
+            <td>设未知数不规范</td>
+            <td>明确写出“设……为 \(x\)”</td>
+        </tr>
+        <tr>
+            <td>应用题解后不检验</td>
+            <td>检验是否符合实际意义</td>
+        </tr>
+    </table>
+
+</div>
+
+</body>
+</html>

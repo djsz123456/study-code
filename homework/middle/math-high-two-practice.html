@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>人教版高中数学必修第二册专项训练（填空+计算·中高难度）</title>
+    <!-- KaTeX CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+    <style>
+        @page {
+            margin: 2cm;
+            size: A4;
+        }
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", "STSong", serif;
+            line-height: 1.8;
+            color: #222;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 20px;
+            background: #fff;
+            font-size: 11pt;
+        }
+        .header {
+            text-align: center;
+            border-bottom: 3px double #333;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 20pt;
+            letter-spacing: 6px;
+        }
+        .header .subtitle {
+            margin-top: 8px;
+            font-size: 11pt;
+            color: #555;
+        }
+        .info-bar {
+            display: flex;
+            justify-content: space-between;
+            margin: 15px 0;
+            padding: 8px 12px;
+            background: #f5f5f5;
+            border-left: 4px solid #333;
+            font-size: 10pt;
+        }
+        .section-title {
+            font-size: 14pt;
+            font-weight: bold;
+            margin: 25px 0 15px 0;
+            padding: 8px 15px;
+            background: linear-gradient(to right, #333, #666);
+            color: white;
+            border-radius: 3px;
+        }
+        .subsection {
+            font-size: 12pt;
+            font-weight: bold;
+            margin: 20px 0 10px 0;
+            padding-left: 10px;
+            border-left: 3px solid #666;
+        }
+        .chapter-label {
+            display: inline-block;
+            background: #333;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 3px;
+            font-size: 10pt;
+            margin-right: 6px;
+            vertical-align: middle;
+        }
+        .problem-list {
+            counter-reset: problem;
+        }
+        .problem {
+            margin: 10px 0;
+            padding-left: 5px;
+            position: relative;
+            text-align: justify;
+        }
+        .problem::before {
+            counter-increment: problem;
+            content: counter(problem) ". ";
+            font-weight: bold;
+            margin-right: 4px;
+            color: #222;
+        }
+        .answer-section {
+            margin-top: 40px;
+            page-break-before: always;
+        }
+        .answer-list {
+            column-count: 2;
+            column-gap: 30px;
+            counter-reset: answer;
+        }
+        .answer-item {
+            break-inside: avoid;
+            margin: 6px 0;
+            padding-left: 5px;
+            text-align: justify;
+        }
+        .answer-item::before {
+            counter-increment: answer;
+            content: counter(answer) ". ";
+            font-weight: bold;
+            color: #0066cc;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 15px;
+            border-top: 1px solid #ccc;
+            font-size: 9pt;
+            color: #777;
+        }
+        hr.section-divider {
+            border: none;
+            border-top: 1px dashed #999;
+            margin: 30px 0;
+        }
+        hr.chapter-break {
+            border: none;
+            border-top: 2px solid #333;
+            margin: 40px 0;
+            page-break-after: avoid;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+            font-size: 10pt;
+        }
+        table, th, td {
+            border: 1px solid #333;
+        }
+        th, td {
+            padding: 6px 8px;
+            text-align: center;
+        }
+        .katex {
+            font-size: 1em !important;
+        }
+        .katex-display {
+            margin: 0.5em 0 !important;
+        }
+        @media print {
+            body {
+                padding: 0;
+                font-size: 10.5pt;
+            }
+            .section-title {
+                background: #333 !important;
+                color: white !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .info-bar {
+                background: #f5f5f5 !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .answer-section {
+                page-break-before: always;
+            }
+            .answer-item {
+                break-inside: avoid;
+            }
+            .chapter-label {
+                background: #333 !important;
+                color: white !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            hr.chapter-break {
+                page-break-after: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>人教版高中数学必修第二册专项训练</h1>
+    <div class="subtitle">（填空题 + 计算/解答题 · 中等 &amp; 高等难度）</div>
+</div>
+
+<div class="info-bar">
+    <span>📚 适用：高中数学必修第二册（2019 新课标版）</span>
+    <span>⏱ 建议用时：180 分钟</span>
+    <span>📝 总分：200 分</span>
+</div>
+
+<div class="info-bar">
+    <span>题型说明：无选择题，共 200 题（填空 120 道 + 计算解答 80 道）</span>
+    <span>难度：⭐⭐⭐☆☆ ～ ⭐⭐⭐⭐⭐</span>
+</div>
+
+<div class="info-bar">
+    <span><span class="chapter-label">第六章</span>平面向量</span>
+    <span><span class="chapter-label">第七章</span>复数</span>
+    <span><span class="chapter-label">第八章</span>立体几何初步</span>
+    <span><span class="chapter-label">第九章</span>统计</span>
+    <span><span class="chapter-label">第十章</span>概率</span>
+    <span><span class="chapter-label">第十一章</span>空间向量与立体几何</span>
+</div>
+
+<!-- ===== 第一部分：填空题 ===== -->
+<div class="section-title">第一部分　填空题（共 120 小题）</div>
+
+<div class="subsection">第六章　平面向量（1–25）</div>
+<div class="problem-list">
+<div class="problem">已知向量 $\vec{a}=(3,-2)$，$\vec{b}=(-1,4)$，则 $2\vec{a}-3\vec{b}=$ \_\_\_\_\_\_。</div>
+<div class="problem">若 $\vec{a}=(2,m)$，$\vec{b}=(3,-1)$，且 $\vec{a}\parallel\vec{b}$，则 $m=$ \_\_\_\_\_\_。</div>
+<div class="problem">若 $\vec{a}=(1,2)$，$\vec{b}=(x,1)$，且 $\vec{a}\perp\vec{b}$，则 $x=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $|\vec{a}|=3$，$|\vec{b}|=4$，$\vec{a}$ 与 $\vec{b}$ 夹角为 $120^\circ$，则 $\vec{a}\cdot\vec{b}=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $\vec{a}=(1,1)$，$\vec{b}=(2,-1)$，则 $\vec{a}$ 在 $\vec{b}$ 上的投影数量为 \_\_\_\_\_\_。</div>
+<div class="problem">若 $|\vec{a}+\vec{b}|=5$，$|\vec{a}-\vec{b}|=3$，则 $\vec{a}\cdot\vec{b}=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $\vec{a}=(1,0)$，$\vec{b}=(1,1)$，且 $(k\vec{a}+\vec{b})\perp\vec{a}$，则 $k=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $\triangle ABC$ 中，$D$ 是 $BC$ 中点，若 $\overrightarrow{AB}=\vec{c}$，$\overrightarrow{AC}=\vec{b}$，则 $\overrightarrow{AD}=$ \_\_\_\_\_\_（用 $\vec{b},\vec{c}$ 表示）。</div>
+<div class="problem">已知 $\vec{a}=(3,4)$，则与 $\vec{a}$ 同向的单位向量为 \_\_\_\_\_\_。</div>
+<div class="problem">已知 $|\vec{a}|=2$，$|\vec{b}|=3$，$|\vec{a}-\vec{b}|=\sqrt{7}$，则 $\vec{a}$ 与 $\vec{b}$ 的夹角 $\theta=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知点 $A(1,2)$，$B(3,5)$，$C(4,t)$ 共线，则 $t=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $\vec{a}=(2,3)$，$\vec{b}=(-1,2)$，若 $m\vec{a}+n\vec{b}$ 与 $\vec{a}-2\vec{b}$ 平行，则 $\dfrac{m}{n}=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $\vec{a}=(1,2)$，$\vec{b}=(3,4)$，则 $\cos\langle\vec{a},\vec{b}\rangle=$ \_\_\_\_\_\_。</div>
+<div class="problem">若 $\vec{a}=(1,\sqrt{3})$，则 $\vec{a}$ 的方向角为 \_\_\_\_\_\_。</div>
+<div class="problem">已知 $\vec{a}$，$\vec{b}$ 不共线，若 $k\vec{a}+\vec{b}$ 与 $\vec{a}+k\vec{b}$ 共线，则实数 $k=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $\triangle ABC$ 中，$\overrightarrow{AB}=(2,3)$，$\overrightarrow{BC}=(-1,4)$，则 $\overrightarrow{CA}=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $|\vec{a}|=1$，$|\vec{b}|=2$，$(\vec{a}+2\vec{b})\cdot(2\vec{a}-\vec{b})=0$，则 $\vec{a}\cdot\vec{b}=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知点 $P$ 在线段 $AB$ 上，且 $AP:PB=2:3$，若 $A(1,2)$，$B(6,7)$，则 $P$ 坐标为 \_\_\_\_\_\_。</div>
+<div class="problem">已知 $\vec{e}_1$，$\vec{e}_2$ 为单位正交基底，$\vec{a}=3\vec{e}_1-2\vec{e}_2$，$\vec{b}=-\vec{e}_1+4\vec{e}_2$，则 $\vec{a}\cdot\vec{b}=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $\vec{a}=(2,-1)$，$\vec{b}=(1,3)$，则 $\vec{a}$ 在 $\vec{b}$ 方向上的投影向量为 \_\_\_\_\_\_。</div>
+<div class="problem">若 $|\vec{a}+\vec{b}|=|\vec{a}-\vec{b}|$，则 $\vec{a}$ 与 $\vec{b}$ 的关系为 \_\_\_\_\_\_。</div>
+<div class="problem">已知 $\vec{a}=(1,2)$，$\vec{b}=(2,-1)$，则 $|2\vec{a}-\vec{b}|=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $O$ 为 $\triangle ABC$ 所在平面内一点，且 $\overrightarrow{OA}+\overrightarrow{OB}+\overrightarrow{OC}=\vec{0}$，则 $O$ 为 $\triangle ABC$ 的 \_\_\_\_\_\_ 心。</div>
+<div class="problem">已知 $\vec{a}=(3,0)$，$\vec{b}=(0,4)$，则 $\vec{a}+\vec{b}$ 与 $\vec{a}-\vec{b}$ 的夹角的余弦值为 \_\_\_\_\_\_。</div>
+<div class="problem">已知 $G$ 为 $\triangle ABC$ 重心，则 $\overrightarrow{GA}+\overrightarrow{GB}+\overrightarrow{GC}=$ \_\_\_\_\_\_。</div>
+</div>
+
+<hr class="chapter-break">
+
+<div class="subsection">第七章　复数（26–45）</div>
+<div class="problem-list">
+<div class="problem">已知 $z=3-4i$，则 $|z|=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $z=2+i$，则 $z^2=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $z=\dfrac{1+i}{1-i}$，则 $z=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $z=a+bi$（$a,b\in\mathbb{R}$），若 $z+\bar{z}=4$，$z\cdot\bar{z}=13$，则 $z=$ \_\_\_\_\_\_。</div>
+<div class="problem">复数 $z$ 满足 $(1+i)z=2i$，则 $z=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $z=3+4i$，则 $\dfrac{1}{z}=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $z_1=1+2i$，$z_2=3-4i$，则 $z_1\cdot z_2=$ \_\_\_\_\_\_。</div>
+<div class="problem">若 $z=(m^2-4)+(m+2)i$ 为纯虚数，则实数 $m=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $z=1-2i$，则 $z\cdot\bar{z}+|z|^2=$ \_\_\_\_\_\_。</div>
+<div class="problem">复数 $z$ 在复平面上对应点为 $(2,-1)$，则 $z$ 的共轭复数对应的点位于第 \_\_\_\_\_\_ 象限。</div>
+<div class="problem">已知 $z=i^{2024}+i^{2025}$，则 $|z|=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $z=\dfrac{2-i}{1+2i}$，则 $z$ 的虚部为 \_\_\_\_\_\_。</div>
+<div class="problem">若复数 $z$ 满足 $|z-1|=|z+i|$，则 $z$ 在复平面上对应点的轨迹方程为 \_\_\_\_\_\_。</div>
+<div class="problem">已知 $z=3-2i$，则 $z+\dfrac{10}{z}=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $z_1$，$z_2$ 满足 $|z_1|=|z_2|=1$，$z_1+z_2=1$，则 $z_1\cdot z_2=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $z=a+bi$，若 $\dfrac{z}{1+i}$ 为纯虚数，则 $a,b$ 满足的关系为 \_\_\_\_\_\_。</div>
+<div class="problem">已知 $z=1+i$，则 $(z-1)^{2024}=$ \_\_\_\_\_\_。</div>
+<div class="problem">若 $z$ 满足 $z+\dfrac{4}{z}\in\mathbb{R}$ 且 $|z-2|=2$，则 $z=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $z_1=2+i$，$z_2=1-3i$，则 $\dfrac{z_1}{z_2}$ 的模为 \_\_\_\_\_\_。</div>
+<div class="problem">已知 $z=\cos\theta+i\sin\theta$，则 $z^n=$ \_\_\_\_\_\_（用 $\theta$ 表示，棣莫弗公式）。</div>
+</div>
+
+<hr class="chapter-break">
+
+<div class="subsection">第八章　立体几何初步（46–95）</div>
+<div class="problem-list">
+<div class="problem">已知正方体的棱长为 $2$，则其体对角线长为 \_\_\_\_\_\_。</div>
+<div class="problem">已知正三棱柱的底面边长为 $2$，高为 $3$，则其体积为 \_\_\_\_\_\_。</div>
+<div class="problem">已知圆柱的底面半径为 $2$，高为 $3$，则其侧面积为 \_\_\_\_\_\_。</div>
+<div class="problem">圆锥的底面半径为 $3$，母线长为 $5$，则其体积为 \_\_\_\_\_\_。</div>
+<div class="problem">球的半径为 $3$，则其表面积为 \_\_\_\_\_\_，体积为 \_\_\_\_\_\_。</div>
+<div class="problem">已知长方体的长宽高之比为 $2:1:1$，体对角线长为 $\sqrt{6}$，则长方体的体积为 \_\_\_\_\_\_。</div>
+<div class="problem">正六棱柱的底面边长为 $2$，高为 $4$，则其体积为 \_\_\_\_\_\_。</div>
+<div class="problem">圆台的上底面半径为 $1$，下底面半径为 $2$，高为 $3$，则其体积为 \_\_\_\_\_\_。</div>
+<div class="problem">已知正四面体的棱长为 $a$，则其高为 \_\_\_\_\_\_。</div>
+<div class="problem">已知直棱柱的侧棱长为 $4$，底面是边长为 $3$ 的正三角形，则其表面积为 \_\_\_\_\_\_。</div>
+<div class="problem">已知球 $O$ 的截面圆半径为 $2$，球心到截面的距离为 $1$，则球 $O$ 的半径为 \_\_\_\_\_\_。</div>
+<div class="problem">已知三棱锥 $P-ABC$ 中，$PA\perp$ 底面 $ABC$，$AB=AC=2$，$PA=3$，$\angle BAC=90^\circ$，则三棱锥的体积为 \_\_\_\_\_\_。</div>
+<div class="problem">已知正四棱锥的底面边长为 $4$，高为 $3$，则其侧面积为 \_\_\_\_\_\_。</div>
+<div class="problem">已知圆柱的侧面展开图是一个边长为 $4\pi$ 的正方形，则圆柱的体积为 \_\_\_\_\_\_。</div>
+<div class="problem">已知圆锥的轴截面是等边三角形，边长为 $4$，则圆锥的表面积为 \_\_\_\_\_\_。</div>
+<div class="problem">已知两个球的半径比为 $2:3$，则它们的表面积比为 \_\_\_\_\_\_，体积比为 \_\_\_\_\_\_。</div>
+<div class="problem">已知正三棱台的上下底面边长分别为 $2$ 和 $4$，高为 $2$，则其体积为 \_\_\_\_\_\_。</div>
+<div class="problem">已知正八面体的棱长为 $2$，则其体积为 \_\_\_\_\_\_。</div>
+<div class="problem">已知直三棱柱 $ABC-A_1B_1C_1$ 中，$AB=3$，$AC=4$，$BC=5$，$AA_1=2$，则其外接球半径为 \_\_\_\_\_\_。</div>
+<div class="problem">已知正四面体的棱长为 $2$，则其内切球半径为 \_\_\_\_\_\_。</div>
+<div class="problem">已知圆锥的底面半径为 $r$，高为 $h$，则圆锥内接于球时，球的半径为 \_\_\_\_\_\_。</div>
+<div class="problem">已知正四棱柱的底面边长为 $2$，体对角线与底面所成角为 $60^\circ$，则棱柱的高为 \_\_\_\_\_\_。</div>
+<div class="problem">已知正三棱锥的底面边长为 $6$，侧棱长为 $5$，则其体积为 \_\_\_\_\_\_。</div>
+<div class="problem">已知半球的内接圆柱的轴截面是正方形，则圆柱与半球的体积比为 \_\_\_\_\_\_。</div>
+<div class="problem">已知正十二面体的体积为 $V$，则其表面积为 \_\_\_\_\_\_（用棱长 $a$ 表示，公式直接写）。</div>
+<div class="problem">已知直线 $l\perp$ 平面 $\alpha$，直线 $m\subset\alpha$，则 $l$ 与 $m$ 的位置关系为 \_\_\_\_\_\_。</div>
+<div class="problem">已知平面 $\alpha\cap\beta=l$，直线 $a\subset\alpha$，$a\perp l$，且 $a\perp\beta$，则 $\alpha$ 与 $\beta$ 的位置关系为 \_\_\_\_\_\_。</div>
+<div class="problem">已知 $a\parallel b$，$a\perp\alpha$，则 $b$ 与 $\alpha$ 的位置关系为 \_\_\_\_\_\_。</div>
+<div class="problem">已知 $a\subset\alpha$，$b\subset\beta$，$\alpha\parallel\beta$，则 $a$ 与 $b$ 的位置关系为 \_\_\_\_\_\_。</div>
+<div class="problem">已知 $PA\perp$ 矩形 $ABCD$ 所在平面，$PA=AB=2$，$AD=4$，则 $PC$ 的长为 \_\_\_\_\_\_。</div>
+<div class="problem">已知直二面角 $\alpha-l-\beta$，$A\in\alpha$，$B\in\beta$，$AC\perp l$ 于 $C$，$BD\perp l$ 于 $D$，$AC=3$，$BD=4$，$CD=5$，则 $AB=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知正三棱柱 $ABC-A_1B_1C_1$ 中，$AB=2$，$AA_1=3$，则异面直线 $AB_1$ 与 $BC$ 所成角的余弦值为 \_\_\_\_\_\_。</div>
+<div class="problem">已知正四面体 $ABCD$ 的棱长为 $2$，则 $AB$ 与 $CD$ 所成角为 \_\_\_\_\_\_。</div>
+<div class="problem">已知正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为 $2$，则直线 $A_1B$ 与平面 $ACC_1A_1$ 所成角的正弦值为 \_\_\_\_\_\_。</div>
+<div class="problem">已知正四棱锥 $P-ABCD$ 中，底面边长为 $2$，侧棱长为 $\sqrt{6}$，则侧面与底面所成二面角的余弦值为 \_\_\_\_\_\_。</div>
+<div class="problem">已知三棱锥 $P-ABC$ 中，$PA\perp PB$，$PB\perp PC$，$PC\perp PA$，$PA=PB=PC=2$，则 $AB$ 与 $PC$ 所成角的余弦值为 \_\_\_\_\_\_。</div>
+<div class="problem">已知直三棱柱 $ABC-A_1B_1C_1$ 中，$\angle ABC=90^\circ$，$AB=BC=2$，$CC_1=2$，则二面角 $B-AC-B_1$ 的正切值为 \_\_\_\_\_\_。</div>
+<div class="problem">已知正方体棱长为 $1$，则平面 $A_1BD$ 与平面 $B_1CD_1$ 所成二面角的大小为 \_\_\_\_\_\_。</div>
+<div class="problem">已知正三棱柱 $ABC-A_1B_1C_1$ 中，$AB=2$，$AA_1=4$，则三棱锥 $A_1-ABC$ 的外接球半径为 \_\_\_\_\_\_。</div>
+<div class="problem">已知正四棱锥 $P-ABCD$ 的底面边长为 $2$，高为 $3$，则侧面三角形的高为 \_\_\_\_\_\_。</div>
+<div class="problem">已知圆锥的轴截面顶角为 $120^\circ$，母线长为 $4$，则圆锥的高为 \_\_\_\_\_\_。</div>
+<div class="problem">已知正四棱柱 $ABCD-A_1B_1C_1D_1$ 中，$AB=2$，$AA_1=4$，则异面直线 $A_1B$ 与 $AD_1$ 所成角的余弦值为 \_\_\_\_\_\_。</div>
+<div class="problem">已知正三棱锥 $P-ABC$ 的底面边长为 $2$，侧棱与底面所成角为 $60^\circ$，则棱锥的高为 \_\_\_\_\_\_。</div>
+<div class="problem">已知球 $O$ 的半径为 $R$，则其内接正方体的棱长为 \_\_\_\_\_\_。</div>
+<div class="problem">已知正八面体 $ABCDEF$ 的棱长为 $2$，则相对两个面之间的距离为 \_\_\_\_\_\_。</div>
+<div class="problem">已知正三棱柱 $ABC-A_1B_1C_1$ 中，$AB=2$，$AA_1=3$，则异面直线 $A_1B$ 与 $AC_1$ 所成角的余弦值为 \_\_\_\_\_\_。</div>
+<div class="problem">已知正四棱锥 $P-ABCD$ 的底面边长为 $4$，侧棱长为 $2\sqrt{5}$，则相邻两侧面所成二面角的余弦值为 \_\_\_\_\_\_。</div>
+<div class="problem">已知正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为 $2$，则三棱锥 $A_1-BCD$ 的体积为 \_\_\_\_\_\_。</div>
+<div class="problem">已知正四面体 $ABCD$ 的棱长为 $2$，则平面 $ABC$ 与平面 $ABD$ 所成二面角的余弦值为 \_\_\_\_\_\_。</div>
+<div class="problem">已知直三棱柱 $ABC-A_1B_1C_1$ 中，$AB=AC=2$，$\angle BAC=120^\circ$，$AA_1=3$，则其外接球半径为 \_\_\_\_\_\_。</div>
+</div>
+
+<hr class="chapter-break">
+
+<div class="subsection">第九章　统计（96–110）</div>
+<div class="problem-list">
+<div class="problem">已知一组数据 $2,4,6,8,10$，则其平均数为 \_\_\_\_\_\_，方差为 \_\_\_\_\_\_。</div>
+<div class="problem">已知样本数据 $x_1,x_2,\cdots,x_{10}$ 的平均数为 $5$，则数据 $2x_1+1,2x_2+1,\cdots,2x_{10}+1$ 的平均数为 \_\_\_\_\_\_。</div>
+<div class="problem">已知一组数据的标准差为 $3$，若将每个数据都加上 $5$，则新数据的标准差为 \_\_\_\_\_\_。</div>
+<div class="problem">已知样本 $1,2,3,4,5$ 的第 $60$ 百分位数为 \_\_\_\_\_\_。</div>
+<div class="problem">已知频率分布直方图中，某组的频率为 $0.25$，样本容量为 $200$，则该组的频数为 \_\_\_\_\_\_。</div>
+<div class="problem">已知总体均值为 $50$，标准差为 $10$，现从中抽取容量为 $25$ 的样本，则样本均值的标准差为 \_\_\_\_\_\_。</div>
+<div class="problem">已知一组数据 $x_1,x_2,\cdots,x_n$ 的方差为 $s^2$，则数据 $ax_i+b(i=1,2,\cdots,n)$ 的方差为 \_\_\_\_\_\_。</div>
+<div class="problem">已知总体分为两层，第一层有 $100$ 个个体，均值为 $20$，方差为 $4$；第二层有 $200$ 个个体，均值为 $30$，方差为 $9$。则总体均值为 \_\_\_\_\_\_，总体方差为 \_\_\_\_\_\_。</div>
+<div class="problem">已知相关系数 $r=0.85$，则说明两个变量之间具有 \_\_\_\_\_\_ 的线性相关关系。</div>
+<div class="problem">已知回归直线方程为 $\hat{y}=2x+1$，当 $x=3$ 时，残差为 $-0.5$，则实际观测值 $y=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知决定系数 $R^2=0.92$，则说明回归模型解释了因变量 \_\_\_\_\_\_ % 的变异。</div>
+<div class="problem">已知样本数据 $1,3,5,7,9$，则其四分位数 $Q_1=$ \_\_\_\_\_\_，$Q_3=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知总体服从正态分布 $N(100,10^2)$，从中随机抽取一个容量为 $16$ 的样本，则样本均值服从分布 \_\_\_\_\_\_。</div>
+<div class="problem">已知两个变量的散点图呈现出明显的非线性关系，此时不宜直接使用 \_\_\_\_\_\_ 回归。</div>
+<div class="problem">已知分层抽样中，各层的抽样比均为 $\dfrac{1}{10}$，第一层有 $500$ 人，第二层有 $300$ 人，则总样本量为 \_\_\_\_\_\_。</div>
+</div>
+
+<hr class="chapter-break">
+
+<div class="subsection">第十章　概率（111–120）</div>
+<div class="problem-list">
+<div class="problem">已知随机事件 $A,B$ 互斥，$P(A)=0.3$，$P(B)=0.5$，则 $P(A\cup B)=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $P(A)=0.4$，$P(B)=0.5$，$P(A\cap B)=0.2$，则 $P(A|B)=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知事件 $A,B$ 独立，$P(A)=0.6$，$P(B)=0.3$，则 $P(A\cup B)=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $P(A)=0.5$，$P(B|A)=0.4$，$P(B|\bar{A})=0.3$，则由全概率公式得 $P(B)=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $P(A)=0.4$，$P(B)=0.5$，$P(A|B)=0.6$，则 $P(B|A)=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知随机变量 $X\sim B(10,0.3)$，则 $P(X=3)=$ \_\_\_\_\_\_（用组合数表示即可）。</div>
+<div class="problem">已知 $X\sim B(n,p)$，且 $E(X)=6$，$D(X)=3.6$，则 $n=$ \_\_\_\_\_\_，$p=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $X$ 的分布列为 $P(X=k)=\dfrac{C}{2^k}(k=1,2,3,4)$，则常数 $C=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $X$ 服从超几何分布 $N=20,M=5,n=4$，则 $P(X=2)=$ \_\_\_\_\_\_。</div>
+<div class="problem">已知 $X\sim N(2,3^2)$，则 $P(X<2)=$ \_\_\_\_\_\_，$P(|X-2|<3)=$ \_\_\_\_\_\_（用 $\Phi$ 表示）。</div>
+</div>
+
+<hr class="section-divider">
+
+<!-- ===== 第二部分：计算题与解答题 ===== -->
+<div class="section-title">第二部分　计算题与解答题（共 80 小题）</div>
+
+<div class="subsection">第六章　平面向量（121–135）</div>
+<div class="problem-list">
+<div class="problem">已知 $\vec{a}=(1,2)$，$\vec{b}=(3,-1)$，求 $|\vec{a}+\vec{b}|$ 和 $\vec{a}$ 与 $\vec{b}$ 的夹角余弦值。</div>
+<div class="problem">已知 $\vec{a}$，$\vec{b}$ 满足 $|\vec{a}|=2$，$|\vec{b}|=3$，$\vec{a}$ 与 $\vec{b}$ 夹角为 $60^\circ$，求 $|2\vec{a}-\vec{b}|$。</div>
+<div class="problem">已知向量 $\vec{a}=(1,1)$，$\vec{b}=(2,3)$，若 $k\vec{a}-\vec{b}$ 与 $\vec{a}$ 垂直，求实数 $k$。</div>
+<div class="problem">已知 $\triangle ABC$ 三个顶点为 $A(1,2)$，$B(3,5)$，$C(5,3)$，求 $\overrightarrow{AB}\cdot\overrightarrow{AC}$ 及 $\angle BAC$ 的余弦值。</div>
+<div class="problem">已知 $O$ 为坐标原点，$\overrightarrow{OA}=(3,1)$，$\overrightarrow{OB}=(1,2)$，若点 $P$ 满足 $\overrightarrow{OP}=\lambda\overrightarrow{OA}+\mu\overrightarrow{OB}$ 且 $\lambda+\mu=1$，求点 $P$ 的轨迹方程。</div>
+<div class="problem">已知 $\vec{a}=(3,-1)$，$\vec{b}=(1,2)$，求 $\vec{a}$ 在 $\vec{b}$ 方向上的投影向量。</div>
+<div class="problem">已知 $\vec{a}=(2,3)$，$\vec{b}=(-1,4)$，若 $\vec{c}=m\vec{a}+n\vec{b}$ 与 $\vec{d}=(1,0)$ 是平行的且 $|\vec{c}|=5$，求 $m,n$。</div>
+<div class="problem">已知 $\triangle ABC$ 中，$D$ 为 $BC$ 中点，$E$ 为 $AD$ 中点，用 $\overrightarrow{AB}$，$\overrightarrow{AC}$ 表示 $\overrightarrow{BE}$。</div>
+<div class="problem">已知 $|\vec{a}|=1$，$|\vec{b}|=2$，$\vec{a}$ 与 $\vec{b}$ 不共线，当 $|k\vec{a}+\vec{b}|$ 取最小值时，求 $k$ 的值及此时 $\vec{a}$ 与 $\vec{b}$ 的夹角。</div>
+<div class="problem">已知点 $A(1,0)$，$B(0,2)$，$C(3,4)$，点 $P$ 在直线 $AC$ 上，且 $\overrightarrow{BP}\cdot\overrightarrow{AC}=0$，求 $P$ 点坐标。</div>
+<div class="problem">已知 $\vec{a}=(1,2)$，$\vec{b}=(x,1)$，若 $\vec{a}+2\vec{b}$ 与 $2\vec{a}-\vec{b}$ 垂直，求 $x$ 及 $|\vec{a}+\vec{b}|$。</div>
+<div class="problem">已知非零向量 $\vec{a}$，$\vec{b}$ 满足 $|\vec{a}|=|\vec{b}|=|\vec{a}-\vec{b}|$，求 $\vec{a}$ 与 $\vec{a}+\vec{b}$ 的夹角。</div>
+<div class="problem">已知 $O$ 为 $\triangle ABC$ 内一点，$\overrightarrow{OA}+2\overrightarrow{OB}+3\overrightarrow{OC}=\vec{0}$，求 $\triangle AOB$，$\triangle BOC$，$\triangle COA$ 的面积之比。</div>
+<div class="problem">已知向量 $\vec{a}=(\cos\alpha,\sin\alpha)$，$\vec{b}=(\cos\beta,\sin\beta)$，$|\vec{a}-\vec{b}|=\dfrac{\sqrt{3}}{2}$，求 $\cos(\alpha-\beta)$。</div>
+<div class="problem">已知 $\vec{a}=(1,0)$，$\vec{b}=(1,1)$，对一切实数 $x$，$|x\vec{a}-\vec{b}|\ge|\vec{a}-k\vec{b}|$ 恒成立，求实数 $k$ 的取值范围。</div>
+</div>
+
+<hr class="chapter-break">
+
+<div class="subsection">第七章　复数（136–145）</div>
+<div class="problem-list">
+<div class="problem">已知 $z=1+i$，求 $z^2+\dfrac{4}{z}$ 的值。</div>
+<div class="problem">已知 $z$ 满足 $(1+2i)\bar{z}=4+3i$，求 $z$ 及 $|z|$。</div>
+<div class="problem">已知 $z_1=\dfrac{3}{1-2i}$，$z_2=1+i$，求 $z_1\cdot z_2$ 的模。</div>
+<div class="problem">已知 $z$ 为复数，$(z+i)(\bar{z}-i)=4$，求 $|z|$ 的最大值和最小值。</div>
+<div class="problem">已知 $z=\dfrac{a+2i}{1+i}(a\in\mathbb{R})$ 为纯虚数，求 $a$ 的值及 $|z|$。</div>
+<div class="problem">已知复数 $z_1,z_2$ 满足 $|z_1|=|z_2|=1$，且 $z_1+z_2=\dfrac{1}{2}+\dfrac{\sqrt{3}}{2}i$，求 $z_1\cdot z_2$。</div>
+<div class="problem">已知 $z$ 满足 $z\bar{z}+2i\bar{z}=3+ai(a\in\mathbb{R})$，求 $a$ 的取值范围。</div>
+<div class="problem">已知 $z=\cos\theta+i\sin\theta$，求 $z^n+\dfrac{1}{z^n}$（用 $\theta$ 表示）。</div>
+<div class="problem">已知复数 $z_1,z_2$ 满足 $z_1+z_2=2i$，$|z_1||z_2|=3$，求 $|z_1+z_2|^2+|z_1-z_2|^2$。</div>
+<div class="problem">已知 $z=\dfrac{m^2-m-6}{m+3}+(m^2-2m-15)i$，当 $m$ 为何值时，(1) $z$ 为实数；(2) $z$ 为纯虚数；(3) $z$ 对应的点在第二象限。</div>
+</div>
+
+<hr class="chapter-break">
+
+<div class="subsection">第八章　立体几何初步（146–170）</div>
+<div class="problem-list">
+<div class="problem">已知正三棱柱 $ABC-A_1B_1C_1$ 的底面边长为 $2$，侧棱长为 $4$，求：(1) 该三棱柱的体积；(2) 异面直线 $AB_1$ 与 $BC$ 所成角的余弦值。</div>
+<div class="problem">已知圆锥的底面半径为 $3$，高为 $4$，求：(1) 圆锥的侧面积；(2) 圆锥的内接圆柱（轴截面为正方形）的体积。</div>
+<div class="problem">已知正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为 $2$，求：(1) 三棱锥 $A_1-ABD$ 的体积；(2) 二面角 $A_1-BD-A$ 的正切值。</div>
+<div class="problem">已知正四棱锥 $P-ABCD$ 的底面边长为 $4$，侧棱长为 $2\sqrt{5}$，求：(1) 棱锥的高；(2) 侧面与底面所成二面角的余弦值；(3) 棱锥的体积。</div>
+<div class="problem">已知直三棱柱 $ABC-A_1B_1C_1$ 中，$AB=AC=2$，$\angle BAC=120^\circ$，$AA_1=3$，求：(1) 三棱柱的体积；(2) 异面直线 $BA_1$ 与 $AC_1$ 所成角的余弦值。</div>
+<div class="problem">已知球的半径为 $5$，用一个平面去截球，若截面圆的面积为 $16\pi$，求球心到截面的距离。</div>
+<div class="problem">已知正四面体的棱长为 $2$，求：(1) 正四面体的高；(2) 内切球半径；(3) 外接球半径。</div>
+<div class="problem">已知圆台的上底面半径为 $1$，下底面半径为 $3$，母线长为 $5$，求：(1) 圆台的高；(2) 圆台的侧面积；(3) 圆台的体积。</div>
+<div class="problem">已知直四棱柱 $ABCD-A_1B_1C_1D_1$ 的底面为菱形，$AB=2$，$\angle BAD=60^\circ$，$AA_1=4$，求：(1) 棱柱的表面积；(2) 异面直线 $A_1B$ 与 $AD_1$ 所成角的余弦值。</div>
+<div class="problem">已知三棱锥 $P-ABC$ 中，$PA\perp$ 平面 $ABC$，$AB\perp AC$，$PA=AB=AC=2$，求：(1) 三棱锥的体积；(2) 二面角 $P-BC-A$ 的正切值；(3) $PC$ 与平面 $ABC$ 所成角的正弦值。</div>
+<div class="problem">已知正三棱台 $ABC-A_1B_1C_1$ 的上底面边长为 $2$，下底面边长为 $4$，高为 $3$，求棱台的体积。</div>
+<div class="problem">已知正八面体 $ABCDEF$ 的棱长为 $2$，求：(1) 八面体的体积；(2) 相邻两个面所成二面角的余弦值。</div>
+<div class="problem">已知直三棱柱 $ABC-A_1B_1C_1$ 中，$\angle ABC=90^\circ$，$AB=BC=2$，$AA_1=4$，求：(1) 三棱柱的外接球半径；(2) 点 $C_1$ 到平面 $A_1BC$ 的距离。</div>
+<div class="problem">已知正四棱锥 $P-ABCD$ 的底面边长为 $4$，高为 $6$，过点 $A$ 作与 $PB,PD$ 都平行的平面，求该平面与棱锥相交所得截面的面积。</div>
+<div class="problem">已知正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为 $a$，$M,N$ 分别为 $A_1B_1$ 和 $BB_1$ 的中点，求：(1) 异面直线 $AM$ 与 $CN$ 所成角的余弦值；(2) 直线 $CN$ 与平面 $ABCD$ 所成角的正弦值。</div>
+<div class="problem">已知圆柱底面半径为 $2$，高为 $5$，在圆柱内放入一个球，球与圆柱的侧面及上下底面都相切，求球的表面积与圆柱的体积之比。</div>
+<div class="problem">已知正三棱锥 $P-ABC$ 的底面边长为 $6$，侧棱长为 $5$，求：(1) 棱锥的高；(2) 侧面与底面所成二面角的余弦值；(3) 棱锥的表面积。</div>
+<div class="problem">已知直四棱柱 $ABCD-A_1B_1C_1D_1$ 中，底面 $ABCD$ 为直角梯形，$AD\parallel BC$，$AD\perp AB$，$AD=2$，$AB=BC=4$，$AA_1=3$，求：(1) 棱柱的体积；(2) 二面角 $B_1-AC-B$ 的正切值。</div>
+<div class="problem">已知正四面体 $ABCD$ 的棱长为 $2$，点 $M,N$ 分别为 $AB,CD$ 的中点，求：(1) $MN$ 的长；(2) $MN$ 与 $BC$ 所成角的余弦值。</div>
+<div class="problem">已知圆锥的轴截面为等边三角形，边长为 $6$，在该圆锥内作一内切球，再在球的上方作一圆柱，使圆柱的上底与球相切，下底与圆锥侧面相切，求圆柱的高。</div>
+<div class="problem">已知正三棱柱 $ABC-A_1B_1C_1$ 中，$AB=2$，$AA_1=3$，求：(1) 三棱柱的表面积；(2) 点 $A_1$ 到平面 $BCC_1B_1$ 的距离。</div>
+<div class="problem">已知直三棱柱 $ABC-A_1B_1C_1$ 中，$AB=AC=3$，$BC=4$，$AA_1=5$，求异面直线 $A_1B$ 与 $AC_1$ 所成角的余弦值。</div>
+<div class="problem">已知正四棱锥 $P-ABCD$ 的底面边长为 $2$，侧棱长为 $4$，求：(1) 棱锥的高；(2) 相邻两侧面所成二面角的余弦值。</div>
+<div class="problem">已知球 $O$ 的半径为 $R$，内接长方体的长宽高之比为 $1:2:3$，求长方体的表面积。</div>
+<div class="problem">已知正八面体 $ABCDEF$ 的棱长为 $2$，求：(1) 相对两个顶点间的距离；(2) 八面体的表面积。</div>
+</div>
+
+<hr class="chapter-break">
+
+<div class="subsection">第九章　统计（171–180）</div>
+<div class="problem-list">
+<div class="problem">已知一组数据：$12,15,17,18,20,22,25,28,30,32$。(1) 求这组数据的平均数、方差和标准差；(2) 求第 $25$ 百分位数和第 $75$ 百分位数。</div>
+<div class="problem">已知两组数据：$A$ 组：$1,2,3,4,5$；$B$ 组：$2,4,6,8,10$。比较两组数据的平均数、方差，并说明哪组数据更稳定。</div>
+<div class="problem">已知某工厂生产的零件尺寸服从正态分布 $N(10,0.5^2)$，现随机抽取 $100$ 个零件，求尺寸在 $(9.5,11)$ 之间的零件个数的期望值。</div>
+<div class="problem">已知两个变量 $x,y$ 的观测数据如下：
+<table>
+<tr><th>$x$</th><td>$1$</td><td>$2$</td><td>$3$</td><td>$4$</td><td>$5$</td></tr>
+<tr><th>$y$</th><td>$2$</td><td>$4$</td><td>$5$</td><td>$7$</td><td>$10$</td></tr>
+</table>
+(1) 画出散点图；(2) 求回归直线方程 $\hat{y}=\hat{b}x+\hat{a}$；(3) 预测 $x=6$ 时的 $\hat{y}$ 值。</div>
+<div class="problem">已知总体分为三层，第一层 $N_1=200$，均值 $\mu_1=20$，方差 $\sigma_1^2=4$；第二层 $N_2=300$，均值 $\mu_2=25$，方差 $\sigma_2^2=9$；第三层 $N_3=500$，均值 $\mu_3=30$，方差 $\sigma_3^2=16$。求总体均值和总体方差。</div>
+<div class="problem">已知某次考试的成绩频率分布直方图如下（分组：$[50,60),[60,70),[70,80),[80,90),[90,100]$，频率依次为 $0.1,0.2,0.3,0.3,0.1$）。(1) 求中位数所在的区间；(2) 估计平均分。</div>
+<div class="problem">已知两个变量的相关系数为 $r=0.92$，决定系数 $R^2=0.846$，解释这两个统计量的含义。</div>
+<div class="problem">已知样本数据 $x_1,x_2,\cdots,x_n$ 的平均数为 $\bar{x}=10$，方差为 $s^2=4$。(1) 求数据 $3x_1-2,3x_2-2,\cdots,3x_n-2$ 的平均数和方差；(2) 若从中删除一个数据 $x_n=12$，求剩余数据的平均数和方差。</div>
+<div class="problem">已知对某商品的价格 $x$（元）与销量 $y$（件）进行调查，得到如下数据：
+<table>
+<tr><th>$x$</th><td>$10$</td><td>$12$</td><td>$15$</td><td>$18$</td><td>$20$</td></tr>
+<tr><th>$y$</th><td>$100$</td><td>$85$</td><td>$70$</td><td>$55$</td><td>$45$</td></tr>
+</table>
+求回归直线方程，并分析价格每增加 $1$ 元，销量平均减少多少件。</div>
+<div class="problem">已知某地区居民收入的均值为 $5000$ 元，标准差为 $800$ 元，现用简单随机抽样抽取容量为 $64$ 的样本，求样本均值落在 $(4850,5150)$ 内的概率（用中心极限定理近似）。</div>
+</div>
+
+<hr class="chapter-break">
+
+<div class="subsection">第十章　概率（181–190）</div>
+<div class="problem-list">
+<div class="problem">已知盒子中有 $3$ 个红球和 $2$ 个白球，从中不放回地抽取 $2$ 个球。(1) 求两次都抽到红球的概率；(2) 求至少抽到一个白球的概率。</div>
+<div class="problem">已知 $P(A)=0.4$，$P(B)=0.5$，$P(A|B)=0.6$，求：(1) $P(A\cap B)$；(2) $P(B|A)$；(3) $P(A\cup B)$。</div>
+<div class="problem">已知事件 $A,B$ 独立，$P(A)=0.3$，$P(B)=0.4$，求：(1) $P(A\cap B)$；(2) $P(A\cup B)$；(3) $P(\bar{A}\cap\bar{B})$。</div>
+<div class="problem">已知口袋中有 $5$ 个红球和 $3$ 个蓝球，从中随机抽取 $3$ 个球，设 $X$ 为抽到的红球个数，求 $X$ 的分布列和数学期望。</div>
+<div class="problem">已知 $X\sim B(10,0.3)$，求：(1) $P(X=2)$；(2) $E(X)$；(3) $D(X)$。</div>
+<div class="problem">已知 $X$ 服从泊松分布 $P(\lambda)$，且 $P(X=1)=P(X=2)$，求 $\lambda$ 及 $P(X=0)$。</div>
+<div class="problem">已知 $X\sim N(2,4)$，求：(1) $P(X<2)$；(2) $P(0<X<4)$；(3) $P(|X|>3)$（用 $\Phi$ 表示）。</div>
+<div class="problem">已知箱中有 $6$ 个产品，其中 $2$ 个次品，现逐个不放回抽取，直到抽到次品为止，求抽取次数 $X$ 的分布列和数学期望。</div>
+<div class="problem">已知某射击运动员每次射击命中目标的概率为 $0.8$，现连续射击 $5$ 次，设 $X$ 为命中次数，求：(1) $X$ 的分布列；(2) 至少命中 $3$ 次的概率。</div>
+<div class="problem">已知随机变量 $X$ 的分布列为 $P(X=k)=\dfrac{k}{15}(k=1,2,3,4,5)$，求：(1) $E(X)$；(2) $D(X)$；(3) $P(X>3)$。</div>
+</div>
+
+<hr class="chapter-break">
+
+<div class="subsection">第十一章　空间向量与立体几何（191–200）</div>
+<div class="problem-list">
+<div class="problem">已知正方体 $ABCD-A_1B_1C_1D_1$ 的棱长为 $2$，以 $D$ 为原点，$DA,DC,DD_1$ 分别为 $x,y,z$ 轴正方向建立空间直角坐标系。(1) 写出各顶点的坐标；(2) 求向量 $\overrightarrow{A_1B}$ 与 $\overrightarrow{BC_1}$ 所成角的余弦值；(3) 求证：$A_1B\perp$ 平面 $ACD_1$。</div>
+<div class="problem">已知正三棱柱 $ABC-A_1B_1C_1$ 的底面边长为 $2$，高为 $3$，以 $A$ 为原点，$\overrightarrow{AB}$，$\overrightarrow{AC}$，$\overrightarrow{AA_1}$ 方向建立空间直角坐标系。(1) 写出各顶点坐标；(2) 求平面 $A_1BC$ 的法向量；(3) 求直线 $AA_1$ 与平面 $A_1BC$ 所成角的正弦值。</div>
+<div class="problem">已知三棱锥 $P-ABC$ 中，$PA\perp$ 平面 $ABC$，$AB\perp AC$，$PA=AB=AC=2$。以 $A$ 为原点，$\overrightarrow{AB}$，$\overrightarrow{AC}$，$\overrightarrow{AP}$ 为正方向建立空间直角坐标系。(1) 写出各顶点坐标；(2) 求平面 $PBC$ 的法向量；(3) 求二面角 $A-PB-C$ 的余弦值。</div>
+<div class="problem">已知正四棱锥 $P-ABCD$ 的底面边长为 $2$，高为 $3$，以底面中心 $O$ 为原点，$OA,OB,OP$ 方向为正方向建立空间直角坐标系。(1) 写出各顶点坐标；(2) 求平面 $PAB$ 的法向量；(3) 求侧面 $PAB$ 与底面 $ABCD$ 所成二面角的余弦值。</div>
+<div class="problem">已知直三棱柱 $ABC-A_1B_1C_1$ 中，$AB=AC=2$，$\angle BAC=120^\circ$，$AA_1=3$。以 $A$ 为原点，$\overrightarrow{AB}$，$\overrightarrow{AC}$ 在平面 $ABC$ 内，$\overrightarrow{AA_1}$ 为 $z$ 轴正方向建立空间直角坐标系。(1) 写出各顶点坐标；(2) 求异面直线 $AB_1$ 与 $A_1C$ 所成角的余弦值；(3) 求平面 $ABB_1A_1$ 与平面 $ACC_1A_1$ 所成二面角的余弦值。</div>
+<div class="problem">已知正四棱柱 $ABCD-A_1B_1C_1D_1$ 中，$AB=2$，$AA_1=4$。以 $D$ 为原点，$\overrightarrow{DA}$，$\overrightarrow{DC}$，$\overrightarrow{DD_1}$ 为正方向建立空间直角坐标系。(1) 求平面 $A_1BD$ 的法向量；(2) 求直线 $A_1B$ 与平面 $A_1BD$ 所成角的正弦值；(3) 求点 $C$ 到平面 $A_1BD$ 的距离。</div>
+<div class="problem">已知正三棱台 $ABC-A_1B_1C_1$ 的上底面边长为 $2$，下底面边长为 $4$，高为 $3$。以下底面中心 $O$ 为原点，$OA$ 方向为 $x$ 轴正方向，高所在直线为 $z$ 轴建立空间直角坐标系。(1) 写出各顶点坐标；(2) 求侧面 $BCC_1B_1$ 所在平面的法向量；(3) 求侧面与下底面所成二面角的余弦值。</div>
+<div class="problem">已知正八面体 $ABCDEF$ 的棱长为 $2$，$A,B,C,D$ 在同一平面内且构成正方形，$E,F$ 在正方形两侧。以正方形中心 $O$ 为原点建立空间直角坐标系。(1) 写出各顶点坐标；(2) 求平面 $ABE$ 与平面 $BCE$ 所成二面角的余弦值；(3) 求 $EF$ 与平面 $ABCD$ 所成角的正弦值。</div>
+<div class="problem">已知直四棱柱 $ABCD-A_1B_1C_1D_1$ 的底面为菱形，$AB=2$，$\angle BAD=60^\circ$，$AA_1=4$。以 $A$ 为原点，$\overrightarrow{AB}$，$\overrightarrow{AD}$，$\overrightarrow{AA_1}$ 为正方向建立空间直角坐标系。(1) 写出各顶点坐标；(2) 求平面 $A_1BD$ 的法向量；(3) 求二面角 $B_1-BD-A_1$ 的余弦值。</div>
+<div class="problem">已知正四面体 $ABCD$ 的棱长为 $2$，以底面 $BCD$ 的中心 $O$ 为原点，建立适当的坐标系。(1) 写出各顶点坐标；(2) 求平面 $ABC$ 与平面 $ABD$ 所成二面角的余弦值；(3) 求点 $A$ 到平面 $BCD$ 的距离。</div>
+</div>
+
+<!-- ===== 参考答案 ===== -->
+<div class="answer-section">
+    <div class="section-title">参考答案</div>
+    
+    <div class="subsection">填空题答案（1–120）</div>
+    <div class="answer-list">
+        <div class="answer-item">$(9,-16)$</div>
+        <div class="answer-item">$-\dfrac{2}{3}$</div>
+        <div class="answer-item">$-\dfrac{1}{2}$</div>
+        <div class="answer-item">$-6$</div>
+        <div class="answer-item">$\dfrac{\sqrt{5}}{5}$</div>
+        <div class="answer-item">$4$</div>
+        <div class="answer-item">$-\dfrac{1}{2}$</div>
+        <div class="answer-item">$\dfrac{\vec{b}+\vec{c}}{2}$</div>
+        <div class="answer-item">$\left(\dfrac{3}{5},-\dfrac{4}{5}\right)$</div>
+        <div class="answer-item">$60^\circ$</div>
+        <div class="answer-item">$6.5$</div>
+        <div class="answer-item">$-\dfrac{1}{2}$</div>
+        <div class="answer-item">$\dfrac{11\sqrt{5}}{25}$</div>
+        <div class="answer-item">$60^\circ$</div>
+        <div class="answer-item">$\pm 1$</div>
+        <div class="answer-item">$(-1,-7)$</div>
+        <div class="answer-item">$-\dfrac{2}{3}$</div>
+        <div class="answer-item">$(3,4)$</div>
+        <div class="answer-item">$-11$</div>
+        <div class="answer-item">$\left(\dfrac{1}{2},\dfrac{3}{2}\right)$</div>
+        <div class="answer-item">垂直（$\vec{a}\perp\vec{b}$）</div>
+        <div class="answer-item">$\sqrt{26}$</div>
+        <div class="answer-item">重心</div>
+        <div class="answer-item">$0$</div>
+        <div class="answer-item">$\vec{0}$</div>
+        <div class="answer-item">$5$</div>
+        <div class="answer-item">$3+4i$</div>
+        <div class="answer-item">$i$</div>
+        <div class="answer-item">$2\pm 3i$</div>
+        <div class="answer-item">$1+i$</div>
+        <div class="answer-item">$\dfrac{3}{25}-\dfrac{4}{25}i$</div>
+        <div class="answer-item">$11+2i$</div>
+        <div class="answer-item">$-2$</div>
+        <div class="answer-item">$10$</div>
+        <div class="answer-item">四</div>
+        <div class="answer-item">$1$</div>
+        <div class="answer-item">$-1$</div>
+        <div class="answer-item">$y=-x$</div>
+        <div class="answer-item">$5$</div>
+        <div class="answer-item">$-\dfrac{1}{2}$</div>
+        <div class="answer-item">$a+b=0$ 且 $a\neq 0$</div>
+        <div class="answer-item">$1$</div>
+        <div class="answer-item">$4i$ 或 $-4i$ 或 $2\pm 2i$</div>
+        <div class="answer-item">$\dfrac{\sqrt{2}}{2}$</div>
+        <div class="answer-item">$\cos n\theta+i\sin n\theta$</div>
+        <div class="answer-item">$2\sqrt{3}$</div>
+        <div class="answer-item">$3\sqrt{3}$</div>
+        <div class="answer-item">$12\pi$</div>
+        <div class="answer-item">$12\pi$</div>
+        <div class="answer-item">$36\pi$；$36\pi$</div>
+        <div class="answer-item">$2$</div>
+        <div class="answer-item">$24\sqrt{3}$</div>
+        <div class="answer-item">$\dfrac{14\pi}{3}$</div>
+        <div class="answer-item">$\dfrac{\sqrt{6}}{3}a$</div>
+        <div class="answer-item">$18+2\sqrt{3}$</div>
+        <div class="answer-item">$\sqrt{5}$</div>
+        <div class="answer-item">$4$</div>
+        <div class="answer-item">$16\sqrt{5}$</div>
+        <div class="answer-item">$16\pi^2$</div>
+        <div class="answer-item">$12\pi$</div>
+        <div class="answer-item">$4:9$；$8:27$</div>
+        <div class="answer-item">$\dfrac{14\sqrt{3}}{3}$</div>
+        <div class="answer-item">$\dfrac{16\sqrt{2}}{3}$</div>
+        <div class="answer-item">$\dfrac{5}{2}$</div>
+        <div class="answer-item">$\dfrac{\sqrt{6}}{6}$</div>
+        <div class="answer-item">$\dfrac{r^2+h^2}{2h}$</div>
+        <div class="answer-item">$2\sqrt{6}$</div>
+        <div class="answer-item">$12\sqrt{2}$</div>
+        <div class="answer-item">$3:8$</div>
+        <div class="answer-item">$3\sqrt{25+10\sqrt{5}}\,a^2$</div>
+        <div class="answer-item">垂直</div>
+        <div class="answer-item">垂直</div>
+        <div class="answer-item">$b\perp\alpha$</div>
+        <div class="answer-item">平行或异面</div>
+        <div class="answer-item">$2\sqrt{6}$</div>
+        <div class="answer-item">$5\sqrt{2}$</div>
+        <div class="answer-item">$\dfrac{\sqrt{5}}{5}$</div>
+        <div class="answer-item">$90^\circ$</div>
+        <div class="answer-item">$\dfrac{\sqrt{6}}{3}$</div>
+        <div class="answer-item">$\dfrac{1}{3}$</div>
+        <div class="answer-item">$0$</div>
+        <div class="answer-item">$\dfrac{\sqrt{10}}{2}$</div>
+        <div class="answer-item">$90^\circ$</div>
+        <div class="answer-item">$\dfrac{5}{2}$</div>
+        <div class="answer-item">$\sqrt{13}$</div>
+        <div class="answer-item">$2$</div>
+        <div class="answer-item">$\dfrac{4}{5}$</div>
+        <div class="answer-item">$2\sqrt{3}$</div>
+        <div class="answer-item">$\dfrac{2R}{\sqrt{3}}$</div>
+        <div class="answer-item">$\dfrac{2\sqrt{6}}{3}$</div>
+        <div class="answer-item">$\dfrac{2\sqrt{5}}{5}$</div>
+        <div class="answer-item">$-\dfrac{1}{3}$</div>
+        <div class="answer-item">$\dfrac{2}{3}$</div>
+        <div class="answer-item">$\dfrac{1}{3}$</div>
+        <div class="answer-item">$\dfrac{\sqrt{21}}{2}$</div>
+        <div class="answer-item">$6$；$8$</div>
+        <div class="answer-item">$11$</div>
+        <div class="answer-item">$3$</div>
+        <div class="answer-item">$3.5$</div>
+        <div class="answer-item">$50$</div>
+        <div class="answer-item">$2$</div>
+        <div class="answer-item">$a^2s^2$</div>
+        <div class="answer-item">$\dfrac{80}{3}\approx 26.67$；$\dfrac{74}{3}\approx 24.67$</div>
+        <div class="answer-item">较强</div>
+        <div class="answer-item">$6.5$</div>
+        <div class="answer-item">$92$</div>
+        <div class="answer-item">$Q_1=2$；$Q_3=8$</div>
+        <div class="answer-item">$N\left(100,\dfrac{25}{4}\right)$ 或 $N(100,6.25)$</div>
+        <div class="answer-item">线性</div>
+        <div class="answer-item">$80$</div>
+        <div class="answer-item">$0.8$</div>
+        <div class="answer-item">$0.4$</div>
+        <div class="answer-item">$0.72$</div>
+        <div class="answer-item">$0.35$</div>
+        <div class="answer-item">$0.75$</div>
+        <div class="answer-item">$C_{10}^3\cdot 0.3^3\cdot 0.7^7$</div>
+        <div class="answer-item">$n=15$；$p=0.4$</div>
+        <div class="answer-item">$\dfrac{16}{15}$</div>
+        <div class="answer-item">$\dfrac{C_5^2\cdot C_{15}^2}{C_{20}^4}=\dfrac{70}{323}$</div>
+        <div class="answer-item">$0.5$；$\Phi(1)$（约 $0.8413$）</div>
+    </div>
+
+    <div class="subsection">计算解答题关键结果（121–200）</div>
+    <div class="answer-list">
+        <div class="answer-item">$|\vec{a}+\vec{b}|=\sqrt{17}$，$\cos\theta=\dfrac{1}{\sqrt{34}}$</div>
+        <div class="answer-item">$|2\vec{a}-\vec{b}|=\sqrt{13}$</div>
+        <div class="answer-item">$k=\dfrac{5}{2}$</div>
+        <div class="answer-item">$\overrightarrow{AB}\cdot\overrightarrow{AC}=10$，$\cos\angle BAC=\dfrac{5\sqrt{34}}{34}$</div>
+        <div class="answer-item">直线 $BC$：$x+2y-5=0$</div>
+        <div class="answer-item">投影向量 $\left(-\dfrac{1}{5},\dfrac{2}{5}\right)$</div>
+        <div class="answer-item">$m=\pm\dfrac{5}{2}$，$n=\dfrac{5}{2}(1\mp1)$（两组解）</div>
+        <div class="answer-item">$\overrightarrow{BE}=\dfrac{1}{2}\overrightarrow{AC}-\dfrac{3}{4}\overrightarrow{AB}$</div>
+        <div class="answer-item">$k=-1$，夹角 $90^\circ$</div>
+        <div class="answer-item">$P\left(\dfrac{19}{5},\dfrac{22}{5}\right)$</div>
+        <div class="answer-item">$x=-\dfrac{3}{2}$，$|\vec{a}+\vec{b}|=\dfrac{\sqrt{2}}{2}$</div>
+        <div class="answer-item">$30^\circ$</div>
+        <div class="answer-item">$S_{\triangle AOB}:S_{\triangle BOC}:S_{\triangle COA}=3:2:1$</div>
+        <div class="answer-item">$\cos(\alpha-\beta)=\dfrac{5}{8}$</div>
+        <div class="answer-item">$k=1$</div>
+        <div class="answer-item">$z^2+\dfrac{4}{z}=2+2i$</div>
+        <div class="answer-item">$z=2-3i$，$|z|=\sqrt{13}$</div>
+        <div class="answer-item">$|z_1\cdot z_2|=\dfrac{3\sqrt{10}}{2}$</div>
+        <div class="answer-item">$|z|_{\max}=\sqrt{5}$，$|z|_{\min}=\sqrt{3}$</div>
+        <div class="answer-item">$a=-2$，$|z|=\sqrt{2}$</div>
+        <div class="answer-item">$z_1\cdot z_2=-\dfrac{1}{2}+\dfrac{\sqrt{3}}{2}i$</div>
+        <div class="answer-item">$a\in[-2\sqrt{5},2\sqrt{5}]$</div>
+        <div class="answer-item">$z^n+\dfrac{1}{z^n}=2\cos n\theta$</div>
+        <div class="answer-item">$|z_1+z_2|^2+|z_1-z_2|^2=22$</div>
+        <div class="answer-item">(1) $m=5$ 或 $-3$；(2) $m=-2$；(3) $-3<m<-2$</div>
+        <div class="answer-item">(1) $V=4\sqrt{3}$；(2) $\cos\theta=\dfrac{\sqrt{5}}{5}$</div>
+        <div class="answer-item">(1) $S_{\text{侧}}=15\pi$；(2) $V_{\text{柱}}=8\pi$</div>
+        <div class="answer-item">(1) $V=\dfrac{4}{3}$；(2) $\tan=\sqrt{2}$</div>
+        <div class="answer-item">(1) $h=4$；(2) $\cos=\dfrac{1}{3}$；(3) $V=\dfrac{64}{3}$</div>
+        <div class="answer-item">(1) $V=3\sqrt{3}$；(2) $\cos\theta=\dfrac{2\sqrt{5}}{5}$</div>
+        <div class="answer-item">$d=3$</div>
+        <div class="answer-item">(1) $h=\dfrac{2\sqrt{6}}{3}$；(2) $r_{\text{内}}=\dfrac{\sqrt{6}}{6}$；(3) $R_{\text{外}}=\dfrac{\sqrt{6}}{4}$</div>
+        <div class="answer-item">(1) $h=3$；(2) $S_{\text{侧}}=20\pi$；(3) $V=\dfrac{26\pi}{3}$</div>
+        <div class="answer-item">(1) $S=8(4+\sqrt{3})$；(2) $\cos\theta=\dfrac{4}{5}$</div>
+        <div class="answer-item">(1) $V=\dfrac{8}{3}$；(2) $\tan=\sqrt{2}$；(3) $\sin=\dfrac{\sqrt{3}}{3}$</div>
+        <div class="answer-item">$V=\dfrac{14\sqrt{3}}{3}$</div>
+        <div class="answer-item">(1) $V=\dfrac{16\sqrt{2}}{3}$；(2) $\cos\theta=-\dfrac{1}{3}$</div>
+        <div class="answer-item">(1) $R=3$；(2) $d=\dfrac{4\sqrt{5}}{5}$</div>
+        <div class="answer-item">截面面积 $=4\sqrt{2}$</div>
+        <div class="answer-item">(1) $\cos\theta=\dfrac{\sqrt{6}}{6}$；(2) $\sin\theta=\dfrac{\sqrt{30}}{10}$</div>
+        <div class="answer-item">$S_{\text{球}}:V_{\text{柱}}=2:3$</div>
+        <div class="answer-item">(1) $h=4$；(2) $\cos=\dfrac{1}{3}$；(3) $S=36+12\sqrt{5}$</div>
+        <div class="answer-item">(1) $V=36$；(2) $\tan=\dfrac{2\sqrt{5}}{5}$</div>
+        <div class="answer-item">(1) $|MN|=\sqrt{2}$；(2) $\cos=0$</div>
+        <div class="answer-item">$h_{\text{柱}}=\dfrac{3\sqrt{3}}{2}$</div>
+        <div class="answer-item">(1) $S=12+2\sqrt{3}$；(2) $d=\dfrac{2\sqrt{3}}{3}$</div>
+        <div class="answer-item">$\cos\theta=\dfrac{17\sqrt{2}}{26}$</div>
+        <div class="answer-item">(1) $h=\sqrt{14}$；(2) $\cos=-\dfrac{1}{3}$</div>
+        <div class="answer-item">$S_{\text{表}}=\dfrac{52R^2}{7}$</div>
+        <div class="answer-item">(1) $d=2\sqrt{2}$；(2) $S=8\sqrt{3}$</div>
+        <div class="answer-item">(1) $\bar{x}=21.9$，$s^2=37.29$，$s\approx 6.11$；(2) $Q_1=16.5$，$Q_3=26.5$</div>
+        <div class="answer-item">$\bar{x}_A=3,s_A^2=2$；$\bar{x}_B=6,s_B^2=8$；$A$ 组更稳定</div>
+        <div class="answer-item">期望 $\approx 68$ 个</div>
+        <div class="answer-item">(2) $\hat{y}=1.9x+0.1$；(3) $\hat{y}=11.5$</div>
+        <div class="answer-item">$\mu=\dfrac{265}{10}=26.5$，$\sigma^2\approx 23.25$</div>
+        <div class="answer-item">(1) $[70,80)$；(2) 约 $77$ 分</div>
+        <div class="answer-item">$r=0.92$ 表示强正相关；$R^2=0.846$ 表示模型解释 $84.6\%$ 的变异</div>
+        <div class="answer-item">(1) $\bar{x}'=28$，$s'^2=36$；(2) $\bar{x}'\approx 9.8$，$s'^2\approx 4.2$</div>
+        <div class="answer-item">$\hat{y}=-4.5x+143.5$，每增加 $1$ 元减少 $4.5$ 件</div>
+        <div class="answer-item">$P\approx 0.9545$</div>
+        <div class="answer-item">(1) $\dfrac{3}{10}$；(2) $\dfrac{7}{10}$</div>
+        <div class="answer-item">(1) $0.3$；(2) $0.75$；(3) $0.7$</div>
+        <div class="answer-item">(1) $0.12$；(2) $0.58$；(3) $0.42$</div>
+        <div class="answer-item">$P(X=0)=\dfrac{1}{56},P(X=1)=\dfrac{15}{56},P(X=2)=\dfrac{30}{56},P(X=3)=\dfrac{10}{56}$；$E(X)=\dfrac{15}{8}$</div>
+        <div class="answer-item">(1) $C_{10}^2\cdot0.3^2\cdot0.7^8$；(2) $E=3$；(3) $D=2.1$</div>
+        <div class="answer-item">$\lambda=2$，$P(X=0)=e^{-2}$</div>
+        <div class="answer-item">(1) $0.5$；(2) $\Phi(1)$；(3) $1-\Phi(2.5)$</div>
+        <div class="answer-item">$P(X=1)=\dfrac{1}{3},P(X=2)=\dfrac{2}{5},P(X=3)=\dfrac{8}{30}$；$E(X)=\dfrac{7}{4}$</div>
+        <div class="answer-item">(1) $X\sim B(5,0.8)$；(2) $P\approx 0.94208$</div>
+        <div class="answer-item">(1) $E(X)=\dfrac{11}{3}$；(2) $D(X)=\dfrac{14}{9}$；(3) $P=\dfrac{2}{3}$</div>
+        <div class="answer-item">(2) $\cos\theta=\dfrac{2}{3}$；(3) 法向量 $\vec{n}=(-2,2,2)$，验证垂直</div>
+        <div class="answer-item">(2) $\vec{n}=(3,0,2)$；(3) $\sin=\dfrac{2\sqrt{13}}{13}$</div>
+        <div class="answer-item">(2) $\vec{n}=(1,1,-1)$；(3) $\cos=\dfrac{\sqrt{3}}{3}$</div>
+        <div class="answer-item">(2) $\vec{n}=(3,1,-3)$；(3) $\cos=\dfrac{1}{3}$</div>
+        <div class="answer-item">(2) $\cos=\dfrac{2\sqrt{5}}{5}$；(3) $\cos=120^\circ$（即 $-\dfrac{1}{2}$）</div>
+        <div class="answer-item">(1) $\vec{n}=(4,2,-1)$；(2) $\sin=\dfrac{\sqrt{6}}{6}$；(3) $d=\dfrac{2\sqrt{6}}{3}$</div>
+        <div class="answer-item">(2) $\vec{n}=(0,3,2)$；(3) $\cos=\dfrac{3\sqrt{13}}{13}$</div>
+        <div class="answer-item">(2) $\vec{n}=(1,0,-\sqrt{2})$；(3) $\sin=\dfrac{\sqrt{3}}{3}$</div>
+        <div class="answer-item">(2) $\vec{n}=(2\sqrt{3},2,-\sqrt{3})$；(3) $\cos=-\dfrac{1}{7}$</div>
+        <div class="answer-item">(2) $\cos=\dfrac{1}{3}$；(3) $d=\dfrac{2\sqrt{6}}{3}$</div>
+    </div>
+</div>
+
+<div class="footer">
+    <p>人教版高中数学必修第二册 · 填空题+计算题专项训练 | 共 200 题 | 中等 &amp; 高等难度</p>
+</div>
+
+<!-- KaTeX JS -->
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+        delimiters: [
+            {left: "$$", right: "$$", display: true},
+            {left: "$", right: "$", display: false},
+            {left: "\\(", right: "\\)", display: false},
+            {left: "\\[", right: "\\]", display: true}
+        ],
+        throwOnError: false
+    });
+});
+</script>
+</body>
+</html>

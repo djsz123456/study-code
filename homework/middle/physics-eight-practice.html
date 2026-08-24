@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>人教版八年级物理专项训练（填空+计算·中高难度）</title>
+    <!-- KaTeX CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+    <style>
+        @page {
+            margin: 2cm;
+            size: A4;
+        }
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", "STSong", serif;
+            line-height: 1.8;
+            color: #222;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 20px;
+            background: #fff;
+            font-size: 11pt;
+        }
+        .header {
+            text-align: center;
+            border-bottom: 3px double #333;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 20pt;
+            letter-spacing: 6px;
+        }
+        .header .subtitle {
+            margin-top: 8px;
+            font-size: 11pt;
+            color: #555;
+        }
+        .info-bar {
+            display: flex;
+            justify-content: space-between;
+            margin: 15px 0;
+            padding: 8px 12px;
+            background: #f5f5f5;
+            border-left: 4px solid #333;
+            font-size: 10pt;
+        }
+        .section-title {
+            font-size: 14pt;
+            font-weight: bold;
+            margin: 25px 0 15px 0;
+            padding: 8px 15px;
+            background: linear-gradient(to right, #333, #666);
+            color: white;
+            border-radius: 3px;
+        }
+        .subsection {
+            font-size: 12pt;
+            font-weight: bold;
+            margin: 20px 0 10px 0;
+            padding-left: 10px;
+            border-left: 3px solid #666;
+        }
+        .chapter-label {
+            display: inline-block;
+            background: #333;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 3px;
+            font-size: 10pt;
+            margin-right: 6px;
+            vertical-align: middle;
+        }
+        .problem-list {
+            counter-reset: problem;
+        }
+        .problem {
+            margin: 10px 0;
+            padding-left: 5px;
+            position: relative;
+            text-align: justify;
+        }
+        .problem::before {
+            counter-increment: problem;
+            content: counter(problem) ". ";
+            font-weight: bold;
+            margin-right: 4px;
+            color: #222;
+        }
+        .answer-section {
+            margin-top: 40px;
+            page-break-before: always;
+        }
+        .answer-list {
+            column-count: 2;
+            column-gap: 30px;
+            counter-reset: answer;
+        }
+        .answer-item {
+            break-inside: avoid;
+            margin: 6px 0;
+            padding-left: 5px;
+            text-align: justify;
+        }
+        .answer-item::before {
+            counter-increment: answer;
+            content: counter(answer) ". ";
+            font-weight: bold;
+            color: #0066cc;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 15px;
+            border-top: 1px solid #ccc;
+            font-size: 9pt;
+            color: #777;
+        }
+        hr.section-divider {
+            border: none;
+            border-top: 1px dashed #999;
+            margin: 30px 0;
+        }
+        hr.chapter-break {
+            border: none;
+            border-top: 2px solid #333;
+            margin: 40px 0;
+            page-break-after: avoid;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0;
+            font-size: 10pt;
+        }
+        table, th, td {
+            border: 1px solid #333;
+        }
+        th, td {
+            padding: 6px 8px;
+            text-align: center;
+        }
+        .katex {
+            font-size: 1em !important;
+        }
+        .katex-display {
+            margin: 0.5em 0 !important;
+        }
+        @media print {
+            body {
+                padding: 0;
+                font-size: 10.5pt;
+            }
+            .section-title {
+                background: #333 !important;
+                color: white !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .info-bar {
+                background: #f5f5f5 !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            .answer-section {
+                page-break-before: always;
+            }
+            .answer-item {
+                break-inside: avoid;
+            }
+            .chapter-label {
+                background: #333 !important;
+                color: white !important;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+            hr.chapter-break {
+                page-break-after: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <h1>人教版八年级物理专项训练</h1>
+    <div class="subtitle">（填空题 + 计算/解答题 · 中等 &amp; 高等难度）</div>
+</div>
+
+<div class="info-bar">
+    <span>📚 适用：八年级上册 + 下册（人教版）</span>
+    <span>⏱ 建议用时：180 分钟</span>
+    <span>📝 总分：200 分</span>
+</div>
+
+<div class="info-bar">
+    <span>题型说明：无选择题，共 200 题（填空 120 道 + 计算解答 80 道）</span>
+    <span>难度：⭐⭐⭐☆☆ ～ ⭐⭐⭐⭐⭐</span>
+</div>
+
+<div class="info-bar">
+    <span><span class="chapter-label">八上</span>机械运动 · 声 · 物态 · 光 · 透镜 · 质量密度</span>
+    <span><span class="chapter-label">八下</span>力 · 压强 · 浮力 · 功和机械能</span>
+</div>
+
+<!-- ===== 第一部分：填空题 ===== -->
+<div class="section-title">第一部分　填空题（共 120 小题）</div>
+
+<div class="subsection">八上 · 机械运动（1–15）</div>
+<div class="problem-list">
+<div class="problem">某物体做匀速直线运动，前 $4\,\text{s}$ 内通过的路程为 $20\,\text{m}$，则物体的速度为 \_\_\_\_\_\_ $\text{m/s}$；此后以该速度运动 $10\,\text{s}$，通过的路程为 \_\_\_\_\_\_ $\text{m}$。</div>
+<div class="problem">甲、乙两物体都做匀速直线运动，它们通过的路程之比为 $3:2$，所用时间之比为 $2:3$，则甲、乙两物体的速度之比为 \_\_\_\_\_\_。</div>
+<div class="problem">一物体在做变速直线运动，前一半路程的平均速度为 $v_1$，后一半路程的平均速度为 $v_2$，则全程的平均速度为 \_\_\_\_\_\_（用 $v_1,v_2$ 表示）。</div>
+<div class="problem">小明骑自行车上学，以自行车为参照物，路旁的树木是 \_\_\_\_\_\_ 的；以地面为参照物，小明是 \_\_\_\_\_\_ 的。</div>
+<div class="problem">一列长 $200\,\text{m}$ 的火车以 $72\,\text{km/h}$ 的速度匀速通过一座长 $1800\,\text{m}$ 的大桥，列车全部通过大桥所需的时间为 \_\_\_\_\_\_ $\text{s}$。</div>
+<div class="problem">甲、乙两小车同时同地向东做匀速直线运动，它们的 $s\text{-}t$ 图像如图所示（图略），由图像可知：甲车的速度为 \_\_\_\_\_\_ $\text{m/s}$；若以甲车为参照物，乙车向 \_\_\_\_\_\_ 运动。</div>
+<div class="problem">超声波在海水中传播速度约为 $1500\,\text{m/s}$，海面某处向海底发射超声波经 $4\,\text{s}$ 后接收到回声，此处海水的深度为 \_\_\_\_\_\_ $\text{m}$。</div>
+<div class="problem">某同学测出自己正常步行时的步幅约为 $50$ \_\_\_\_\_\_（填单位符号），步行速度约为 $4.5$ \_\_\_\_\_\_（填单位符号）。</div>
+<div class="problem">物体沿直线运动时，其 $v\text{-}t$ 图像是一条水平直线，说明物体做 \_\_\_\_\_\_ 运动；若 $v\text{-}t$ 图像是一条过原点的倾斜直线，说明物体做 \_\_\_\_\_\_ 运动。</div>
+<div class="problem">一物体从静止开始做匀加速直线运动，第 $1\,\text{s}$ 内通过的路程为 $2\,\text{m}$，则物体的加速度为 \_\_\_\_\_\_ $\text{m/s}^2$，第 $3\,\text{s}$ 末的速度为 \_\_\_\_\_\_ $\text{m/s}$。</div>
+<div class="problem">甲、乙两车在同一直线上运动，甲以 $15\,\text{m/s}$ 的速度匀速行驶，乙以 $10\,\text{m/s}$ 的速度同向行驶，当甲在乙后方 $100\,\text{m}$ 时，甲追上乙需要的时间为 \_\_\_\_\_\_ $\text{s}$。</div>
+<div class="problem">某物体做直线运动，其 $s\text{-}t$ 图像是一条抛物线，则该物体做 \_\_\_\_\_\_ 运动，其加速度 \_\_\_\_\_\_（填"为零"或"不为零"）。</div>
+<div class="problem">一物体以 $5\,\text{m/s}$ 的初速度沿光滑斜面向上运动，加速度大小为 $2\,\text{m/s}^2$，方向沿斜面向下，则物体经过 \_\_\_\_\_\_ $\text{s}$ 速度减为零，此时物体沿斜面上升的最大距离为 \_\_\_\_\_\_ $\text{m}$。</div>
+<div class="problem">某同学在百米赛跑中，起跑速度为 $5\,\text{m/s}$，中途速度为 $8\,\text{m/s}$，冲线速度为 $10\,\text{m/s}$，若全程用时 $12.5\,\text{s}$，则全程的平均速度为 \_\_\_\_\_\_ $\text{m/s}$。</div>
+<div class="problem">两列火车相向而行，甲车速度为 $54\,\text{km/h}$，乙车速度为 $36\,\text{km/h}$，甲车乘客看到乙车从旁边驶过用时 $6\,\text{s}$，则乙车的全长为 \_\_\_\_\_\_ $\text{m}$。</div>
+</div>
+
+<hr class="chapter-break">
+
+<div class="subsection">八上 · 声现象（16–25）</div>
+<div class="problem-list">
+<div class="problem">声音在 $15^\circ\text{C}$ 空气中的传播速度为 \_\_\_\_\_\_ $\text{m/s}$；在水中的传播速度比在空气中 \_\_\_\_\_\_（填"快"或"慢"）。</div>
+<div class="problem">某种昆虫的翅膀在 $2\,\text{min}$ 内振动了 $24000$ 次，则其振动频率为 \_\_\_\_\_\_ $\text{Hz}$，这个频率的声音人耳 \_\_\_\_\_\_（填"能"或"不能"）听到。</div>
+<div class="problem">医生用"B超"检查病人身体，这是利用了声波可以传递 \_\_\_\_\_\_；用超声波清洗眼镜，这是利用了声波可以传递 \_\_\_\_\_\_。</div>
+<div class="problem">某种合金中的声速为 $5000\,\text{m/s}$，则频率为 $200\,\text{Hz}$ 的声波在这种合金中的波长为 \_\_\_\_\_\_ $\text{m}$。</div>
+<div class="problem">在空旷的山谷中呼喊，往往可以听到回声，这是因为声音发生了 \_\_\_\_\_\_；人耳能区分原声和回声的时间间隔至少为 \_\_\_\_\_\_ $\text{s}$。</div>
+<div class="problem">某种声波在空气中的波长为 $0.68\,\text{m}$，已知空气中声速为 $340\,\text{m/s}$，则该声波的频率为 \_\_\_\_\_\_ $\text{Hz}$，属于 \_\_\_\_\_\_ 声波（填"次""可听"或"超"）。</div>
+<div class="problem">噪声的等级用 \_\_\_\_\_\_（填单位符号）来表示；为了保证休息和睡眠，声音的强弱不能超过 \_\_\_\_\_\_ $\text{dB}$。</div>
+<div class="problem">某种乐器发出的声音频率为 $440\,\text{Hz}$，在空气中传播时波长为 \_\_\_\_\_\_ $\text{m}$（空气中声速取 $340\,\text{m/s}$）；若乐器移入水中，频率 \_\_\_\_\_\_（填"变大""变小"或"不变"）。</div>
+<div class="problem">甲、乙两人站在一堵墙前，甲在距墙 $17\,\text{m}$ 处拍手，乙在甲身后 $34\,\text{m}$ 处，乙听到两次拍手声的时间间隔为 \_\_\_\_\_\_ $\text{s}$（声速取 $340\,\text{m/s}$）。</div>
+<div class="problem">某种材料的隔声性能测试中，入射声强为 $I_0$，透射声强为 $I$，则隔声量 $R=10\lg\dfrac{I_0}{I}\,\text{dB}$。若测得 $R=30\,\text{dB}$，则 $\dfrac{I_0}{I}=$ \_\_\_\_\_\_。</div>
+</div>
+
+<hr class="chapter-break">
+
+<div class="subsection">八上 · 物态变化（26–45）</div>
+<div class="problem-list">
+<div class="problem">摄氏温度规定：在标准大气压下，冰水混合物的温度为 \_\_\_\_\_\_ $^\circ\text{C}$，沸水的温度为 \_\_\_\_\_\_ $^\circ\text{C}$。</div>
+<div class="problem">某体温计示数为 $38.5^\circ\text{C}$，未经甩动直接测量一个体温为 $37.5^\circ\text{C}$ 的病人，则体温计示数为 \_\_\_\_\_\_ $^\circ\text{C}$。</div>
+<div class="problem">晶体熔化时的特点是：吸收热量，温度 \_\_\_\_\_\_；非晶体熔化时温度 \_\_\_\_\_\_（填"保持不变"或"持续升高"）。</div>
+<div class="problem">萘的熔点为 $80^\circ\text{C}$，则 $80^\circ\text{C}$ 的萘可能处于 \_\_\_\_\_\_ 态、\_\_\_\_\_\_ 态或 \_\_\_\_\_\_ 态。</div>
+<div class="problem">在标准大气压下，水的沸点为 $100^\circ\text{C}$，若水面气压低于标准大气压，则水的沸点 \_\_\_\_\_\_ $100^\circ\text{C}$（填"高于""低于"或"等于"）。</div>
+<div class="problem">液化有两种方式：\_\_\_\_\_\_ 和 \_\_\_\_\_\_。家用液化石油气是在常温下用 \_\_\_\_\_\_ 的方法使石油气液化的。</div>
+<div class="problem">冬天窗户玻璃上的冰花出现在玻璃的 \_\_\_\_\_\_（填"室内"或"室外"）一侧，这是水蒸气发生了 \_\_\_\_\_\_（填物态变化名称）。</div>
+<div class="problem">人工降雨时，飞机在高空撒干冰（固态二氧化碳），干冰迅速 \_\_\_\_\_\_（填物态变化名称）吸热，使周围空气温度急剧下降，水蒸气 \_\_\_\_\_\_（填物态变化名称）成小冰晶下落。</div>
+<div class="problem">某物质在凝固过程中温度随时间变化的图像是一条水平直线，则该物质是 \_\_\_\_\_\_（填"晶体"或"非晶体"），其凝固点为 \_\_\_\_\_\_ $^\circ\text{C}$（由图像读出，若无图则填"某一确定值"）。</div>
+<div class="problem">蒸发可以在 \_\_\_\_\_\_ 温度下发生，而沸腾只能在 \_\_\_\_\_\_ 温度下发生；蒸发只发生在液体的 \_\_\_\_\_\_，而沸腾在液体 \_\_\_\_\_\_ 同时发生。</div>
+<div class="problem">碘的熔点为 $113.7^\circ\text{C}$，沸点为 $184.3^\circ\text{C}$。在试管中放少量固态碘，塞紧塞子后放入热水中，观察到试管内出现紫色气体，这是碘发生了 \_\_\_\_\_\_（填物态变化名称），此过程需要 \_\_\_\_\_\_（填"吸热"或"放热"）。</div>
+<div class="problem">某房间内的相对湿度为 $60\%$，温度为 $25^\circ\text{C}$，查表知 $25^\circ\text{C}$ 时水的饱和汽压为 $3.17\times 10^3\,\text{Pa}$，则空气中水蒸气的实际压强为 \_\_\_\_\_\_ $\text{Pa}$。</div>
+<div class="problem">高压锅的工作原理是：通过密封增大锅内气压，从而提高水的 \_\_\_\_\_\_，使食物在更高温度下煮熟，节省时间和燃料。</div>
+<div class="problem">夏天从冰箱里拿出的饮料瓶外壁会"出汗"，这是空气中的水蒸气遇冷 \_\_\_\_\_\_（填物态变化名称）形成的，此过程需要 \_\_\_\_\_\_（填"吸热"或"放热"）。</div>
+<div class="problem">北方冬天菜窖里放几桶水，可以防止蔬菜冻坏，这是因为水 \_\_\_\_\_\_（填物态变化名称）时会 \_\_\_\_\_\_（填"吸热"或"放热"）。</div>
+<div class="problem">某同学在探究"海波熔化"实验中，记录的数据如下表：
+
+<table>
+<tr><th>时间$/\text{min}$</th><td>$0$</td><td>$1$</td><td>$2$</td><td>$3$</td><td>$4$</td><td>$5$</td><td>$6$</td><td>$7$</td><td>$8$</td></tr>
+<tr><th>温度$/^\circ\text{C}$</th><td>$40$</td><td>$44$</td><td>$48$</td><td>$48$</td><td>$48$</td><td>$48$</td><td>$52$</td><td>$56$</td><td>$60$</td></tr>
+</table>
+
+海波的熔点为 \_\_\_\_\_\_ $^\circ\text{C}$，熔化过程经历了 \_\_\_\_\_\_ $\text{min}$。</div>
+<div class="problem">标准大气压下，液态氧的沸点为 $-183^\circ\text{C}$，液态氮的沸点为 $-196^\circ\text{C}$，将液态空气慢慢升温，最先汽化的是 \_\_\_\_\_\_（填"氧"或"氮"）。</div>
+<div class="problem">电冰箱工作时，制冷剂在蒸发器内 \_\_\_\_\_\_（填物态变化名称）吸热，在冷凝器内 \_\_\_\_\_\_（填物态变化名称）放热。</div>
+<div class="problem">某种晶体在熔化过程中，吸收的热量为 $Q=mL$（$L$ 为熔化热），若该晶体的质量为 $2\,\text{kg}$，熔化热为 $3.36\times 10^5\,\text{J/kg}$，则熔化过程中吸收的热量为 \_\_\_\_\_\_ $\text{J}$。</div>
+<div class="problem">沙漠地区的"早穿皮袄午穿纱"是因为沙石的 \_\_\_\_\_\_ 较小，白天吸收相同热量时温度升高较 \_\_\_\_\_\_（填"多"或"少"）。</div>
+</div>
+
+<hr class="chapter-break">
+
+<div class="subsection">八上 · 光现象（46–65）</div>
+<div class="problem-list">
+<div class="problem">光在真空中的传播速度为 \_\_\_\_\_\_ $\text{m/s}$；光在玻璃中的传播速度比在真空中 \_\_\_\_\_\_（填"大"或"小"）。</div>
+<div class="problem">一束光垂直入射到平面镜上，入射角为 \_\_\_\_\_\_ $^\circ$，反射角为 \_\_\_\_\_\_ $^\circ$，反射光线与入射光线的夹角为 \_\_\_\_\_\_ $^\circ$。</div>
+<div class="problem">一束光与镜面成 $30^\circ$ 角入射，则入射角为 \_\_\_\_\_\_ $^\circ$，反射角为 \_\_\_\_\_\_ $^\circ$，反射光线与镜面的夹角为 \_\_\_\_\_\_ $^\circ$。</div>
+<div class="problem">平面镜成像的特点是：像与物到镜面的距离 \_\_\_\_\_\_，像与物的大小 \_\_\_\_\_\_，像与物的连线与镜面 \_\_\_\_\_\_，平面镜所成的像是 \_\_\_\_\_\_ 像（填"实"或"虚"）。</div>
+<div class="problem">某人站在竖直放置的平面镜前 $3\,\text{m}$ 处，他的像到他本人的距离为 \_\_\_\_\_\_ $\text{m}$；若他以 $1\,\text{m/s}$ 的速度向平面镜靠近，则他的像相对于他的速度为 \_\_\_\_\_\_ $\text{m/s}$。</div>
+<div class="problem">一束光从空气斜射入水中时，传播方向 \_\_\_\_\_\_（填"发生"或"不发生"）改变，折射角 \_\_\_\_\_\_ 入射角（填"大于""小于"或"等于"）。</div>
+<div class="problem">光从水中斜射入空气中时，折射角 \_\_\_\_\_\_ 入射角；当入射角增大到一定程度时，会发生 \_\_\_\_\_\_ 现象。</div>
+<div class="problem">某水池实际水深 $2\,\text{m}$，人在水面上方看池底，看到的"池底"比实际位置 \_\_\_\_\_\_（填"深"或"浅"），这是光的 \_\_\_\_\_\_ 现象。</div>
+<div class="problem">太阳光通过三棱镜后被分解成七色光，这种现象叫做光的 \_\_\_\_\_\_；彩色电视机的画面是由 \_\_\_\_\_\_、\_\_\_\_\_\_、\_\_\_\_\_\_ 三种色光混合而成的。</div>
+<div class="problem">不透明物体的颜色是由它 \_\_\_\_\_\_ 的色光决定的；白色物体能 \_\_\_\_\_\_ 所有颜色的光，黑色物体能 \_\_\_\_\_\_ 所有颜色的光。</div>
+<div class="problem">一束红光从空气射入某透明介质中，入射角为 $45^\circ$，折射角为 $30^\circ$，则该介质的折射率为 \_\_\_\_\_\_；若改用紫光以相同的入射角入射，折射角将 \_\_\_\_\_\_（填"大于""小于"或"等于"）$30^\circ$。</div>
+<div class="problem">潜望镜是利用 \_\_\_\_\_\_ 对光的 \_\_\_\_\_\_ 作用制成的；汽车后视镜是利用 \_\_\_\_\_\_ 对光的 \_\_\_\_\_\_ 作用制成的。</div>
+<div class="problem">光在某种介质中的传播速度为 $2.0\times 10^8\,\text{m/s}$，则这种介质的折射率为 \_\_\_\_\_\_（光在真空中速度取 $3.0\times 10^8\,\text{m/s}$）。</div>
+<div class="problem">一束光从玻璃射向空气，已知玻璃的折射率为 $1.5$，则发生全反射的临界角 $\sin C = $ \_\_\_\_\_\_，即 $C = $ \_\_\_\_\_\_ $^\circ$（$\arcsin\dfrac{2}{3}\approx 41.8^\circ$）。</div>
+<div class="problem">身高 $1.6\,\text{m}$ 的人站在竖直平面镜前，要看到自己的全身像，平面镜的最小高度为 \_\_\_\_\_\_ $\text{m}$，平面镜应悬挂在离地面 \_\_\_\_\_\_ $\text{m}$ 的高度（头顶到眼睛距离忽略不计）。</div>
+<div class="problem">某同学在平静的水面看到月亮的倒影，这是光的 \_\_\_\_\_\_ 现象；若月亮到水面的距离为 $3.8\times 10^8\,\text{m}$，则水中月亮的像到水面的距离为 \_\_\_\_\_\_ $\text{m}$。</div>
+<div class="problem">光纤通信是利用了光在光纤内的 \_\_\_\_\_\_ 现象来传输信号的；光纤的内层折射率比外层 \_\_\_\_\_\_（填"大"或"小"）。</div>
+<div class="problem">一条光线从点 $A(0,2)$ 出发，射到直线 $y=x$ 上，反射后经过点 $B(2,0)$，则入射点的坐标为 \_\_\_\_\_\_。</div>
+<div class="problem">一束平行光垂直照射到一块矩形玻璃砖的一个表面上，从另一个平行表面射出后，光束的传播方向 \_\_\_\_\_\_（填"改变"或"不改变"），但会发生 \_\_\_\_\_\_（填"平移"或"发散"）。</div>
+<div class="problem">某同学用激光笔照射一个不透明的圆盘，在后面的光屏上得到一个亮斑，若逐渐增大圆盘到光屏的距离，亮斑的大小将 \_\_\_\_\_\_（填"变大""变小"或"不变"），这是光的 \_\_\_\_\_\_ 现象。</div>
+</div>
+
+<hr class="chapter-break">
+
+<div class="subsection">八上 · 透镜及其应用（66–85）</div>
+<div class="problem-list">
+<div class="problem">凸透镜对光有 \_\_\_\_\_\_ 作用，凹透镜对光有 \_\_\_\_\_\_ 作用。</div>
+<div class="problem">平行于主光轴的光线经凸透镜折射后，会聚于一点，这个点叫做凸透镜的 \_\_\_\_\_\_，用字母 \_\_\_\_\_\_ 表示；焦点到透镜光心的距离叫做 \_\_\_\_\_\_，用字母 \_\_\_\_\_\_ 表示。</div>
+<div class="problem">某凸透镜的焦距为 $10\,\text{cm}$，一物体放在距透镜 $15\,\text{cm}$ 处，则所成的像为 \_\_\_\_\_\_、\_\_\_\_\_\_ 的 \_\_\_\_\_\_ 像（填像的性质），像距的范围是 \_\_\_\_\_\_。</div>
+<div class="problem">物体通过凸透镜成像时，当物距 $u>2f$ 时，成 \_\_\_\_\_\_、\_\_\_\_\_\_ 的 \_\_\_\_\_\_ 像，应用是 \_\_\_\_\_\_；当 $f<u<2f$ 时，成 \_\_\_\_\_\_、\_\_\_\_\_\_ 的 \_\_\_\_\_\_ 像，应用是 \_\_\_\_\_\_。</div>
+<div class="problem">某同学用蜡烛、凸透镜和光屏做"探究凸透镜成像规律"实验，当烛焰距凸透镜 $20\,\text{cm}$ 时，在光屏上得到一个倒立、放大的实像，则该凸透镜的焦距范围是 \_\_\_\_\_\_；若保持烛焰和透镜位置不变，将光屏向远离透镜方向移动，则光屏上得到的像将变 \_\_\_\_\_\_（填"大"或"小"）。</div>
+<div class="problem">近视眼的成因是晶状体太 \_\_\_\_\_\_，折光能力太 \_\_\_\_\_\_，或者眼球在前后方向上太长，使得远处物体的像成在视网膜的 \_\_\_\_\_\_（填"前"或"后"），需要佩戴 \_\_\_\_\_\_ 透镜矫正。</div>
+<div class="problem">远视眼的成因是晶状体太 \_\_\_\_\_\_，折光能力太 \_\_\_\_\_\_，或者眼球在前后方向上太短，使得近处物体的像成在视网膜的 \_\_\_\_\_\_（填"前"或"后"），需要佩戴 \_\_\_\_\_\_ 透镜矫正。</div>
+<div class="problem">某照相机镜头的焦距为 $50\,\text{mm}$，拍摄时物距为 $5\,\text{m}$，则底片上所成的像距镜头约 \_\_\_\_\_\_ $\text{mm}$（结果保留整数）。</div>
+<div class="problem">投影仪的镜头是一个凸透镜，物体通过投影仪成的是 \_\_\_\_\_\_、\_\_\_\_\_\_ 的 \_\_\_\_\_\_ 像；为了使屏幕上的像更大些，应该使投影仪 \_\_\_\_\_\_（填"靠近"或"远离"）屏幕，同时使镜头 \_\_\_\_\_\_（填"靠近"或"远离"）投影片。</div>
+<div class="problem">显微镜的物镜成的是 \_\_\_\_\_\_、\_\_\_\_\_\_ 的 \_\_\_\_\_\_ 像，目镜成的是 \_\_\_\_\_\_、\_\_\_\_\_\_ 的 \_\_\_\_\_\_ 像（均填像的性质）。</div>
+<div class="problem">望远镜的物镜成的是 \_\_\_\_\_\_、\_\_\_\_\_\_ 的 \_\_\_\_\_\_ 像，目镜成的是 \_\_\_\_\_\_、\_\_\_\_\_\_ 的 \_\_\_\_\_\_ 像（均填像的性质）。</div>
+<div class="problem">某放大镜的放大倍数为 $5\times$，则其焦距为 \_\_\_\_\_\_ $\text{cm}$（明视距离取 $25\,\text{cm}$）。</div>
+<div class="problem">一束平行光经凸透镜折射后会聚于焦点，若将一个点光源放在焦点处，则经凸透镜折射后的光线将成为 \_\_\_\_\_\_ 光线。</div>
+<div class="problem">某凸透镜的焦距为 $f$，当物体从无穷远处沿主光轴向透镜移动的过程中，像的移动情况是：先向 \_\_\_\_\_\_（填"靠近"或"远离"）透镜的方向移动，后向 \_\_\_\_\_\_（填"靠近"或"远离"）透镜的方向移动；当物体位于 \_\_\_\_\_\_ 处时，像与物间距离最小。</div>
+<div class="problem">某同学做凸透镜成像实验时，发现光屏上成一个倒立、缩小的实像，若保持透镜位置不动，将物体和光屏互换位置，则光屏上会成一个 \_\_\_\_\_\_、\_\_\_\_\_\_ 的 \_\_\_\_\_\_ 像（填像的性质）。</div>
+<div class="problem">一束光经过凹透镜折射后，折射光线的反向延长线交于凹透镜的焦点，则该入射光线 \_\_\_\_\_\_（填"一定"或"不一定"）平行于主光轴。</div>
+<div class="problem">某同学用焦距为 $10\,\text{cm}$ 的凸透镜做实验，当物体从距透镜 $30\,\text{cm}$ 处向透镜移动的过程中，像距的变化情况是 \_\_\_\_\_\_（填"一直变大""一直变小"或"先变大后变小"）。</div>
+<div class="problem">某凸透镜的焦距为 $12\,\text{cm}$，若要在光屏上得到一个正立的像，则 \_\_\_\_\_\_（填"能"或"不能"）实现，原因是 \_\_\_\_\_\_。</div>
+<div class="problem">眼睛的晶状体相当于 \_\_\_\_\_\_ 透镜，视网膜相当于 \_\_\_\_\_\_；人眼观察远近不同的物体时，是通过改变晶状体的 \_\_\_\_\_\_ 来改变焦距的。</div>
+<div class="problem">某数码相机的镜头焦距为 $8\,\text{mm}\sim 24\,\text{mm}$（变焦），则当焦距调至 $8\,\text{mm}$ 时，相当于 \_\_\_\_\_\_ 镜头（填"广角"或"长焦"），拍摄的视角较 \_\_\_\_\_\_（填"大"或"小"）。</div>
+</div>
+
+<hr class="chapter-break">
+
+<div class="subsection">八上 · 质量与密度（86–105）</div>
+<div class="problem-list">
+<div class="problem">质量的国际单位是 \_\_\_\_\_\_（填符号），常用单位还有吨、千克、克、毫克，它们之间的换算关系为：$1\,\text{t} = $ \_\_\_\_\_\_ $\text{kg} = $ \_\_\_\_\_\_ $\text{g} = $ \_\_\_\_\_\_ $\text{mg}$。</div>
+<div class="problem">某物体的质量为 $540\,\text{g}$，体积为 $200\,\text{cm}^3$，则该物体的密度为 \_\_\_\_\_\_ $\text{g/cm}^3 = $ \_\_\_\_\_\_ $\text{kg/m}^3$；查表可知该物体可能是 \_\_\_\_\_\_（填物质名称）。</div>
+<div class="problem">水的密度为 \_\_\_\_\_\_ $\text{g/cm}^3 = $ \_\_\_\_\_\_ $\text{kg/m}^3$；冰的密度为 $0.9\times 10^3\,\text{kg/m}^3$，表示的意义是 \_\_\_\_\_\_。</div>
+<div class="problem">一瓶矿泉水标有"净含量 $550\,\text{mL}$"，则这瓶水的质量为 \_\_\_\_\_\_ $\text{g}$，若将其放入冰箱冷冻室结成冰，则冰的体积为 \_\_\_\_\_\_ $\text{cm}^3$（冰的密度取 $0.9\,\text{g/cm}^3$）。</div>
+<div class="problem">同种物质组成的物体，其质量与体积的比值是 \_\_\_\_\_\_（填"相同"或"不同"）的，这个比值反映了物质的 \_\_\_\_\_\_。</div>
+<div class="problem">用天平和量筒测量固体密度的实验中，应先测 \_\_\_\_\_\_（填"质量"或"体积"），后测 \_\_\_\_\_\_（填"质量"或"体积"），目的是 \_\_\_\_\_\_。</div>
+<div class="problem">某同学在测量石块密度时，先用天平测出石块质量为 $48\,\text{g}$，再用量筒测出石块体积，量筒中原有水 $30\,\text{mL}$，放入石块后水面升至 $50\,\text{mL}$，则石块的密度为 \_\_\_\_\_\_ $\text{g/cm}^3$。</div>
+<div class="problem">一个空瓶的质量为 $200\,\text{g}$，装满水后总质量为 $700\,\text{g}$，若装满某液体后总质量为 $600\,\text{g}$，则该液体的密度为 \_\_\_\_\_\_ $\text{g/cm}^3$。</div>
+<div class="problem">某合金由密度为 $\rho_1$ 和 $\rho_2$ 的两种金属按质量比 $m_1:m_2=2:3$ 混合而成（混合后总体积等于各成分体积之和），则合金的密度为 \_\_\_\_\_\_（用 $\rho_1,\rho_2$ 表示）。</div>
+<div class="problem">一个质量为 $89\,\text{g}$ 的铜球，体积为 $20\,\text{cm}^3$，则铜球是 \_\_\_\_\_\_（填"实心"或"空心"）的，空心部分的体积为 \_\_\_\_\_\_ $\text{cm}^3$（铜的密度取 $8.9\,\text{g/cm}^3$）。</div>
+<div class="problem">一定质量的水结成冰后，其体积将变为原来的 \_\_\_\_\_\_ 倍（用分数表示）；若冰熔化成水后体积变为 $90\,\text{cm}^3$，则原来冰的体积为 \_\_\_\_\_\_ $\text{cm}^3$。</div>
+<div class="problem">某气凝胶是世界上最轻的固体材料之一，密度为 $3\,\text{mg/cm}^3 = $ \_\_\_\_\_\_ $\text{kg/m}^3$，其意义是 \_\_\_\_\_\_。</div>
+<div class="problem">两个由同种物质组成的物体，质量之比为 $2:3$，则它们的体积之比为 \_\_\_\_\_\_，密度之比为 \_\_\_\_\_\_。</div>
+<div class="problem">某金属块在空气中所受重力为 $7.9\,\text{N}$，浸没在水中时弹簧测力计的示数为 $6.9\,\text{N}$，则该金属块的密度为 \_\_\_\_\_\_ $\text{kg/m}^3$（$g$ 取 $10\,\text{N/kg}$）。</div>
+<div class="problem">一个容器的质量为 $0.2\,\text{kg}$，装满水时总质量为 $1.2\,\text{kg}$，装满某液体时总质量为 $1.4\,\text{kg}$，则该液体的密度为 \_\_\_\_\_\_ $\text{kg/m}^3$。</div>
+<div class="problem">甲、乙两个实心物体，它们的质量之比为 $3:2$，体积之比为 $4:3$，则它们的密度之比为 \_\_\_\_\_\_。</div>
+<div class="problem">某同学在测量液体密度时，测得液体的体积和液体与烧杯总质量的几组数据如下表：
+
+<table>
+<tr><th>液体的体积 $V/\text{cm}^3$</th><td>$10$</td><td>$20$</td><td>$30$</td><td>$40$</td></tr>
+<tr><th>液体与烧杯总质量 $m/\text{g}$</th><td>$30$</td><td>$38$</td><td>$46$</td><td>$54$</td></tr>
+</table>
+
+由数据可知，烧杯的质量为 \_\_\_\_\_\_ $\text{g}$，液体的密度为 \_\_\_\_\_\_ $\text{g/cm}^3$。</div>
+<div class="problem">某钢瓶内氧气的密度为 $6\,\text{kg/m}^3$，一次气焊用去其中的 $\dfrac{1}{3}$，则瓶中剩余氧气的密度为 \_\_\_\_\_\_ $\text{kg/m}^3$。</div>
+<div class="problem">一捆粗细均匀的铜导线，质量为 $8.9\,\text{kg}$，长度为 $100\,\text{m}$，则导线的横截面积为 \_\_\_\_\_\_ $\text{mm}^2$（铜的密度取 $8.9\times 10^3\,\text{kg/m}^3$）。</div>
+<div class="problem">某复合材料由密度为 $\rho_1$ 的材料 $A$ 和密度为 $\rho_2$ 的材料 $B$ 按体积比 $1:2$ 复合而成（复合后总体积等于两者体积之和），则复合材料的密度为 \_\_\_\_\_\_（用 $\rho_1,\rho_2$ 表示）。</div>
+</div>
+
+<hr class="chapter-break">
+
+<div class="subsection">八下 · 力与运动（106–120）</div>
+<div class="problem-list">
+<div class="problem">力的作用效果有两个：一是改变物体的 \_\_\_\_\_\_，二是改变物体的 \_\_\_\_\_\_。</div>
+<div class="problem">踢足球时，脚对足球施加力的作用，同时脚也感到痛，这说明物体间力的作用是 \_\_\_\_\_\_ 的；使脚感到痛的力的施力物体是 \_\_\_\_\_\_。</div>
+<div class="problem">弹簧测力计的原理是：在弹性限度内，弹簧的 \_\_\_\_\_\_ 与所受拉力大小成正比；某弹簧原长为 $5\,\text{cm}$，挂 $2\,\text{N}$ 的钩码时长 $6\,\text{cm}$，若挂 $6\,\text{N}$ 的钩码，则弹簧的长度为 \_\_\_\_\_\_ $\text{cm}$（在弹性限度内）。</div>
+<div class="problem">重力是由于 \_\_\_\_\_\_ 而使物体受到的力；重力的方向总是 \_\_\_\_\_\_，重力的作用点叫做物体的 \_\_\_\_\_\_；质量为 $2\,\text{kg}$ 的物体所受的重力为 \_\_\_\_\_\_ $\text{N}$（$g$ 取 $10\,\text{N/kg}$）。</div>
+<div class="problem">质量为 $60\,\text{kg}$ 的宇航员在月球上的质量为 \_\_\_\_\_\_ $\text{kg}$，在月球上所受的重力约为 \_\_\_\_\_\_ $\text{N}$（月球上 $g_{\text{月}}\approx 1.6\,\text{N/kg}$）。</div>
+<div class="problem">牛顿第一定律的内容是：一切物体在 \_\_\_\_\_\_ 时，总保持 \_\_\_\_\_\_ 状态或 \_\_\_\_\_\_ 状态；该定律 \_\_\_\_\_\_（填"能"或"不能"）直接用实验验证。</div>
+<div class="problem">物体保持原来运动状态不变的性质叫做 \_\_\_\_\_\_；一切物体都具有这种性质，惯性的大小只与物体的 \_\_\_\_\_\_ 有关，与物体是否受力、运动速度大小 \_\_\_\_\_\_（填"有关"或"无关"）。</div>
+<div class="problem">二力平衡的条件是：作用在同一物体上的两个力，大小 \_\_\_\_\_\_，方向 \_\_\_\_\_\_，并且作用在 \_\_\_\_\_\_ 上。</div>
+<div class="problem">一个重为 $50\,\text{N}$ 的物体放在水平桌面上，受到 $5\,\text{N}$ 的水平拉力作用做匀速直线运动，则物体受到的摩擦力为 \_\_\_\_\_\_ $\text{N}$；若拉力增大到 $8\,\text{N}$，则物体受到的摩擦力为 \_\_\_\_\_\_ $\text{N}$（不计空气阻力）。</div>
+<div class="problem">影响滑动摩擦力大小的因素有：\_\_\_\_\_\_ 和 \_\_\_\_\_\_；在自行车上，通过增大接触面粗糙程度来增大摩擦的部位有 \_\_\_\_\_\_（举一例），通过滚动代替滑动来减小摩擦的部位有 \_\_\_\_\_\_（举一例）。</div>
+<div class="problem">一辆重为 $2\times 10^4\,\text{N}$ 的汽车在水平公路上匀速行驶时受到的牵引力为 $2\times 10^3\,\text{N}$，则汽车受到的阻力为 \_\_\_\_\_\_ $\text{N}$；若汽车突然刹车，则汽车受到的合力方向向 \_\_\_\_\_\_（填"前"或"后"）。</div>
+<div class="problem">某人用力推静止在地面上的箱子，但未推动，此时箱子受到的静摩擦力大小为 \_\_\_\_\_\_（填"大于""等于"或"小于"）人的推力；当推力增大到某一值时箱子开始滑动，此时箱子受到的摩擦力为 \_\_\_\_\_\_（填"静摩擦力"或"滑动摩擦力"）。</div>
+<div class="problem">一个物体受到 $F_1=10\,\text{N}$、$F_2=15\,\text{N}$ 的两个力作用，若这些力在同一条直线上，则它们的合力可能为 \_\_\_\_\_\_ $\text{N}$ 或 \_\_\_\_\_\_ $\text{N}$。</div>
+<div class="problem">某同学用力 $F$ 竖直向上抛出一个质量为 $m$ 的小球，小球在上升过程中（不计空气阻力），受到的力为 \_\_\_\_\_\_，大小为 \_\_\_\_\_\_，方向 \_\_\_\_\_\_；若考虑空气阻力，且阻力大小恒为 $f$，则小球在上升过程中受到的合力大小为 \_\_\_\_\_\_，方向 \_\_\_\_\_\_。</div>
+<div class="problem">一氢气球重为 $10\,\text{N}$，所受空气浮力为 $16\,\text{N}$，由于受水平风力作用，气球沿与水平方向成 $30^\circ$ 角斜向上匀速上升，则气球受到的合力为 \_\_\_\_\_\_ $\text{N}$，水平风力大小为 \_\_\_\_\_\_ $\text{N}$。</div>
+</div>
+
+<hr class="section-divider">
+
+<!-- ===== 第二部分：计算题与解答题 ===== -->
+<div class="section-title">第二部分　计算题与解答题（共 80 小题）</div>
+
+<div class="subsection">八上 · 机械运动（121–130）</div>
+<div class="problem-list">
+<div class="problem">一辆汽车以 $72\,\text{km/h}$ 的速度匀速行驶，司机发现前方有障碍物，立即刹车，汽车做匀减速直线运动，加速度大小为 $4\,\text{m/s}^2$。求：(1) 刹车后 $3\,\text{s}$ 末汽车的速度；(2) 刹车后 $6\,\text{s}$ 内汽车的位移。</div>
+<div class="problem">甲、乙两物体同时从同一地点出发，甲以 $6\,\text{m/s}$ 的速度匀速前进，乙以 $2\,\text{m/s}^2$ 的加速度从静止开始做匀加速直线运动。求：(1) 经过多长时间乙追上甲？(2) 乙追上甲时两者的速度各为多少？</div>
+<div class="problem">一列火车全长 $200\,\text{m}$，以 $20\,\text{m/s}$ 的速度匀速通过一座大桥，测得火车完全在桥上的时间为 $45\,\text{s}$。求：(1) 大桥的长度；(2) 火车全部通过大桥所需的时间。</div>
+<div class="problem">某同学乘坐电梯从一楼到五楼，电梯先匀加速上升，然后匀速上升，最后匀减速上升直至停止。已知加速和减速阶段的加速度大小均为 $1\,\text{m/s}^2$，最大速度为 $3\,\text{m/s}$，一楼到五楼的高度差为 $15\,\text{m}$。求：(1) 电梯上升的总时间；(2) 若电梯以最大速度匀速上升，所需时间又为多少？</div>
+<div class="problem">$A$、$B$ 两地相距 $120\,\text{km}$，甲从 $A$ 地出发以 $30\,\text{km/h}$ 的速度向 $B$ 地行驶，乙从 $B$ 地出发以 $20\,\text{km/h}$ 的速度向 $A$ 地行驶。若两人同时出发，求：(1) 经过多长时间两人相遇？(2) 相遇时距离 $A$ 地多远？(3) 若甲出发 $1\,\text{h}$ 后乙才出发，则乙出发后多久两人相遇？</div>
+<div class="problem">一物体做匀变速直线运动，其 $v\text{-}t$ 图像是一条倾斜直线，初速度 $v_0=4\,\text{m/s}$，末速度 $v_t=12\,\text{m/s}$，时间 $t=4\,\text{s}$。求：(1) 物体的加速度；(2) $4\,\text{s}$ 内的位移；(3) 前 $2\,\text{s}$ 内的平均速度。</div>
+<div class="problem">一艘快艇以 $8\,\text{m/s}$ 的速度在静水中行驶，现在水流速度为 $3\,\text{m/s}$ 的河中航行。求：(1) 若快艇垂直于河岸渡河，渡河时间为 $40\,\text{s}$，则河宽为多少米？(2) 若要使快艇到达正对岸，则快艇的航向应与河岸成多大角度？(3) 在上述两种情况下，快艇的实际位移各为多少？</div>
+<div class="problem">某同学在百米赛跑中，起跑阶段做匀加速直线运动，加速度为 $2.5\,\text{m/s}^2$，加速到最大速度 $10\,\text{m/s}$ 后保持匀速。求：(1) 加速阶段所用的时间；(2) 加速阶段的位移；(3) 跑完全程的总时间。</div>
+<div class="problem">甲、乙两辆汽车沿平直公路同向匀速行驶，甲车在前，速度为 $15\,\text{m/s}$，乙车在后，速度为 $25\,\text{m/s}$。当乙车距甲车 $80\,\text{m}$ 时，乙车开始刹车做匀减速直线运动，加速度大小为 $2\,\text{m/s}^2$。问乙车能否追上甲车？（要求通过计算说明）</div>
+<div class="problem">一物体从斜面上某点由静止开始沿斜面下滑，斜面倾角为 $30^\circ$，物体与斜面间的动摩擦因数为 $0.2$。求物体下滑的加速度。（$g$ 取 $10\,\text{m/s}^2$）</div>
+</div>
+
+<hr class="chapter-break">
+
+<div class="subsection">八上 · 声现象（131–135）</div>
+<div class="problem-list">
+<div class="problem">某同学对着一座高山大喊一声，经过 $4\,\text{s}$ 后听到回声。已知声音在空气中的传播速度为 $340\,\text{m/s}$，求：(1) 该同学距离高山有多远？(2) 若该同学以 $5\,\text{m/s}$ 的速度向高山走去，则他大喊后经过多长时间听到回声？</div>
+<div class="problem">一架超音速战斗机以 $2.5$ 倍音速飞行（音速取 $340\,\text{m/s}$），当它飞到观察者正上方时发出一声轰鸣，问观察者多长时间后才能听到这声轰鸣？此时战斗机已飞到观察者正上方多远的水平距离处？</div>
+<div class="problem">某潜艇在海面下 $200\,\text{m}$ 深处向海面发射超声波探测信号，经过 $0.28\,\text{s}$ 后接收到从海面反射回来的信号。已知超声波在海水中的传播速度为 $1500\,\text{m/s}$，求：(1) 超声波从发射到遇到海面所经历的时间；(2) 潜艇上方的海水深度。</div>
+<div class="problem">频率为 $256\,\text{Hz}$ 的音叉发出的声音在空气中传播，波长为 $1.33\,\text{m}$。求：(1) 空气中声速为多少？(2) 若同一音叉在水中发声，频率为 $512\,\text{Hz}$，已知水中声速为 $1500\,\text{m/s}$，求水中的波长。（注：音叉频率由音叉本身决定，不因介质改变）</div>
+<div class="problem">甲、乙两列火车相向行驶，甲车速度为 $108\,\text{km/h}$，乙车速度为 $72\,\text{km/h}$。当两车相距 $1000\,\text{m}$ 时，甲车鸣笛一声，求乙车司机从听到笛声到两车相遇需要多长时间？（声速取 $340\,\text{m/s}$）</div>
+</div>
+
+<hr class="chapter-break">
+
+<div class="subsection">八上 · 物态变化（136–140）</div>
+<div class="problem-list">
+<div class="problem">质量为 $2\,\text{kg}$ 的冰，温度为 $-10^\circ\text{C}$，加热至全部熔化为 $0^\circ\text{C}$ 的水。已知冰的比热容为 $2.1\times 10^3\,\text{J/(kg·℃)}$，冰的熔化热为 $3.36\times 10^5\,\text{J/kg}$。求：(1) 冰温度升高到 $0^\circ\text{C}$ 时吸收的热量；(2) 冰全部熔化吸收的热量；(3) 整个过程吸收的总热量。</div>
+<div class="problem">在标准大气压下，将 $500\,\text{g}$ 温度为 $80^\circ\text{C}$ 的热水与 $300\,\text{g}$ 温度为 $10^\circ\text{C}$ 的冷水混合，不计热量损失。求：(1) 混合后的共同温度；(2) 若混合过程中有 $10\%$ 的热量散失到环境中，则实际混合温度为多少？</div>
+<div class="problem">某房间需要供暖，室内空气的质量为 $100\,\text{kg}$，空气的比热容为 $1.0\times 10^3\,\text{J/(kg·℃)}$。若要将室温从 $10^\circ\text{C}$ 升高到 $20^\circ\text{C}$，需要供给多少热量？若采用电热器供热，效率为 $80\%$，则需要消耗多少电能？</div>
+<div class="problem">冬天，窗户玻璃上会出现冰花。已知室内温度为 $20^\circ\text{C}$，室外温度为 $-10^\circ\text{C}$，窗户玻璃的面积为 $2\,\text{m}^2$，玻璃的导热系数为 $0.8\,\text{W/(m·℃)}$，厚度为 $5\,\text{mm}$。求：(1) 单位时间内通过玻璃散失的热量；(2) 若室内湿度较大，水蒸气在玻璃内侧凝华形成冰花，已知冰的升华热为 $2.8\times 10^6\,\text{J/kg}$，若每小时在玻璃上形成 $5\,\text{g}$ 冰花，则每小时因凝华释放的热量为多少？</div>
+<div class="problem">某同学做"探究水沸腾"实验，用酒精灯加热 $200\,\text{g}$ 水，水的初温为 $20^\circ\text{C}$，加热至沸腾（标准大气压下）共用时 $10\,\text{min}$，水的比热容为 $4.2\times 10^3\,\text{J/(kg·℃)}$，酒精的热值为 $3.0\times 10^7\,\text{J/kg}$。求：(1) 水吸收的热量；(2) 若酒精灯的效率为 $30\%$，则加热过程中消耗了多少酒精？</div>
+</div>
+
+<hr class="chapter-break">
+
+<div class="subsection">八上 · 光现象（141–145）</div>
+<div class="problem-list">
+<div class="problem">一束光从空气射入某种玻璃，入射角为 $60^\circ$，折射角为 $30^\circ$。求：(1) 这种玻璃的折射率；(2) 光在玻璃中的传播速度；(3) 若光从玻璃射向空气，发生全反射的临界角是多少？</div>
+<div class="problem">某水池深 $3\,\text{m}$，池边有一棵树高 $4\,\text{m}$，树到水池边缘的水平距离为 $2\,\text{m}$。一人站在池边观察树在水中的倒影，求树顶的倒影到水面的距离。若此人蹲下观察，倒影的位置是否改变？</div>
+<div class="problem">一平面镜与水平面成 $45^\circ$ 角放置，一束光垂直入射到镜面上，求反射光线与水平面的夹角。若平面镜绕入射点旋转 $15^\circ$，则反射光线转过的角度为多少？</div>
+<div class="problem">身高 $1.7\,\text{m}$ 的人站在竖直平面镜前 $2\,\text{m}$ 处，平面镜高 $1.0\,\text{m}$，镜的上端距地面 $1.5\,\text{m}$。问此人能否在镜中看到自己的全身像？若能，说明理由；若不能，他至少需要多高的平面镜才能看到自己的全身像？</div>
+<div class="problem">一束平行光以 $45^\circ$ 角入射到一块厚度为 $d=4\,\text{cm}$、折射率为 $n=\sqrt{2}$ 的平行玻璃砖上。求：(1) 折射角；(2) 出射光线相对于入射光线的侧移量。</div>
+</div>
+
+<hr class="chapter-break">
+
+<div class="subsection">八上 · 透镜及其应用（146–155）</div>
+<div class="problem-list">
+<div class="problem">某凸透镜的焦距为 $10\,\text{cm}$，物体放在距透镜 $15\,\text{cm}$ 处。求：(1) 像的位置（像距）；(2) 像的性质；(3) 若物体向透镜移动 $3\,\text{cm}$，则像如何移动？移动了多少？</div>
+<div class="problem">某同学用焦距为 $12\,\text{cm}$ 的凸透镜做成像实验，当物体距透镜 $30\,\text{cm}$ 时，在光屏上得到清晰的像。求：(1) 像距和像的性质；(2) 若保持物体和透镜位置不变，将光屏向透镜移动 $3\,\text{cm}$，则光屏上还能否得到清晰的像？若想得到清晰的像，应如何调节透镜？</div>
+<div class="problem">某照相机镜头的焦距为 $50\,\text{mm}$，拍摄一个身高 $1.7\,\text{m}$ 的人，人距镜头 $5\,\text{m}$。求：(1) 底片上像的高度；(2) 若要拍摄全身照，人应离相机更远还是更近？为什么？</div>
+<div class="problem">某投影仪的镜头焦距为 $20\,\text{cm}$，投影片到镜头的距离为 $25\,\text{cm}$。求：(1) 屏幕到镜头的距离（像距）；(2) 若投影片画面的高度为 $4\,\text{cm}$，则屏幕上的像的高度为多少？(3) 若要使屏幕上的像更大些，应如何调节投影仪？</div>
+<div class="problem">某同学用凸透镜观察邮票上的图案，邮票到透镜的距离为 $5\,\text{cm}$，透镜的焦距为 $10\,\text{cm}$。求：(1) 此时成什么性质的像？(2) 若将此透镜作为放大镜使用，为了看到更大的像，应如何调节透镜与物体的距离？</div>
+<div class="problem">某显微镜的目镜焦距为 $5\,\text{cm}$，物镜焦距为 $1\,\text{cm}$，两镜间距为 $16\,\text{cm}$。若物体经物镜所成的实像恰好位于目镜的一倍焦距内，求：(1) 物体到物镜的距离；(2) 显微镜的放大倍数（明视距离取 $25\,\text{cm}$）。</div>
+<div class="problem">某望远镜的物镜焦距为 $80\,\text{cm}$，目镜焦距为 $4\,\text{cm}$。求：(1) 望远镜的放大倍数；(2) 若用该望远镜观察远处 $1000\,\text{m}$ 高的一座山，山在目镜中所成的像的高度为多少？（人眼到目镜距离忽略不计）</div>
+<div class="problem">某同学做凸透镜成像实验时，无论怎样移动光屏都无法在光屏上得到清晰的像，可能的原因有哪些？若想在光屏上得到正立的像，是否可能？为什么？</div>
+<div class="problem">一束平行光经凸透镜会聚于焦点，若在焦点处放一个点光源，则点光源发出的光经凸透镜折射后将如何传播？试解释其原理。若将点光源放在焦点以内，情况又将如何？</div>
+<div class="problem">某数码相机镜头的焦距为 $f=8\,\text{mm}$，拍摄时像距 $v$ 与物距 $u$ 满足透镜成像公式 $\dfrac{1}{u}+\dfrac{1}{v}=\dfrac{1}{f}$。若拍摄 $2\,\text{m}$ 处的物体，求像距 $v$；若拍摄 $1\,\text{m}$ 处的物体，像距又为多少？比较两种情况下像距的变化。</div>
+</div>
+
+<hr class="chapter-break">
+
+<div class="subsection">八上 · 质量与密度（156–165）</div>
+<div class="problem-list">
+<div class="problem">一个空瓶的质量为 $100\,\text{g}$，装满水后总质量为 $600\,\text{g}$。若用该瓶装满某种待测液体后总质量为 $500\,\text{g}$，求该液体的密度。</div>
+<div class="problem">某合金由金和铜两种金属组成，总质量为 $200\,\text{g}$，总体积为 $15\,\text{cm}^3$。已知金的密度为 $19.3\,\text{g/cm}^3$，铜的密度为 $8.9\,\text{g/cm}^3$。求合金中金和铜的质量各为多少？</div>
+<div class="problem">一块石碑的体积为 $30\,\text{m}^3$，为测其密度，取一小块作为样品，测得其质量为 $140\,\text{g}$，体积为 $50\,\text{cm}^3$。求：(1) 石碑的密度；(2) 石碑的质量。</div>
+<div class="problem">一个质量为 $89\,\text{g}$ 的空心铜球，体积为 $20\,\text{cm}^3$。(1) 判断该铜球是否空心；(2) 若为空心，求空心部分的体积；(3) 若在空心部分注满水银，则球的总质量为多少？（铜的密度取 $8.9\,\text{g/cm}^3$，水银的密度取 $13.6\,\text{g/cm}^3$）</div>
+<div class="problem">某同学在测量某液体密度时，测得液体体积 $V$ 和液体与烧杯总质量 $m$ 的几组数据如下表：
+
+<table>
+<tr><th>$V/\text{cm}^3$</th><td>$10$</td><td>$20$</td><td>$30$</td><td>$40$</td></tr>
+<tr><th>$m/\text{g}$</th><td>$32$</td><td>$40$</td><td>$48$</td><td>$56$</td></tr>
+</table>
+
+求：(1) 烧杯的质量；(2) 液体的密度；(3) 若液体体积为 $50\,\text{cm}^3$，则液体与烧杯的总质量为多少？</div>
+<div class="problem">一捆铜导线的质量为 $17.8\,\text{kg}$，横截面积为 $2\,\text{mm}^2$。已知铜的密度为 $8.9\times 10^3\,\text{kg/m}^3$，求导线的长度。</div>
+<div class="problem">某钢瓶内装有氧气，密度为 $6\,\text{kg/m}^3$，一次气焊用去其中的 $\dfrac{1}{3}$，求剩余氧气的密度。</div>
+<div class="problem">某复合材料由密度为 $\rho_1$ 的材料 $A$ 和密度为 $\rho_2$ 的材料 $B$ 按质量比 $1:2$ 均匀混合而成（混合后总体积等于各成分体积之和）。求复合材料的密度（用 $\rho_1,\rho_2$ 表示）。</div>
+<div class="problem">一个容积为 $2\,\text{L}$ 的瓶子，最多能装多少千克的水？若装满某种植物油，质量为 $1.6\,\text{kg}$，则该植物油的密度为多大？（水的密度取 $1.0\,\text{g/cm}^3$）</div>
+<div class="problem">某同学在实验室测量一个小石块的密度，实验步骤如下：①用天平测出小石块的质量 $m=54\,\text{g}$；②在量筒中倒入适量的水，读出水面对应的刻度 $V_1=30\,\text{mL}$；③将小石块用细线系好，缓慢放入量筒中，待小石块完全浸没后，读出水面对应的刻度 $V_2=50\,\text{mL}$。求：(1) 小石块的密度；(2) 若小石块放入量筒时有部分水溅出，则测得的密度值将偏大还是偏小？说明理由。</div>
+</div>
+
+<hr class="chapter-break">
+
+<div class="subsection">八下 · 力与运动（166–175）</div>
+<div class="problem-list">
+<div class="problem">质量为 $10\,\text{kg}$ 的物体在水平地面上受到 $50\,\text{N}$ 的水平拉力作用，由静止开始做匀加速直线运动，物体与地面间的动摩擦因数为 $0.3$。求：(1) 物体受到的摩擦力大小；(2) 物体的加速度；(3) 物体运动 $5\,\text{s}$ 后的速度和位移。（$g$ 取 $10\,\text{N/kg}$）</div>
+<div class="problem">一质量为 $2\,\text{kg}$ 的物体在水平拉力作用下沿水平面做匀速直线运动，已知物体与水平面间的动摩擦因数为 $0.2$。求：(1) 水平拉力的大小；(2) 若将拉力增大到 $10\,\text{N}$，则物体受到的摩擦力和加速度分别为多少？(3) 撤去拉力后，物体还能滑行多远？（设滑行过程中动摩擦因数不变，$g$ 取 $10\,\text{N/kg}$）</div>
+<div class="problem">一质量为 $60\,\text{kg}$ 的滑雪者从静止开始沿倾角为 $30^\circ$ 的雪坡匀加速滑下，所受阻力为 $100\,\text{N}$。求：(1) 滑雪者沿斜坡方向的合力；(2) 滑雪者的加速度；(3) 滑雪者滑下 $50\,\text{m}$ 时的速度。（$g$ 取 $10\,\text{N/kg}$）</div>
+<div class="problem">一氢气球重 $10\,\text{N}$，所受空气浮力为 $16\,\text{N}$，由于受水平风力作用，气球沿与水平方向成 $30^\circ$ 角斜向上匀速上升。求：(1) 气球受到的合力大小；(2) 水平风力的大小；(3) 空气对气球的合力（包括浮力和阻力）大小及方向。</div>
+<div class="problem">某同学在体重计上向下蹲的过程中，观察到体重计的示数先变小后变大，最终恢复到原来的数值。试分析这一过程中体重计示数变化的原因（用牛顿运动定律解释）。</div>
+<div class="problem">质量为 $5\,\text{kg}$ 的物体放在水平传送带上，传送带以 $2\,\text{m/s}$ 的速度匀速运行。物体与传送带间的动摩擦因数为 $0.4$。求：(1) 物体刚放到传送带上时的加速度；(2) 物体经过多长时间与传送带达到共速；(3) 在此过程中物体相对传送带的位移。（$g$ 取 $10\,\text{N/kg}$）</div>
+<div class="problem">甲、乙两物体叠放在水平桌面上，甲的质量为 $2\,\text{kg}$，乙的质量为 $3\,\text{kg}$。用水平力 $F=10\,\text{N}$ 拉乙，甲、乙一起匀速运动。求：(1) 乙对甲的摩擦力大小和方向；(2) 桌面对乙的摩擦力大小和方向；(3) 若拉力增大到 $15\,\text{N}$，甲、乙仍相对静止一起运动，此时甲、乙间的摩擦力为多少？（设甲、乙间最大静摩擦力等于滑动摩擦力，$g$ 取 $10\,\text{N/kg}$）</div>
+<div class="problem">一轻质弹簧原长为 $10\,\text{cm}$，下端挂 $20\,\text{N}$ 的重物时长 $12\,\text{cm}$。若改挂 $30\,\text{N}$ 的重物，求弹簧的长度（在弹性限度内）。若用手将弹簧从 $12\,\text{cm}$ 拉长到 $15\,\text{cm}$，则手对弹簧的拉力为多少？</div>
+<div class="problem">一物体从 $h=20\,\text{m}$ 高处自由落下，不计空气阻力。求：(1) 物体落地所需的时间；(2) 落地时的速度；(3) 物体下落最后 $1\,\text{s}$ 内的位移。（$g$ 取 $10\,\text{N/kg}$）</div>
+<div class="problem">质量为 $m$ 的物体在水平恒力 $F$ 作用下沿水平面做匀加速直线运动，物体与水平面间的动摩擦因数为 $\mu$。求物体的加速度表达式。若 $m=4\,\text{kg}$，$F=20\,\text{N}$，$\mu=0.2$，求加速度的具体数值。（$g$ 取 $10\,\text{N/kg}$）</div>
+</div>
+
+<hr class="chapter-break">
+
+<div class="subsection">八下 · 压强（176–185）</div>
+<div class="problem-list">
+<div class="problem">质量为 $50\,\text{kg}$ 的人双脚站立在水平地面上，每只鞋底的面积为 $200\,\text{cm}^2$。求：(1) 人对地面的压力；(2) 人对地面的压强。(3) 若此人单脚站立，压强又为多少？（$g$ 取 $10\,\text{N/kg}$）</div>
+<div class="problem">一个底面积为 $100\,\text{cm}^2$、高为 $10\,\text{cm}$ 的圆柱形容器，质量为 $0.5\,\text{kg}$，容器内装有 $8\,\text{cm}$ 深的水。将容器放在水平桌面上。求：(1) 水对容器底的压强和压力；(2) 容器对桌面的压力和压强。（$g$ 取 $10\,\text{N/kg}$）</div>
+<div class="problem">某水库大坝高 $50\,\text{m}$，上游水位为 $45\,\text{m}$（即水深 $45\,\text{m}$）。求：(1) 坝底受到水的压强；(2) 若坝底面积为 $1000\,\text{m}^2$，则坝底受到水的压力为多少？（水的密度取 $1.0\times 10^3\,\text{kg/m}^3$，$g$ 取 $10\,\text{N/kg}$）</div>
+<div class="problem">一个两端开口的 U 形管中装有水银，从左端注入某种液体后，右端水银面比左端高 $4\,\text{cm}$，左端液面比右端高 $68\,\text{cm}$。已知水银的密度为 $13.6\times 10^3\,\text{kg/m}^3$，求注入液体的密度。</div>
+<div class="problem">一冰块漂浮在水面上，露出水面的体积为 $100\,\text{cm}^3$，已知冰的密度为 $0.9\times 10^3\,\text{kg/m}^3$。求：(1) 冰块的总体积；(2) 冰块融化后，水面的高度将如何变化？说明理由。</div>
+<div class="problem">某潜水艇潜入水下 $100\,\text{m}$ 深处，艇壳的面积为 $2000\,\text{m}^2$。求：(1) 艇壳受到海水的压强；(2) 艇壳受到海水的压力；（海水密度取 $1.03\times 10^3\,\text{kg/m}^3$，$g$ 取 $10\,\text{N/kg}$）(3) 若潜水艇从 $100\,\text{m}$ 深处上浮到 $50\,\text{m}$ 深处，艇壳受到的压力减少了多少？</div>
+<div class="problem">一个底面积为 $200\,\text{cm}^2$ 的圆柱形容器中装有某种液体，将一重为 $5\,\text{N}$ 的实心金属块用细线悬挂着浸没在液体中（不接触容器底），此时容器内液体深度为 $20\,\text{cm}$，液体对容器底的压强为 $2.4\times 10^3\,\text{Pa}$。求：(1) 液体的密度；(2) 金属块受到的浮力；(3) 细线对金属块的拉力。</div>
+<div class="problem">一长方体木块重 $10\,\text{N}$，底面积为 $200\,\text{cm}^2$，高为 $10\,\text{cm}$。将其放入水中，静止时有 $\dfrac{2}{5}$ 的体积露出水面。求：(1) 木块受到的浮力；(2) 木块的密度；(3) 若在木块上放一铁块，使木块刚好全部浸没在水中，则铁块的重力为多少？（已知铁的密度为 $7.9\,\text{g/cm}^3$，$g$ 取 $10\,\text{N/kg}$）</div>
+<div class="problem">某液压机的小活塞面积为 $10\,\text{cm}^2$，大活塞面积为 $200\,\text{cm}^2$。在小活塞上施加 $500\,\text{N}$ 的压力。求：(1) 小活塞产生的压强；(2) 大活塞能产生多大的举力（不计活塞自重和摩擦）；(3) 若小活塞下压的距离为 $20\,\text{cm}$，则大活塞上升的距离为多少？</div>
+<div class="problem">一质量为 $2\,\text{kg}$ 的平底玻璃杯，底面积为 $100\,\text{cm}^2$，内装 $3\,\text{kg}$ 的水，水深 $15\,\text{cm}$，杯子放在水平桌面上。求：(1) 水对杯底的压强和压力；(2) 杯子对桌面的压强；(3) 若将杯子倒置（假设水不溢出），水对杯底的压强将如何变化？为什么？（$g$ 取 $10\,\text{N/kg}$）</div>
+</div>
+
+<hr class="chapter-break">
+
+<div class="subsection">八下 · 浮力（186–195）</div>
+<div class="problem-list">
+<div class="problem">一个体积为 $500\,\text{cm}^3$ 的物体，浸没在水中时受到的浮力为多少？若将该物体浸没在密度为 $0.8\times 10^3\,\text{kg/m}^3$ 的酒精中，受到的浮力又为多少？（$g$ 取 $10\,\text{N/kg}$）</div>
+<div class="problem">一金属块在空气中称重为 $7.9\,\text{N}$，浸没在水中时弹簧测力计示数为 $6.9\,\text{N}$。求：(1) 金属块受到的浮力；(2) 金属块的体积；(3) 金属块的密度。</div>
+<div class="problem">一木块漂浮在水面上，有 $\dfrac{2}{5}$ 的体积露出水面。求：(1) 木块的密度；(2) 若将木块放入密度为 $0.8\times 10^3\,\text{kg/m}^3$ 的酒精中，木块静止时露出液面的体积占总体积的几分之几？</div>
+<div class="problem">一个重为 $10\,\text{N}$、体积为 $1.2\times 10^3\,\text{cm}^3$ 的空心球，轻轻放入水中。求：(1) 球静止时受到的浮力；(2) 球静止时是漂浮、悬浮还是沉底？说明理由。</div>
+<div class="problem">一弹簧测力计下端挂一金属块，在空气中示数为 $15\,\text{N}$，浸没在水中时示数为 $10\,\text{N}$，浸没在某未知液体中时示数为 $9\,\text{N}$。求：(1) 金属块的体积；(2) 金属块的密度；(3) 未知液体的密度。</div>
+<div class="problem">一密度为 $0.6\times 10^3\,\text{kg/m}^3$ 的木块，体积为 $1000\,\text{cm}^3$，用细绳系住使其浸没在水中。求：(1) 木块受到的浮力；(2) 细绳对木块的拉力；(3) 若剪断细绳，木块静止时露出水面的体积。</div>
+<div class="problem">某热气球自身重 $2000\,\text{N}$，加热后气囊膨胀，排开空气的重力为 $2500\,\text{N}$。求：(1) 热气球受到的浮力；(2) 热气球最多能吊起多重的货物匀速升空？(3) 若要使热气球下降，应采取什么措施？</div>
+<div class="problem">一质量为 $540\,\text{g}$ 的铝球，体积为 $300\,\text{cm}^3$，将其浸没在水中后放手。求：(1) 铝球静止时受到的浮力；(2) 铝球静止时是漂浮、悬浮还是沉底？（铝的密度取 $2.7\,\text{g/cm}^3$，$g$ 取 $10\,\text{N/kg}$）</div>
+<div class="problem">一艘轮船空载时排水量为 $2000\,\text{t}$，满载时排水量为 $5000\,\text{t}$。求：(1) 轮船自身的质量；(2) 轮船最大载货量；(3) 若轮船从河里驶入海里，排水量是否变化？船身将上浮还是下沉？（海水的密度大于河水）</div>
+<div class="problem">一底面积为 $100\,\text{cm}^3$ 的圆柱形容器中装有水，将一重为 $5\,\text{N}$ 的实心物块用细线系住，使其一半体积浸没在水中，此时细线对物块的拉力为 $3\,\text{N}$，水面高度为 $15\,\text{cm}$。求：(1) 物块的密度；(2) 若剪断细线，物块静止时受到的浮力；(3) 剪断细线后，容器底部受到水的压强变化了多少？</div>
+</div>
+
+<hr class="chapter-break">
+
+<div class="subsection">八下 · 功和机械能（196–200）</div>
+<div class="problem-list">
+<div class="problem">一个人用 $50\,\text{N}$ 的水平推力推着重为 $200\,\text{N}$ 的箱子在水平地面上匀速前进了 $10\,\text{m}$。求：(1) 人对箱子做的功；(2) 重力对箱子做的功；(3) 若此人将箱子匀速举高 $1.5\,\text{m}$，则人又做了多少功？</div>
+<div class="problem">一名质量为 $50\,\text{kg}$ 的中学生，从一楼登上四楼，每层楼高 $3\,\text{m}$。求：(1) 该同学克服重力做的功；(2) 若该同学登楼用时 $30\,\text{s}$，则他登楼的功率是多少？(3) 若该同学跑步上楼，功率将如何变化？（$g$ 取 $10\,\text{N/kg}$）</div>
+<div class="problem">一辆质量为 $1.5\,\text{t}$ 的小汽车，以 $72\,\text{km/h}$ 的速度在水平公路上匀速行驶，发动机的输出功率为 $30\,\text{kW}$。求：(1) 汽车受到的阻力；(2) 若汽车以同样的功率在倾角为 $30^\circ$ 的斜坡上匀速上行，受到的阻力为 $2000\,\text{N}$，则汽车的速度为多少？（$g$ 取 $10\,\text{N/kg}$）</div>
+<div class="problem">一物体从光滑斜面上由静止滑下，斜面高 $h=5\,\text{m}$，长 $L=10\,\text{m}$。求：(1) 物体滑到斜面底端时的速度；(2) 物体在斜面中点处的速度；(3) 若斜面粗糙，物体滑到底端时的速度为 $8\,\text{m/s}$，则克服摩擦力做了多少功？（物体质量 $m=2\,\text{kg}$，$g$ 取 $10\,\text{N/kg}$）</div>
+<div class="problem">一小球从距地面 $20\,\text{m}$ 高处自由落下，碰地后反弹到 $12.8\,\text{m}$ 高，若小球质量为 $0.5\,\text{kg}$，求：(1) 小球下落过程中重力做的功；(2) 小球碰地前的动能；(3) 小球反弹过程中损失的机械能。（$g$ 取 $10\,\text{N/kg}$）</div>
+</div>
+
+<!-- ===== 参考答案 ===== -->
+<div class="answer-section">
+    <div class="section-title">参考答案</div>
+    
+    <div class="subsection">填空题答案（1–120）</div>
+    <div class="answer-list">
+        <div class="answer-item">$5$；$50$</div>
+        <div class="answer-item">$9:4$</div>
+        <div class="answer-item">$\dfrac{2v_1v_2}{v_1+v_2}$</div>
+        <div class="answer-item">运动；运动</div>
+        <div class="answer-item">$100$</div>
+        <div class="answer-item">（依图而定，此处略）</div>
+        <div class="answer-item">$3000$</div>
+        <div class="answer-item">$\text{cm}$；$\text{km/h}$</div>
+        <div class="answer-item">匀速直线；匀加速直线</div>
+        <div class="answer-item">$4$；$12$</div>
+        <div class="answer-item">$20$</div>
+        <div class="answer-item">匀加速；不为零</div>
+        <div class="answer-item">$2.5$；$6.25$</div>
+        <div class="answer-item">$8$</div>
+        <div class="answer-item">$150$</div>
+        <div class="answer-item">$340$；快</div>
+        <div class="answer-item">$200$；能</div>
+        <div class="answer-item">信息；能量</div>
+        <div class="answer-item">$25$</div>
+        <div class="answer-item">反射；$0.1$</div>
+        <div class="answer-item">$500$；可听</div>
+        <div class="answer-item">$\text{dB}$；$50$</div>
+        <div class="answer-item">$0.773$（或约 $0.77$）；不变</div>
+        <div class="answer-item">$0.3$</div>
+        <div class="answer-item">$1000$</div>
+        <div class="answer-item">$0$；$100$</div>
+        <div class="answer-item">$38.5$</div>
+        <div class="answer-item">保持不变；持续升高</div>
+        <div class="answer-item">固；液；固液共存</div>
+        <div class="answer-item">低于</div>
+        <div class="answer-item">降低温度；压缩体积；压缩体积</div>
+        <div class="answer-item">室内；凝华</div>
+        <div class="answer-item">升华；凝华</div>
+        <div class="answer-item">晶体；某一确定值</div>
+        <div class="answer-item">任何；一定；表面；内部和表面同时</div>
+        <div class="answer-item">升华；吸热</div>
+        <div class="answer-item">$1.902\times 10^3$（或 $1902$）</div>
+        <div class="answer-item">沸点</div>
+        <div class="answer-item">液化；放热</div>
+        <div class="answer-item">凝固；放热</div>
+        <div class="answer-item">$48$；$4$</div>
+        <div class="answer-item">氮</div>
+        <div class="answer-item">汽化；液化</div>
+        <div class="answer-item">$6.72\times 10^5$</div>
+        <div class="answer-item">比热容；多</div>
+        <div class="answer-item">$3.0\times 10^8$；小</div>
+        <div class="answer-item">$0$；$0$；$0$</div>
+        <div class="answer-item">$60$；$60$；$30$</div>
+        <div class="answer-item">相等；相等；垂直；虚</div>
+        <div class="answer-item">$6$；$2$</div>
+        <div class="answer-item">发生；小于</div>
+        <div class="answer-item">大于；全反射</div>
+        <div class="answer-item">浅；折射</div>
+        <div class="answer-item">色散；红；绿；蓝</div>
+        <div class="answer-item">反射；反射；吸收</div>
+        <div class="answer-item">$\sqrt{2}$；小于</div>
+        <div class="answer-item">平面镜；反射；凸面镜；反射</div>
+        <div class="answer-item">$1.5$</div>
+        <div class="answer-item">$\dfrac{2}{3}$；$41.8$</div>
+        <div class="answer-item">$0.8$；$0.8$</div>
+        <div class="answer-item">反射；$3.8\times 10^8$</div>
+        <div class="answer-item">全反射；大</div>
+        <div class="answer-item">$(1,1)$</div>
+        <div class="answer-item">不改变；平移</div>
+        <div class="answer-item">变大；直线传播</div>
+        <div class="answer-item">会聚；发散</div>
+        <div class="answer-item">焦点；$F$；焦距；$f$</div>
+        <div class="answer-item">倒立；放大；实；$20\,\text{cm}<v<40\,\text{cm}$</div>
+        <div class="answer-item">倒立；缩小；实；照相机；倒立；放大；实；投影仪</div>
+        <div class="answer-item">$10\,\text{cm}<f<20\,\text{cm}$；小</div>
+        <div class="answer-item">厚；强；前；凹</div>
+        <div class="answer-item">薄；弱；后；凸</div>
+        <div class="answer-item">$50$</div>
+        <div class="answer-item">倒立；放大；实；远离；靠近</div>
+        <div class="answer-item">倒立；放大；实；正立；放大；虚</div>
+        <div class="answer-item">倒立；缩小；实；正立；放大；虚</div>
+        <div class="answer-item">$5$</div>
+        <div class="answer-item">平行</div>
+        <div class="answer-item">远离；靠近；$u=2f$</div>
+        <div class="answer-item">倒立；放大；实</div>
+        <div class="answer-item">不一定</div>
+        <div class="answer-item">一直变大</div>
+        <div class="answer-item">不能；正立放大的像是虚像，无法呈现在光屏上</div>
+        <div class="answer-item">凸；光屏；曲度（或厚度）</div>
+        <div class="answer-item">广角；大</div>
+        <div class="answer-item">$\text{kg}$；$10^3$；$10^6$；$10^9$</div>
+        <div class="answer-item">$2.7$；$2.7\times 10^3$；铝</div>
+        <div class="answer-item">$1.0$；$1.0\times 10^3$；每立方米冰的质量为 $0.9\times 10^3\,\text{kg}$</div>
+        <div class="answer-item">$550$；$611.1$（或约 $611$）</div>
+        <div class="answer-item">相同；特性（或密度）</div>
+        <div class="answer-item">质量；体积；避免先测体积导致物体沾水使质量测量偏大</div>
+        <div class="answer-item">$2.4$</div>
+        <div class="answer-item">$0.8$</div>
+        <div class="answer-item">$\dfrac{5\rho_1\rho_2}{2\rho_2+3\rho_1}$</div>
+        <div class="answer-item">空心；$10$</div>
+        <div class="answer-item">$\dfrac{10}{9}$；$100$</div>
+        <div class="answer-item">$3$；$1\,\text{m}^3$ 气凝胶的质量为 $3\,\text{kg}$</div>
+        <div class="answer-item">$2:3$；$1:1$</div>
+        <div class="answer-item">$7.9\times 10^3$</div>
+        <div class="answer-item">$1.2\times 10^3$</div>
+        <div class="answer-item">$9:8$</div>
+        <div class="answer-item">$24$；$0.8$</div>
+        <div class="answer-item">$4$</div>
+        <div class="answer-item">$1$</div>
+        <div class="answer-item">$\dfrac{\rho_1+2\rho_2}{3}$</div>
+        <div class="answer-item">运动状态；形状</div>
+        <div class="answer-item">相互；足球</div>
+        <div class="answer-item">伸长量；$8$</div>
+        <div class="answer-item">地球的吸引；竖直向下；重心；$20$</div>
+        <div class="answer-item">$60$；$96$</div>
+        <div class="answer-item">不受外力（或所受合力为零）；静止；匀速直线运动；不能</div>
+        <div class="answer-item">惯性；质量；无关</div>
+        <div class="answer-item">相等；相反；同一直线</div>
+        <div class="answer-item">$5$；$5$</div>
+        <div class="answer-item">压力大小；接触面粗糙程度；轮胎花纹；轴承（或车轮）</div>
+        <div class="answer-item">$2\times 10^3$；后</div>
+        <div class="answer-item">等于；滑动摩擦力</div>
+        <div class="answer-item">$25$；$5$</div>
+        <div class="answer-item">重力；$mg$；竖直向下；$mg+f$；竖直向下</div>
+        <div class="answer-item">$0$；$2\sqrt{3}$（或约 $3.46$）</div>
+    </div>
+
+    <div class="subsection">计算解答题关键结果（121–200）</div>
+    <div class="answer-list">
+        <div class="answer-item">(1) $8\,\text{m/s}$；(2) $50\,\text{m}$（车 $5\,\text{s}$ 已停下）</div>
+        <div class="answer-item">(1) $6\,\text{s}$；(2) $v_甲=6\,\text{m/s}$，$v_乙=12\,\text{m/s}$</div>
+        <div class="answer-item">(1) $1100\,\text{m}$；(2) $65\,\text{s}$</div>
+        <div class="answer-item">(1) $7\,\text{s}$；(2) $5\,\text{s}$</div>
+        <div class="answer-item">(1) $2.4\,\text{h}$；(2) $72\,\text{km}$；(3) $1.6\,\text{h}$</div>
+        <div class="answer-item">(1) $2\,\text{m/s}^2$；(2) $32\,\text{m}$；(3) $5\,\text{m/s}$</div>
+        <div class="answer-item">(1) $320\,\text{m}$；(2) $\arccos\dfrac{3}{8}\approx 68^\circ$；(3) $400\,\text{m}$，$341\,\text{m}$</div>
+        <div class="answer-item">(1) $4\,\text{s}$；(2) $20\,\text{m}$；(3) $11\,\text{s}$</div>
+        <div class="answer-item">不能，乙车最多追 $62.5\,\text{m}<80\,\text{m}$</div>
+        <div class="answer-item">$a=3.27\,\text{m/s}^2$（或约 $3.3\,\text{m/s}^2$）</div>
+        <div class="answer-item">(1) $680\,\text{m}$；(2) 约 $3.87\,\text{s}$</div>
+        <div class="answer-item">(1) 约 $2.18\,\text{s}$；(2) $1785\,\text{m}$</div>
+        <div class="answer-item">(1) $0.067\,\text{s}$；(2) $100.5\,\text{m}$</div>
+        <div class="answer-item">(1) $340\,\text{m/s}$；(2) $4.41\,\text{m}$</div>
+        <div class="answer-item">约 $8.6\,\text{s}$</div>
+        <div class="answer-item">(1) $4.2\times 10^4\,\text{J}$；(2) $6.72\times 10^5\,\text{J}$；(3) $7.14\times 10^5\,\text{J}$</div>
+        <div class="answer-item">(1) $57.5^\circ\text{C}$；(2) $54.8^\circ\text{C}$</div>
+        <div class="answer-item">$1.0\times 10^6\,\text{J}$；$1.25\times 10^6\,\text{J}$</div>
+        <div class="answer-item">(1) $960\,\text{W}$；(2) $140\,\text{J}$</div>
+        <div class="answer-item">(1) $6.72\times 10^4\,\text{J}$；(2) $7.47\times 10^{-3}\,\text{kg}$</div>
+        <div class="answer-item">(1) $\sqrt{3}\approx 1.73$；(2) $1.73\times 10^8\,\text{m/s}$；(3) $35.3^\circ$</div>
+        <div class="answer-item">倒影距水面 $4\,\text{m}$；位置不变</div>
+        <div class="answer-item">$45^\circ$；$30^\circ$</div>
+        <div class="answer-item">不能；$0.85\,\text{m}$</div>
+        <div class="answer-item">(1) $30^\circ$；(2) 约 $2.07\,\text{cm}$</div>
+        <div class="answer-item">(1) $30\,\text{cm}$；(2) 倒立放大实像；(3) 远离透镜，移动 $30\,\text{cm}$</div>
+        <div class="answer-item">(1) $20\,\text{cm}$，倒立缩小实像；(2) 不能，应将透镜向光屏方向移动</div>
+        <div class="answer-item">(1) 约 $1.7\,\text{cm}$；(2) 更远，使像距更小、像更小</div>
+        <div class="answer-item">(1) $100\,\text{cm}$；(2) $20\,\text{cm}$；(3) 投影仪远离屏幕，镜头靠近投影片</div>
+        <div class="answer-item">(1) 正立放大虚像；(2) 稍微远离物体（但仍在 $f$ 内）</div>
+        <div class="answer-item">(1) 约 $1.06\,\text{cm}$；(2) 约 $375$ 倍</div>
+        <div class="answer-item">(1) $20$ 倍；(2) 约 $5\,\text{cm}$</div>
+        <div class="answer-item">原因：物体在 $f$ 内、物距等于 $f$、三者不在同一直线等；不能在光屏上得到正立的像，因为正立像一定是虚像</div>
+        <div class="answer-item">变成平行光；根据光路可逆原理；若在焦点以内，则成正立放大的虚像</div>
+        <div class="answer-item">$v\approx 8.03\,\text{mm}$；$v\approx 8.06\,\text{mm}$；像距变化很小</div>
+        <div class="answer-item">$0.8\,\text{g/cm}^3$</div>
+        <div class="answer-item">金：$157.6\,\text{g}$，铜：$42.4\,\text{g}$</div>
+        <div class="answer-item">(1) $2.8\times 10^3\,\text{kg/m}^3$；(2) $8.4\times 10^4\,\text{kg}$</div>
+        <div class="answer-item">(1) 空心；(2) $10\,\text{cm}^3$；(3) $225.6\,\text{g}$</div>
+        <div class="answer-item">(1) $24\,\text{g}$；(2) $0.8\,\text{g/cm}^3$；(3) $64\,\text{g}$</div>
+        <div class="answer-item">$1000\,\text{m}$</div>
+        <div class="answer-item">$4\,\text{kg/m}^3$</div>
+        <div class="answer-item">$\dfrac{3\rho_1\rho_2}{2\rho_1+\rho_2}$</div>
+        <div class="answer-item">$2\,\text{kg}$；$0.8\,\text{g/cm}^3$</div>
+        <div class="answer-item">(1) $2.7\,\text{g/cm}^3$；(2) 偏大，因为 $V_2$ 偏小导致体积测量偏小</div>
+        <div class="answer-item">(1) $30\,\text{N}$；(2) $2\,\text{m/s}^2$；(3) $v=10\,\text{m/s}$，$s=25\,\text{m}$</div>
+        <div class="answer-item">(1) $4\,\text{N}$；(2) $f=4\,\text{N}$，$a=1.2\,\text{m/s}^2$；(3) $2\,\text{m}$</div>
+        <div class="answer-item">(1) $200\,\text{N}$；(2) $3.33\,\text{m/s}^2$；(3) $18.3\,\text{m/s}$</div>
+        <div class="answer-item">(1) $0$；(2) $2\sqrt{3}\,\text{N}\approx 3.46\,\text{N}$；(3) $6\,\text{N}$，竖直向上</div>
+        <div class="answer-item">下蹲过程先加速向下（失重，示数变小），后减速向下（超重，示数变大），静止后恢复</div>
+        <div class="answer-item">(1) $4\,\text{m/s}^2$；(2) $0.5\,\text{s}$；(3) $0.5\,\text{m}$</div>
+        <div class="answer-item">(1) $0$；(2) $10\,\text{N}$，向左；(3) $6\,\text{N}$</div>
+        <div class="answer-item">$13\,\text{cm}$；$30\,\text{N}$</div>
+        <div class="answer-item">(1) $2\,\text{s}$；(2) $20\,\text{m/s}$；(3) $15\,\text{m}$</div>
+        <div class="answer-item">$a=\dfrac{F-\mu mg}{m}$；$3\,\text{m/s}^2$</div>
+        <div class="answer-item">(1) $500\,\text{N}$；(2) $1.25\times 10^4\,\text{Pa}$；(3) $2.5\times 10^4\,\text{Pa}$</div>
+        <div class="answer-item">(1) $800\,\text{Pa}$，$8\,\text{N}$；(2) $13\,\text{N}$，$1300\,\text{Pa}$</div>
+        <div class="answer-item">(1) $4.5\times 10^5\,\text{Pa}$；(2) $4.5\times 10^8\,\text{N}$</div>
+        <div class="answer-item">$0.8\times 10^3\,\text{kg/m}^3$</div>
+        <div class="answer-item">(1) $1000\,\text{cm}^3$；(2) 不变，因为 $m_{冰}=m_{水}$，$V_{水}<V_{冰}$ 但恰好填满原来冰排开的那部分</div>
+        <div class="answer-item">(1) $1.03\times 10^6\,\text{Pa}$；(2) $2.06\times 10^9\,\text{N}$；(3) $1.03\times 10^9\,\text{N}$</div>
+        <div class="answer-item">(1) $1.2\times 10^3\,\text{kg/m}^3$；(2) $2.4\,\text{N}$；(3) $2.6\,\text{N}$</div>
+        <div class="answer-item">(1) $10\,\text{N}$；(2) $0.6\times 10^3\,\text{kg/m}^3$；(3) $8\,\text{N}$</div>
+        <div class="answer-item">(1) $5\times 10^5\,\text{Pa}$；(2) $10^4\,\text{N}$；(3) $1\,\text{cm}$</div>
+        <div class="answer-item">(1) $1500\,\text{Pa}$，$15\,\text{N}$；(2) $5000\,\text{Pa}$；(3) 变大，因为水深度增加</div>
+        <div class="answer-item">$5\,\text{N}$；$4\,\text{N}$</div>
+        <div class="answer-item">(1) $1\,\text{N}$；(2) $10^{-4}\,\text{m}^3$；(3) $7.9\times 10^3\,\text{kg/m}^3$</div>
+        <div class="answer-item">(1) $0.6\times 10^3\,\text{kg/m}^3$；(2) $\dfrac{1}{4}$</div>
+        <div class="answer-item">(1) $10\,\text{N}$；(2) 漂浮，因为 $\rho_{球}<\rho_{水}$</div>
+        <div class="answer-item">(1) $5\times 10^{-4}\,\text{m}^3$；(2) $3\times 10^3\,\text{kg/m}^3$；(3) $1.2\times 10^3\,\text{kg/m}^3$</div>
+        <div class="answer-item">(1) $10\,\text{N}$；(2) $4\,\text{N}$；(3) $400\,\text{cm}^3$</div>
+        <div class="answer-item">(1) $2500\,\text{N}$；(2) $500\,\text{N}$；(3) 停止加热，让气体降温</div>
+        <div class="answer-item">(1) 漂浮；(2) $3\,\text{N}$</div>
+        <div class="answer-item">(1) $2000\,\text{t}$；(2) $3000\,\text{t}$；(3) 不变，上浮</div>
+        <div class="answer-item">(1) $2.5\times 10^3\,\text{kg/m}^3$；(2) $5\,\text{N}$；(3) 减小 $200\,\text{Pa}$</div>
+        <div class="answer-item">(1) $500\,\text{J}$；(2) $0$；(3) $300\,\text{J}$</div>
+        <div class="answer-item">(1) $4500\,\text{J}$；(2) $150\,\text{W}$；(3) 变大</div>
+        <div class="answer-item">(1) $1500\,\text{N}$；(2) $4\,\text{m/s}$</div>
+        <div class="answer-item">(1) $10\,\text{m/s}$；(2) $5\sqrt{2}\,\text{m/s}\approx 7.07\,\text{m/s}$；(3) $36\,\text{J}$</div>
+        <div class="answer-item">(1) $100\,\text{J}$；(2) $100\,\text{J}$；(3) $36\,\text{J}$</div>
+    </div>
+</div>
+
+<div class="footer">
+    <p>人教版八年级物理 · 填空题+计算题专项训练 | 共 200 题 | 中等 &amp; 高等难度</p>
+</div>
+
+<!-- KaTeX JS -->
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+    renderMathInElement(document.body, {
+        delimiters: [
+            {left: "$$", right: "$$", display: true},
+            {left: "$", right: "$", display: false},
+            {left: "\\(", right: "\\)", display: false},
+            {left: "\\[", right: "\\]", display: true}
+        ],
+        throwOnError: false
+    });
+});
+</script>
+</body>
+</html>

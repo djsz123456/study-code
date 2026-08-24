@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>八年级上册物理第五章《透镜及其应用》知识点总结</title>
+    <style>
+        @page {
+            margin: 2.5cm;
+            size: A4;
+        }
+        
+        * {
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", "SimSun", sans-serif;
+            line-height: 1.8;
+            color: #333;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+        }
+        
+        /* 打印样式 */
+        @media print {
+            body {
+                padding: 0;
+                margin: 0;
+                max-width: 100%;
+            }
+            .page-break {
+                page-break-before: always;
+            }
+            .no-break {
+                page-break-inside: avoid;
+            }
+            .chapter-title {
+                page-break-after: avoid;
+            }
+            table {
+                page-break-inside: auto;
+            }
+            tr {
+                page-break-inside: avoid;
+                page-break-after: auto;
+            }
+        }
+        
+        /* 封面 */
+        .cover {
+            text-align: center;
+            padding: 60px 0 40px;
+            border-bottom: 3px solid #2c5282;
+            margin-bottom: 30px;
+        }
+        
+        .cover h1 {
+            font-size: 28px;
+            color: #2c5282;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        
+        .cover h2 {
+            font-size: 20px;
+            color: #4a5568;
+            font-weight: normal;
+        }
+        
+        .cover .subtitle {
+            font-size: 16px;
+            color: #718096;
+            margin-top: 20px;
+        }
+        
+        /* 章节标题 */
+        .chapter-title {
+            font-size: 22px;
+            color: #2c5282;
+            border-left: 5px solid #2c5282;
+            padding-left: 15px;
+            margin: 35px 0 20px;
+            font-weight: bold;
+        }
+        
+        /* 小节标题 */
+        .section-title {
+            font-size: 17px;
+            color: #2d3748;
+            margin: 20px 0 12px;
+            font-weight: bold;
+        }
+        
+        /* 知识点列表 */
+        .knowledge-point {
+            margin: 8px 0;
+            padding-left: 20px;
+        }
+        
+        .knowledge-point ul {
+            margin: 5px 0 5px 20px;
+            padding: 0;
+        }
+        
+        .knowledge-point li {
+            margin: 6px 0;
+        }
+        
+        /* 单位换算框 */
+        .unit-box {
+            background: #f0f4f8;
+            border: 1px solid #cbd5e0;
+            border-radius: 6px;
+            padding: 15px 20px;
+            margin: 15px 0;
+        }
+        
+        .unit-box .label {
+            font-weight: bold;
+            color: #2c5282;
+            margin-bottom: 8px;
+        }
+        
+        .unit-box .content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 8px;
+        }
+        
+        /* 步骤说明 */
+        .steps {
+            counter-reset: step-counter;
+            margin: 15px 0;
+        }
+        
+        .step-item {
+            counter-increment: step-counter;
+            margin: 8px 0;
+            padding-left: 35px;
+            position: relative;
+        }
+        
+        .step-item::before {
+            content: counter(step-counter);
+            position: absolute;
+            left: 0;
+            top: 0;
+            background: #2c5282;
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            font-weight: bold;
+        }
+        
+        /* 对比表格 */
+        .compare-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .compare-table th {
+            background: #2c5282;
+            color: white;
+            padding: 12px 15px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .compare-table td {
+            padding: 12px 15px;
+            border: 1px solid #cbd5e0;
+            text-align: center;
+        }
+        
+        .compare-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        /* 成像规律表 */
+        .imaging-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .imaging-table th {
+            background: #2c5282;
+            color: white;
+            padding: 12px 15px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .imaging-table td {
+            padding: 12px 15px;
+            border: 1px solid #cbd5e0;
+            text-align: center;
+        }
+        
+        .imaging-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        .imaging-table .highlight-row {
+            background: #fff5eb !important;
+            font-weight: bold;
+        }
+        
+        /* 应用表格 */
+        .application-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .application-table th {
+            background: #2c5282;
+            color: white;
+            padding: 12px 15px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .application-table td {
+            padding: 12px 15px;
+            border: 1px solid #cbd5e0;
+        }
+        
+        .application-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        /* 易错点表格 */
+        .error-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 14px;
+        }
+        
+        .error-table th {
+            background: #2c5282;
+            color: white;
+            padding: 12px 15px;
+            text-align: left;
+            font-weight: bold;
+        }
+        
+        .error-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        .error-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        .error-table .wrong {
+            color: #e53e3e;
+        }
+        
+        .error-table .correct {
+            color: #38a169;
+            font-weight: bold;
+        }
+        
+        
+        .print-btn:hover {
+            background: #1a365d;
+        }
+        
+        @media print {
+            .print-btn {
+                display: none;
+            }
+        }
+        
+        /* 强调文字 */
+        .highlight {
+            color: #2c5282;
+            font-weight: bold;
+        }
+        
+        .formula {
+            background: #fffbeb;
+            padding: 8px 15px;
+            border-radius: 4px;
+            font-weight: bold;
+            display: inline-block;
+            margin: 5px 0;
+            border: 1px solid #fbd38d;
+        }
+        
+        /* 注意事项框 */
+        .note-box {
+            background: #fff5f5;
+            border-left: 4px solid #e53e3e;
+            padding: 12px 15px;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .note-box .note-title {
+            font-weight: bold;
+            color: #c53030;
+            margin-bottom: 5px;
+        }
+        
+        /* 记忆口诀 */
+        .tip-box {
+            background: #f0fff4;
+            border-left: 4px solid #38a169;
+            padding: 12px 15px;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .tip-box .tip-title {
+            font-weight: bold;
+            color: #276749;
+            margin-bottom: 5px;
+        }
+        
+        /* 实验步骤 */
+        .experiment-box {
+            background: #f0f9ff;
+            border: 1px solid #90cdf4;
+            border-radius: 6px;
+            padding: 15px 20px;
+            margin: 15px 0;
+        }
+        
+        .experiment-box .exp-title {
+            font-weight: bold;
+            color: #2c5282;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+        
+        /* 页脚 */
+        .footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 25px;
+            font-size: 11px;
+            color: #999;
+            text-align: center;
+            border-top: 1px solid #eee;
+            padding-top: 5px;
+        }
+        
+        @media print {
+            .footer::after {
+                content: counter(page);
+            }
+        }
+    </style>
+</head>
+<body>
+
+
+<!-- 封面 -->
+<div class="cover">
+    <h1>八年级上册物理</h1>
+    <h2>第五章《透镜及其应用》</h2>
+    <p class="subtitle">知识点总结</p>
+    <p class="subtitle" style="margin-top: 40px; font-size: 14px;">适用教材：人教版初中物理 · 八年级上册</p>
+</div>
+
+<!-- 知识点总结 -->
+<div class="chapter-title">一、知识点总结</div>
+
+<div class="section-title">1. 透镜基础</div>
+
+<div class="subsection-title">(1) 透镜的分类与结构</div>
+
+<table class="compare-table">
+    <thead>
+        <tr>
+            <th width="20%">类型</th>
+            <th width="25%">外形特征</th>
+            <th width="25%">对光线的作用</th>
+            <th width="30%">焦点性质</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>凸透镜</strong></td>
+            <td>中间厚、边缘薄</td>
+            <td><span class="highlight">会聚</span>光线</td>
+            <td>实焦点（两侧各一个）</td>
+        </tr>
+        <tr>
+            <td><strong>凹透镜</strong></td>
+            <td>中间薄、边缘厚</td>
+            <td><span class="highlight">发散</span>光线</td>
+            <td>虚焦点（两侧各一个）</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="tip-box">
+    <div class="tip-title">💡 记忆口诀</div>
+    <p><strong>凸会聚，凹发散；中间厚凸，中间薄凹。</strong></p>
+</div>
+
+<div class="subsection-title">(2) 核心概念</div>
+
+<div class="knowledge-point">
+    <p>• <strong>主光轴</strong>：通过透镜两个球面球心的直线（画图中用<span class="highlight">点划线</span>表示）</p>
+    <p>• <strong>光心（O）</strong>：透镜主光轴上的特殊点，光通过光心时<span class="highlight">不改变传播方向</span></p>
+    <p>• <strong>焦点（F）</strong>：平行于主光轴的光线经透镜折射后（或其反向延长线）会聚的点</p>
+    <p>• <strong>焦距（f）</strong>：光心到焦点的距离</p>
+    <p>• <strong>二倍焦距点（2f）</strong>：光心到二倍焦距处的点，是放大/缩小实像的分界点</p>
+</div>
+
+<div class="note-box">
+    <div class="note-title">⚠️ 关于焦点的说明</div>
+    <p><strong>凸透镜</strong>的焦点是实际光线会聚而成的，叫<strong>实焦点</strong>；<br>
+    <strong>凹透镜</strong>的焦点是光线的反向延长线会聚而成的，叫<strong>虚焦点</strong>。<br>
+    两者都有两个焦点，分居透镜两侧，且关于光心对称。</p>
+</div>
+
+<div class="subsection-title">(3) 透镜对三条特殊光线的处理（作图必背！）</div>
+
+<div class="section-title" style="margin-left: 0; padding-left: 0; border: none; font-size: 15px;">■ 凸透镜</div>
+<div class="knowledge-point">
+    <ol>
+        <li><strong>平行于主光轴的光线</strong> → 经透镜后<strong>过焦点</strong></li>
+        <li><strong>过焦点的光线</strong> → 经透镜后<strong>平行于主光轴</strong></li>
+        <li><strong>过光心的光线</strong> → <strong>方向不变</strong></li>
+    </ol>
+</div>
+
+<div class="section-title" style="margin-left: 0; padding-left: 0; border: none; font-size: 15px;">■ 凹透镜</div>
+<div class="knowledge-point">
+    <ol>
+        <li><strong>平行于主光轴的光线</strong> → 经透镜后反向延长线<strong>过同侧虚焦点</strong></li>
+        <li><strong>指向另一侧焦点的光线</strong> → 经透镜后<strong>平行于主光轴</strong></li>
+        <li><strong>过光心的光线</strong> → <strong>方向不变</strong></li>
+    </ol>
+</div>
+
+<div class="tip-box">
+    <div class="tip-title">💡 作图技巧</div>
+    <p>三条特殊光线中，<strong>过光心的光线永远方向不变</strong>，这是判断透镜类型的依据之一。<br>
+    凸透镜使光线"向主光轴偏折"（会聚），凹透镜使光线"远离主光轴偏折"（发散）。</p>
+</div>
+
+<div class="section-title page-break">2. 生活中的透镜</div>
+
+<table class="application-table">
+    <thead>
+        <tr>
+            <th width="20%">应用</th>
+            <th width="15%">透镜类型</th>
+            <th width="25%">成像性质</th>
+            <th width="20%">物距条件</th>
+            <th width="20%">备注</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>照相机</strong></td>
+            <td>凸透镜</td>
+            <td>倒立、缩小、实像</td>
+            <td>u &gt; 2f</td>
+            <td>物体越远，像越小</td>
+        </tr>
+        <tr>
+            <td><strong>投影仪/幻灯机</strong></td>
+            <td>凸透镜</td>
+            <td>倒立、放大、实像</td>
+            <td>f &lt; u &lt; 2f</td>
+            <td>胶片要<strong>倒放</strong></td>
+        </tr>
+        <tr>
+            <td><strong>放大镜</strong></td>
+            <td>凸透镜</td>
+            <td>正立、放大、虚像</td>
+            <td>u &lt; f</td>
+            <td>越靠近焦点，像越大</td>
+        </tr>
+        <tr>
+            <td><strong>近视眼镜</strong></td>
+            <td>凹透镜</td>
+            <td>矫正近视眼</td>
+            <td>—</td>
+            <td>发散光线</td>
+        </tr>
+        <tr>
+            <td><strong>远视眼镜</strong></td>
+            <td>凸透镜</td>
+            <td>矫正远视眼</td>
+            <td>—</td>
+            <td>会聚光线</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="note-box">
+    <div class="note-title">⚠️ 关键细节（常考！）</div>
+    <ul>
+        <li><strong>照相机</strong>：物体离镜头越远，像越小，像距越小（暗箱缩短）</li>
+        <li><strong>投影仪</strong>：胶片必须<strong>倒放</strong>，屏幕上的像才是正的；镜头离胶片越近，像距越大，像越大</li>
+        <li><strong>放大镜</strong>：物体放在焦点以内才放大；一旦超过焦点，就成实像了（可能反而缩小）</li>
+    </ul>
+</div>
+
+<div class="section-title">3. 凸透镜成像规律（全章核心！）</div>
+
+<div class="subsection-title">(1) 成像规律表（必背！）</div>
+
+<table class="imaging-table">
+    <thead>
+        <tr>
+            <th width="18%">物距 u</th>
+            <th width="18%">像距 v</th>
+            <th width="28%">像的性质</th>
+            <th width="18%">应用</th>
+            <th width="18%">像物位置</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>u &gt; 2f</td>
+            <td>f &lt; v &lt; 2f</td>
+            <td>倒立、缩小、实像</td>
+            <td>照相机</td>
+            <td>异侧</td>
+        </tr>
+        <tr class="highlight-row">
+            <td>u = 2f</td>
+            <td>v = 2f</td>
+            <td>倒立、等大、实像</td>
+            <td>测焦距</td>
+            <td>异侧</td>
+        </tr>
+        <tr>
+            <td>f &lt; u &lt; 2f</td>
+            <td>v &gt; 2f</td>
+            <td>倒立、放大、实像</td>
+            <td>投影仪</td>
+            <td>异侧</td>
+        </tr>
+        <tr class="highlight-row">
+            <td>u = f</td>
+            <td>v → ∞</td>
+            <td><strong>不成像</strong>（平行光出射）</td>
+            <td>平行光源</td>
+            <td>—</td>
+        </tr>
+        <tr>
+            <td>u &lt; f</td>
+            <td>|v| &gt; u</td>
+            <td>正立、放大、虚像</td>
+            <td>放大镜</td>
+            <td><strong>同侧</strong></td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="tip-box">
+    <div class="tip-title">💡 终极记忆口诀</div>
+    <p><strong>一倍焦距分虚实，二倍焦距分大小；</strong><br>
+    <strong>实像倒立异侧居，物近像远像变大；</strong><br>
+    <strong>虚像正立同侧居，物近焦点像变大。</strong></p>
+</p>
+</div>
+
+<div class="subsection-title">(2) 动态规律（物体移动时像的变化）</div>
+
+<div class="knowledge-point">
+    <p><strong>实像区（u &gt; f）：</strong></p>
+    <ul>
+        <li><strong>物近像远像变大</strong>：物体靠近透镜（u 减小），像远离透镜（v 增大），像变大</li>
+        <li><strong>物远像近像变小</strong>：物体远离透镜（u 增大），像靠近透镜（v 减小），像变小</li>
+    </ul>
+    <p><strong>虚像区（u &lt; f）：</strong></p>
+    <ul>
+        <li>物体越靠近焦点（u 从 f 向内减小），虚像越大</li>
+        <li>物体紧贴透镜时（u → 0），几乎不成像（像与物等大，在同侧）</li>
+    </ul>
+</div>
+
+<div class="note-box">
+    <div class="note-title">⚠️ 两个分界点（必考！）</div>
+    <ul>
+        <li><strong>u = f</strong>：<strong>虚实分界点</strong>（过此点不成像，是实像和虚像的边界）</li>
+        <li><strong>u = 2f</strong>：<strong>放大与缩小实像的分界点</strong>（u = 2f 时等大，u &gt; 2f 缩小，f &lt; u &lt; 2f 放大）</li>
+    </ul>
+</div>
+
+<div class="subsection-title">(3) 实像与虚像的区别</div>
+
+<table class="compare-table">
+    <thead>
+        <tr>
+            <th width="25%">对比项</th>
+            <th width="37.5%">实像</th>
+            <th width="37.5%">虚像</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>形成原因</strong></td>
+            <td>实际光线会聚而成</td>
+            <td>实际光线反向延长线会聚而成</td>
+        </tr>
+        <tr>
+            <td><strong>能否用光屏承接</strong></td>
+            <td><span class="highlight">能</span></td>
+            <td><span class="highlight">不能</span></td>
+        </tr>
+        <tr>
+            <td><strong>物像位置</strong></td>
+            <td>异侧</td>
+            <td>同侧</td>
+        </tr>
+        <tr>
+            <td><strong>正倒</strong></td>
+            <td>倒立</td>
+            <td>正立</td>
+        </tr>
+        <tr>
+            <td><strong>凸透镜成像区间</strong></td>
+            <td>u &gt; f</td>
+            <td>u &lt; f</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="section-title">4. 眼睛和眼镜</div>
+
+<div class="subsection-title">(1) 眼睛的结构与成像原理</div>
+
+<div class="knowledge-point">
+    <p>• <strong>晶状体 + 角膜</strong>：相当于一个<span class="highlight">凸透镜</span></p>
+    <p>• <strong>视网膜</strong>：相当于<span class="highlight">光屏</span></p>
+    <p>• <strong>睫状体</strong>：调节晶状体的弯曲程度（从而改变焦距）</p>
+    <p>• <strong>正常眼睛的调节</strong>：</p>
+    <ul>
+        <li>看远处物体时：睫状体放松，晶状体变薄，焦距<span class="highlight">变大</span>，像成在视网膜上</li>
+        <li>看近处物体时：睫状体收缩，晶状体变厚，焦距<span class="highlight">变小</span>，像成在视网膜上</li>
+    </ul>
+    <p>• <strong>明视距离</strong>：正常人眼观看近处物体最清晰而又不易疲劳的距离，约为 <span class="highlight">25 cm</span></p>
+</div>
+
+<div class="subsection-title">(2) 视力缺陷与矫正</div>
+
+<table class="compare-table">
+    <thead>
+        <tr>
+            <th width="15%">缺陷</th>
+            <th width="25%">成因</th>
+            <th width="20%">像的位置</th>
+            <th width="15%">矫正透镜</th>
+            <th width="25%">透镜作用</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><strong>近视眼</strong></td>
+            <td>晶状体太厚（折光能力太强）<br>或眼球前后径过长</td>
+            <td>视网膜<strong>前方</strong></td>
+            <td><span class="highlight">凹透镜</span></td>
+            <td>发散光线，使像后移到视网膜上</td>
+        </tr>
+        <tr>
+            <td><strong>远视眼</strong><br>（老花眼）</td>
+            <td>晶状体太薄（折光能力太弱）<br>或眼球前后径过短</td>
+            <td>视网膜<strong>后方</strong></td>
+            <td><span class="highlight">凸透镜</span></td>
+            <td>会聚光线，使像前移到视网膜上</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="note-box">
+    <div class="note-title">⚠️ 常见混淆点</div>
+    <ul>
+        <li><strong>近视眼</strong>：看不清<strong>远处</strong>物体（远处物体成像在视网膜前）</li>
+        <li><strong>远视眼</strong>：看不清<strong>近处</strong>物体（近处物体成像在视网膜后）</li>
+        <li>矫正：<strong>近凹远凸</strong>（近视眼戴凹透镜，远视眼戴凸透镜）</li>
+    </ul>
+</div>
+
+<div class="subsection-title">(3) 眼镜度数</div>
+
+<div class="knowledge-point">
+    <p>• 度数计算公式：<span class="formula">D = 100 / f</span>（f 单位为<strong>米</strong>）</p>
+    <p>• 凹透镜的度数为<strong>负值</strong>，凸透镜的度数为<strong>正值</strong></p>
+    <p>• 例：-200度的眼镜表示焦距为 0.5 m 的凹透镜（近视眼镜）</p>
+</div>
+
+<div class="section-title page-break">5. 跨学科实践：制作望远镜</div>
+
+<div class="subsection-title">(1) 伽利略望远镜（观剧镜）</div>
+
+<div class="knowledge-point">
+    <p>• <strong>物镜</strong>：凸透镜（焦距较长）</p>
+    <p>• <strong>目镜</strong>：凹透镜（焦距较短）</p>
+    <p>• <strong>成像特点</strong>：正立、放大的虚像</p>
+    <p>• <strong>优点</strong>：成正像，结构简单，镜筒短</p>
+    <p>• <strong>缺点</strong>：视野较小，放大倍数有限</p>
+    <p>• <strong>应用</strong>：早期观剧镜、儿童玩具望远镜</p>
+</div>
+
+<div class="subsection-title">(2) 开普勒望远镜（天文望远镜）</div>
+
+<div class="knowledge-point">
+    <p>• <strong>物镜</strong>：凸透镜（焦距<strong>长</strong>，口径<strong>大</strong>，聚光能力强）</p>
+    <p>• <strong>目镜</strong>：凸透镜（焦距<strong>短</strong>）</p>
+    <p>• <strong>成像原理</strong>：</p>
+    <ol>
+        <li>远处物体经物镜成<strong>倒立、缩小、实像</strong>，落在物镜焦点附近（接近目镜焦点内侧）</li>
+        <li>该实像位于目镜焦点以内，经目镜成<strong>正立、放大虚像</strong></li>
+        <li>最终人眼看到的是<strong>倒立</strong>的像（两次折射：物镜倒一次，目镜正一次，总效果倒立）</li>
+    </ol>
+    <p>• <strong>放大倍数</strong>：<span class="formula">M ≈ f<sub>物</sub> / f<sub>目</sub></span></p>
+    <p>• <strong>应用</strong>：天文观测、科研望远镜</p>
+</div>
+
+<div class="note-box">
+    <div class="note-title">⚠️ 为什么天文望远镜成倒像却能用？</div>
+    <p>天文观测的对象是星体，没有"正""倒"的概念，倒像完全不影响观测。<br>
+    如果要观测地面目标（如军用望远镜），需要加装正像棱镜系统。</p>
+</div>
+
+<div class="subsection-title">(3) 显微镜（补充了解）</div>
+
+<div class="knowledge-point">
+    <p>• <strong>物镜</strong>：短焦距凸透镜，成<strong>倒立、放大实像</strong></p>
+    <p>• <strong>目镜</strong>：凸透镜，成<strong>正立、放大虚像</strong></p>
+    <p>• <strong>总放大倍数</strong>：<span class="formula">M = M<sub>物</sub> × M<sub>目</sub></span></p>
+    <p>• <strong>最终像</strong>：倒立、放大的虚像</p>
+    <p>• <strong>应用</strong>：生物学观察、医学检验</p>
+</div>
+
+<div class="tip-box">
+    <div class="tip-title">💡 望远镜 vs 显微镜 对比</div>
+    <ul>
+        <li><strong>望远镜</strong>：看<strong>远处</strong>大物体，物镜焦距<strong>长</strong>，成缩小的实像，目镜再放大</li>
+        <li><strong>显微镜</strong>：看<strong>近处</strong>微小物体，物镜焦距<strong>短</strong>，成放大的实像，目镜再放大</li>
+    </ul>
+</div>
+
+<div class="section-title">6. 典型实验：探究凸透镜成像规律</div>
+
+<div class="experiment-box no-break">
+    <div class="exp-title">📋 实验名称：探究凸透镜成像的规律</div>
+    
+    <div class="section-title" style="margin: 15px 0 8px; font-size: 15px;">实验目的</div>
+    <p>探究凸透镜成实像和虚像的条件，以及像的性质与物距的关系。</p>
+    
+    <div class="section-title" style="margin: 15px 0 8px; font-size: 15px;">实验器材</div>
+    <p>光具座、凸透镜（已知焦距 f）、蜡烛、光屏、火柴</p>
+    
+    <div class="section-title" style="margin: 15px 0 8px; font-size: 15px;">实验步骤</div>
+    <div class="steps">
+        <div class="step-item"><strong>测焦距</strong>：让平行光（如太阳光）垂直照射凸透镜，在另一侧用光屏找到最小最亮的光斑，光心到光斑的距离即为焦距 f</div>
+        <div class="step-item"><strong>组装器材</strong>：将蜡烛、凸透镜、光屏依次放在光具座上，调整三者中心在<strong>同一高度</strong>（目的是使像成在光屏中央）</div>
+        <div class="step-item"><strong>探究实像</strong>：从 u &gt; 2f 开始，逐渐减小物距，分别记录 u &gt; 2f、u = 2f、f &lt; u &lt; 2f 时的像距 v 和像的性质</div>
+        <div class="step-item"><strong>探究虚像</strong>：当 u &lt; f 时，移开光屏，从光屏一侧透过透镜观察蜡烛，记录虚像的性质</div>
+        <div class="step-item"><strong>分析数据</strong>：总结物距、像距与像的性质之间的关系</div>
+    </div>
+    
+    <div class="section-title" style="margin: 15px 0 8px; font-size: 15px;">实验结论</div>
+    <p>得出前述的凸透镜成像规律表（一倍焦距分虚实，二倍焦距分大小……）</p>
+</div>
+
+<div class="subsection-title">实验常见问题分析</div>
+
+<table class="error-table">
+    <thead>
+        <tr>
+            <th width="35%">问题现象</th>
+            <th width="65%">原因分析</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>光屏上找不到清晰的像</td>
+            <td>① u = f，不成像；② u &lt; f，成虚像，光屏无法承接；③ 三者中心不在同一高度；④ 物距过大，像距太小超出光具座范围</td>
+        </tr>
+        <tr>
+            <td>像成在光屏上方</td>
+            <td>蜡烛或凸透镜位置偏低，或光屏偏高；需将蜡烛或透镜上移，或将光屏下移</td>
+        </tr>
+        <tr>
+            <td>像成在光屏下方</td>
+            <td>蜡烛或凸透镜位置偏高，或光屏偏低；需将蜡烛或透镜下移，或将光屏上移</td>
+        </tr>
+        <tr>
+            <td>无论怎么移动光屏，像都是模糊的</td>
+            <td>蜡烛火焰晃动、环境光线太强干扰、透镜表面有污渍</td>
+        </tr>
+        <tr>
+            <td>蜡烛燃烧变短时，像的位置变化</td>
+            <td>像会逐渐上移（因为烛焰变低，成像位置相应上移）</td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="section-title">7. 典型计算</div>
+
+<div class="knowledge-point">
+    <p>• <strong>焦距测量</strong>：f = 光心到最小最亮光斑的距离（平行光聚焦法）</p>
+    <p>• <strong>成像位置计算（高斯公式）</strong>：<span class="formula">1/u + 1/v = 1/f</span></p>
+    <p style="padding-left: 15px;">已知 u、f 求 v：<span class="formula">v = uf / (u - f)</span></p>
+    <p style="padding-left: 15px;">已知 v、f 求 u：<span class="formula">u = vf / (v - f)</span></p>
+    <p>• <strong>放大率</strong>：<span class="formula">m = |v/u| = 像高 / 物高</span></p>
+    <p>• <strong>眼镜度数</strong>：<span class="formula">D = 100 / f</span>（f 单位：米，凹透镜 D 为负，凸透镜 D 为正）</p>
+</div>
+
+<div class="note-box">
+    <div class="note-title">⚠️ 高斯公式使用注意</div>
+    <p>初中阶段对公式不作硬性要求，但掌握公式可以快速解决复杂计算题。<br>
+    使用时注意：<strong>u 恒为正</strong>；实像 v 为正，虚像 v 为负；f 对凸透镜为正，凹透镜为负。</p>
+</div>
+
+<div class="section-title page-break">8. 易错点汇总</div>
+
+<table class="error-table">
+    <thead>
+        <tr>
+            <th width="35%">易错点</th>
+            <th width="30%">错误认知</th>
+            <th width="35%">正确认知</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>凹透镜也有焦点</td>
+            <td class="wrong">认为凹透镜没有焦点</td>
+            <td class="correct">有<strong>虚焦点</strong>，光线反向延长线会聚</td>
+        </tr>
+        <tr>
+            <td>放大镜永远放大</td>
+            <td class="wrong">认为放大镜在任何情况下都放大</td>
+            <td class="correct">只有 <strong>u &lt; f</strong> 时才放大；u &gt; f 成实像，可能反而缩小</td>
+        </tr>
+        <tr>
+            <td>投影仪的像</td>
+            <td class="wrong">认为投影仪成的是正立像</td>
+            <td class="correct">是<strong>倒立实像</strong>，所以胶片必须<strong>倒放</strong></td>
+        </tr>
+        <tr>
+            <td>近视眼矫正</td>
+            <td class="wrong">近视眼戴凸透镜</td>
+            <td class="correct">近视眼戴<strong>凹透镜</strong>（近凹远凸）</td>
+        </tr>
+        <tr>
+            <td>远视眼矫正</td>
+            <td class="wrong">远视眼戴凹透镜</td>
+            <td class="correct">远视眼戴<strong>凸透镜</strong></td>
+        </tr>
+        <tr>
+            <td>望远镜的像</td>
+            <td class="wrong">认为开普勒望远镜成正像</td>
+            <td class="correct">开普勒望远镜成<strong>倒立</strong>的像（天文观测无所谓）</td>
+        </tr>
+        <tr>
+            <td>实像区动态规律</td>
+            <td class="wrong">认为物距越小像越小（实像区）</td>
+            <td class="correct">实像区：<strong>物近像远像变大</strong></td>
+        </tr>
+        <tr>
+            <td>焦距与会聚能力</td>
+            <td class="wrong">认为焦距越长会聚能力越强</td>
+            <td class="correct">焦距<strong>越短</strong>会聚能力越强（凸透镜）</td>
+        </tr>
+        <tr>
+            <td>u = f 时的成像</td>
+            <td class="wrong">认为 u = f 时成等大像</td>
+            <td class="correct">u = f 时<strong>不成像</strong>（平行光出射）</td>
+        </tr>
+        <tr>
+            <td>虚像能否用光屏承接</td>
+            <td class="wrong">认为虚像也能用光屏承接</td>
+            <td class="correct">虚像<strong>不能</strong>用光屏承接</td>
+        </tr>
+        <tr>
+            <td>眼睛的成像</td>
+            <td class="wrong">认为眼睛成的是虚像</td>
+            <td class="correct">视网膜上的像是<strong>倒立缩小的实像</strong>，大脑处理后感知为正像</td>
+        </tr>
+        <tr>
+            <td>眼镜度数的正负</td>
+            <td class="wrong">认为近视眼镜度数为正</td>
+            <td class="correct">近视眼镜（凹透镜）度数为<strong>负</strong>，远视眼镜（凸透镜）度数为<strong>正</strong></td>
+        </tr>
+    </tbody>
+</table>
+
+<div class="tip-box" style="margin-top: 30px;">
+    <div class="tip-title">📌 本章学习建议</div>
+    <ul>
+        <li><strong>三条特殊光线</strong>是作图的基础，务必烂熟于心</li>
+        <li><strong>成像规律表</strong>是本章的灵魂，建议自己默写3遍以上</li>
+        <li>实验题常考"光屏上找不到像的原因"，记住那几个常见原因</li>
+        <li>生活中透镜的应用要结合成像规律理解，不要死记硬背</li>
+        <li>眼睛和眼镜部分注意区分"成因"和"矫正方法"，逻辑链条要清晰</li>
+    </ul>
+</div>
+
+<div style="text-align: center; margin-top: 50px; padding: 30px; color: #999; font-size: 13px; border-top: 1px solid #eee;">
+    —— 第五章《透镜及其应用》知识点总结 · 完 ——
+</div>
+
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>7月24日课程总结</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #24324a; background: linear-gradient(135deg,#eef4ff 0%,#f8f5ff 55%,#edf9f5 100%); font-family: "Microsoft YaHei","PingFang SC",sans-serif; line-height: 1.72; }
+    .page { width: 960px; margin: 36px auto; padding: 52px 58px; background: rgba(255,255,255,.96); border: 1px solid #e3eaf5; border-radius: 24px; box-shadow: 0 18px 55px rgba(54,75,125,.14); }
+    header { padding-bottom: 26px; border-bottom: 2px solid #edf1f8; }
+    .tag { display: inline-block; padding: 5px 13px; color: #4d66c4; background: #eef1ff; border-radius: 999px; font-size: 14px; font-weight: 700; }
+    h1 { margin: 13px 0 5px; color: #1d2d50; font-size: 34px; letter-spacing: 1px; }
+    .subtitle { margin: 0; color: #75829a; font-size: 16px; }
+    .summary { margin: 28px 0; padding: 20px 24px; color: #344461; background: linear-gradient(110deg,#f3f6ff,#f2fbf8); border-left: 5px solid #667eea; border-radius: 12px; font-size: 17px; }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .card { padding: 23px 25px; background: #fff; border: 1px solid #e7ecf4; border-radius: 17px; box-shadow: 0 7px 20px rgba(65,83,125,.07); }
+    .card.full { grid-column: 1 / -1; }
+    h2 { margin: 0 0 13px; color: #334a88; font-size: 21px; }
+    h3 { margin: 14px 0 6px; color: #40547a; font-size: 17px; }
+    ul,ol { margin: 0; padding-left: 22px; }
+    li { margin: 5px 0; }
+    code { padding: 2px 6px; color: #4b58a8; background: #f0f2ff; border-radius: 5px; font-family: Consolas,monospace; }
+    .flow { padding: 15px 18px; text-align: center; color: #315b55; background: #effaf7; border: 1px dashed #9ed4c8; border-radius: 10px; font-weight: 700; }
+    .results { display: grid; grid-template-columns: repeat(3,1fr); gap: 12px; margin-top: 10px; }
+    .result { padding: 14px; text-align: center; background: #f8f9fd; border: 1px solid #e7ebf4; border-radius: 11px; }
+    .result strong { display: block; color: #4054a5; font-size: 17px; }
+    .homework { background: linear-gradient(120deg,#f7f4ff,#f2f8ff); border-color: #dcd9f5; }
+    .deadline { display: inline-block; margin: 4px 0 10px; padding: 8px 15px; color: #9a4d30; background: #fff0e9; border-radius: 9px; font-size: 18px; font-weight: 700; }
+    .note { background: #fff9ef; border-color: #f2d8a8; }
+    .note h2 { color: #a36b22; }
+    footer { margin-top: 25px; text-align: center; color: #9aa4b6; font-size: 13px; }
+    @media (max-width: 980px) { .page { width: calc(100% - 24px); margin: 12px; padding: 30px 25px; } .grid,.results { grid-template-columns: 1fr; } .card.full { grid-column: auto; } }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <span class="tag">JAVA + VUE 实训</span>
+      <h1>7 月 24 日课程总结</h1>
+      <p class="subtitle">编辑用户 · 代码复用 · 第二次平时作业</p>
+    </header>
+
+    <section class="summary">
+      今天完成了用户编辑保存功能，并通过页面与数据库验证修改结果。课堂重点讲解了新增与修改的代码复用、分支判断和排错方法；随后发布第二次平时作业，要求继续完成个人项目的数据增删改功能。
+    </section>
+
+    <div class="grid">
+      <section class="card full">
+        <h2>编辑用户完整流程</h2>
+        <div class="flow">点击编辑 → 回显原用户数据 → 修改表单 → 点击保存 → 根据 ID 判断编辑 → Service 更新 → Mapper 动态 SQL → 刷新列表</div>
+      </section>
+
+      <section class="card">
+        <h2>新增与编辑共用弹窗</h2>
+        <ul>
+          <li>新增和编辑共用同一个用户表单弹窗。</li>
+          <li>编辑时先将当前用户数据回显到表单。</li>
+          <li>保存按钮继续调用原来的统一保存方法。</li>
+          <li>无需再创建单独的编辑弹窗或重复的保存方法。</li>
+          <li>修改本质上是在原数据基础上重新保存，不会增加记录数量。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>通过 ID 判断操作类型</h2>
+        <ul>
+          <li>新增数据时没有用户 ID。</li>
+          <li>编辑回显的数据包含已有用户 ID。</li>
+          <li>Service 根据 ID 是否存在决定执行新增还是更新。</li>
+          <li>无 ID：调用 Mapper 的新增方法。</li>
+          <li>有 ID：调用之前密码重置已使用的更新方法。</li>
+        </ul>
+      </section>
+
+      <section class="card full">
+        <h2>代码复用设计</h2>
+        <div class="results">
+          <div class="result"><strong>同一 DTO</strong>接收新增与<br>编辑表单数据</div>
+          <div class="result"><strong>同一保存接口</strong>根据 ID<br>选择业务分支</div>
+          <div class="result"><strong>同一更新 SQL</strong>支持密码重置<br>及整条编辑</div>
+        </div>
+        <ul style="margin-top:12px">
+          <li>动态 SQL 只更新当前有值的字段，因此可以被多个修改场景复用。</li>
+          <li>减少重复代码，有利于后续维护和功能扩展。</li>
+          <li>功能实现方式不唯一，只要逻辑合理、结果稳定即可。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>编辑功能测试</h2>
+        <ul>
+          <li>打开“李四”的编辑弹窗，原数据成功回显。</li>
+          <li>修改手机号、邮箱和状态后点击保存。</li>
+          <li>页面提示保存成功，列表显示修改后的信息。</li>
+          <li>数据库中邮箱等未在列表展示的字段也成功更新。</li>
+          <li>说明前端、业务层和动态更新 SQL 均已打通。</li>
+        </ul>
+      </section>
+
+      <section class="card note">
+        <h2>排错：修改后多一条数据</h2>
+        <ul>
+          <li>第一次测试时，修改后出现新旧两条记录。</li>
+          <li>原因是新增方法的调用位置放错，编辑分支仍执行了 INSERT。</li>
+          <li>将新增代码移入“无 ID”的新增分支后恢复正常。</li>
+          <li>排错时要结合当前功能、报错类、方法和 SQL 定位。</li>
+          <li>代码顺序和分支范围错误同样会造成业务问题。</li>
+        </ul>
+      </section>
+
+      <section class="card full homework">
+        <h2>第二次平时作业</h2>
+        <div class="deadline">截止时间：2026 年 7 月 27 日 18:00</div>
+        <h3>功能要求</h3>
+        <ul>
+          <li>在第一次作业“登录＋数据查询”的基础上继续开发。</li>
+          <li>完成所管理数据的新增、删除和修改功能。</li>
+          <li>项目主题、页面、数据和需求最好由自己独立设计。</li>
+          <li>课堂车辆管理项目仅供参考，不建议原样照搬。</li>
+          <li>如果沿用课堂项目，应加入有实际意义的改进和个人亮点。</li>
+        </ul>
+        <h3>提交方式</h3>
+        <ul>
+          <li>继续使用与第一次作业相同的 Word 模板。</li>
+          <li>文档中的作业名称要改为“作业2”。</li>
+          <li>填写功能说明、运行截图、核心代码和问题心得。</li>
+          <li>只提交填写完成的 Word 文档。</li>
+          <li>课堂派已发布两次作业；第一次作业需要修改时可私聊老师申请退回。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>独立性与查重</h2>
+        <ul>
+          <li>作业应个人独立完成，不能与他人内容完全相同。</li>
+          <li>课堂派设置了查重，重复率警戒值为 30%。</li>
+          <li>直接提交老师课堂项目可能只能及格，甚至可能不及格。</li>
+          <li>合理的功能、代码或页面亮点有利于获得更好评价。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>可选亮点方向</h2>
+        <ul>
+          <li>后端加入 Token 登录鉴权。</li>
+          <li>在后端校验之外增加前端实时表单校验。</li>
+          <li>设计与课堂项目不同的业务规则和页面效果。</li>
+          <li>加入有实际用途的功能，而不是无意义堆砌。</li>
+          <li>学校实践项目计划在 8 月 1 日前提交。</li>
+        </ul>
+      </section>
+
+      <section class="card full note">
+        <h2>后续安排</h2>
+        <ul>
+          <li>下一次课程继续完成用户状态修改功能。</li>
+          <li>此后原则上不再大量讲新功能，主要留时间完成两次作业和学校实践项目。</li>
+          <li>当前课堂项目有报错或功能未跟上的，应先保证现有节点能够正常运行。</li>
+        </ul>
+      </section>
+    </div>
+
+    <footer>课程日期：2026 年 7 月 24 日</footer>
+  </main>
+</body>
+</html>

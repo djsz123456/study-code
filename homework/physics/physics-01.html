@@ -1,0 +1,904 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>八年级上册物理第一章《机械运动》知识点总结+练习题</title>
+    <style>
+        @page {
+            margin: 2.5cm;
+            size: A4;
+        }
+        
+        * {
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", "SimSun", sans-serif;
+            line-height: 1.8;
+            color: #333;
+            max-width: 210mm;
+            margin: 0 auto;
+            padding: 20px;
+            background: white;
+        }
+        
+        /* 打印样式 */
+        @media print {
+            body {
+                padding: 0;
+                margin: 0;
+                max-width: 100%;
+            }
+            .page-break {
+                page-break-before: always;
+            }
+            .no-break {
+                page-break-inside: avoid;
+            }
+            .chapter-title {
+                page-break-after: avoid;
+            }
+            table {
+                page-break-inside: auto;
+            }
+            tr {
+                page-break-inside: avoid;
+                page-break-after: auto;
+            }
+        }
+        
+        /* 封面/标题 */
+        .cover {
+            text-align: center;
+            padding: 60px 0 40px;
+            border-bottom: 3px solid #2c5282;
+            margin-bottom: 30px;
+        }
+        
+        .cover h1 {
+            font-size: 28px;
+            color: #2c5282;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        
+        .cover h2 {
+            font-size: 20px;
+            color: #4a5568;
+            font-weight: normal;
+        }
+        
+        .cover .subtitle {
+            font-size: 16px;
+            color: #718096;
+            margin-top: 20px;
+        }
+        
+        /* 章节标题 */
+        .chapter-title {
+            font-size: 22px;
+            color: #2c5282;
+            border-left: 5px solid #2c5282;
+            padding-left: 15px;
+            margin: 35px 0 20px;
+            font-weight: bold;
+        }
+        
+        /* 小节标题 */
+        .section-title {
+            font-size: 17px;
+            color: #2d3748;
+            margin: 20px 0 12px;
+            font-weight: bold;
+        }
+        
+        /* 知识点列表 */
+        .knowledge-point {
+            margin: 8px 0;
+            padding-left: 20px;
+        }
+        
+        .knowledge-point ul {
+            margin: 5px 0 5px 20px;
+            padding: 0;
+        }
+        
+        .knowledge-point li {
+            margin: 6px 0;
+        }
+        
+        /* 单位换算框 */
+        .unit-box {
+            background: #f0f4f8;
+            border: 1px solid #cbd5e0;
+            border-radius: 6px;
+            padding: 15px 20px;
+            margin: 15px 0;
+        }
+        
+        .unit-box .label {
+            font-weight: bold;
+            color: #2c5282;
+            margin-bottom: 8px;
+        }
+        
+        .unit-box .content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 8px;
+        }
+        
+        /* 步骤说明 */
+        .steps {
+            counter-reset: step-counter;
+            margin: 15px 0;
+        }
+        
+        .step-item {
+            counter-increment: step-counter;
+            margin: 8px 0;
+            padding-left: 35px;
+            position: relative;
+        }
+        
+        .step-item::before {
+            content: counter(step-counter);
+            position: absolute;
+            left: 0;
+            top: 0;
+            background: #2c5282;
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 13px;
+            font-weight: bold;
+        }
+        
+        /* 易错点表格 */
+        .error-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            font-size: 14px;
+        }
+        
+        .error-table th {
+            background: #2c5282;
+            color: white;
+            padding: 12px 15px;
+            text-align: left;
+            font-weight: bold;
+        }
+        
+        .error-table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        
+        .error-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        .error-table .wrong {
+            color: #e53e3e;
+        }
+        
+        .error-table .correct {
+            color: #38a169;
+            font-weight: bold;
+        }
+        
+        /* 练习题区域 */
+        .exercise-section {
+            margin-top: 40px;
+            border-top: 2px dashed #cbd5e0;
+            padding-top: 30px;
+        }
+        
+        .exercise-title {
+            font-size: 22px;
+            color: #2c5282;
+            text-align: center;
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+        
+        .subsection-title {
+            font-size: 18px;
+            color: #4a5568;
+            margin: 25px 0 15px;
+            font-weight: bold;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 5px;
+        }
+        
+        .question {
+            margin: 12px 0;
+            padding: 10px 15px;
+            background: #fafbfc;
+            border-radius: 4px;
+            border-left: 3px solid #4299e1;
+        }
+        
+        .question-number {
+            font-weight: bold;
+            color: #2c5282;
+        }
+        
+        /* 填空题横线 */
+        .blank {
+            display: inline-block;
+            min-width: 60px;
+            border-bottom: 1px solid #333;
+            text-align: center;
+            margin: 0 4px;
+        }
+        
+        /* 参考答案 */
+        .answer-section {
+            margin-top: 40px;
+            border-top: 3px solid #2c5282;
+            padding-top: 30px;
+        }
+        
+        .answer-title {
+            font-size: 22px;
+            color: #2c5282;
+            text-align: center;
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+        
+        .answer-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .answer-table th {
+            background: #2c5282;
+            color: white;
+            padding: 10px 12px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        .answer-table td {
+            padding: 10px 12px;
+            border: 1px solid #cbd5e0;
+            text-align: center;
+        }
+        
+        .answer-table tr:nth-child(even) {
+            background: #f7fafc;
+        }
+        
+        .calc-answer {
+            margin: 15px 0;
+            padding: 15px;
+            background: #f0f9ff;
+            border-radius: 6px;
+            border: 1px solid #90cdf4;
+        }
+        
+        .calc-answer .q-num {
+            font-weight: bold;
+            color: #2c5282;
+            margin-bottom: 8px;
+        }
+        
+        .calc-answer .process {
+            font-size: 14px;
+            color: #4a5568;
+            white-space: pre-line;
+        }
+        
+        /* 页眉页脚 */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 20px;
+            font-size: 11px;
+            color: #999;
+            text-align: center;
+        }
+        
+        .footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 25px;
+            font-size: 11px;
+            color: #999;
+            text-align: center;
+            border-top: 1px solid #eee;
+            padding-top: 5px;
+        }
+        
+        
+        .print-btn:hover {
+            background: #1a365d;
+        }
+        
+        @media print {
+            .print-btn {
+                display: none;
+            }
+        }
+        
+        /* 强调文字 */
+        .highlight {
+            color: #2c5282;
+            font-weight: bold;
+        }
+        
+        .formula {
+            background: #fffbeb;
+            padding: 8px 15px;
+            border-radius: 4px;
+            font-weight: bold;
+            display: inline-block;
+            margin: 5px 0;
+            border: 1px solid #fbd38d;
+        }
+        
+        /* 注意事项框 */
+        .note-box {
+            background: #fff5f5;
+            border-left: 4px solid #e53e3e;
+            padding: 12px 15px;
+            margin: 15px 0;
+            font-size: 14px;
+        }
+        
+        .note-box .note-title {
+            font-weight: bold;
+            color: #c53030;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+<body>
+
+
+<!-- 封面 -->
+<div class="cover">
+    <h1>八年级上册物理</h1>
+    <h2>第一章《机械运动》</h2>
+    <p class="subtitle">知识点总结 + 50道精选练习题（含参考答案）</p>
+    <p class="subtitle" style="margin-top: 40px; font-size: 14px;">适用教材：人教版初中物理 · 八年级上册</p>
+</div>
+
+<!-- 知识点总结 -->
+<div class="chapter-title">一、知识点总结</div>
+
+<div class="section-title">1. 长度和时间的测量</div>
+
+<div class="subsection-title">(1) 长度的单位</div>
+<div class="knowledge-point">
+    <p><span class="highlight">国际单位：米（m）</span></p>
+    <div class="unit-box">
+        <div class="label">常用单位及换算：</div>
+        <div class="content">
+            <div>1 km = 10³ m</div>
+            <div>1 dm = 10⁻¹ m</div>
+            <div>1 cm = 10⁻² m</div>
+            <div>1 mm = 10⁻³ m</div>
+            <div>1 μm = 10⁻⁶ m</div>
+            <div>1 nm = 10⁻⁹ m</div>
+        </div>
+    </div>
+    <p><strong>记忆口诀：</strong>km → m → dm → cm → mm → μm → nm，每级相差10³（千进制），mm到μm也是10³。</p>
+</div>
+
+<div class="subsection-title">(2) 长度的测量工具</div>
+<div class="knowledge-point">
+    <p>• <strong>常用工具：</strong>刻度尺</p>
+    <p>• <strong>精确测量：</strong>游标卡尺、螺旋测微器</p>
+    <p>• <strong>刻度尺的使用（五步法）：</strong></p>
+    <div class="steps">
+        <div class="step-item"><strong>认：</strong>认清量程、分度值、零刻度线</div>
+        <div class="step-item"><strong>放：</strong>刻度尺紧贴被测物体，零刻度线对准一端（若磨损可从其他整刻度线量起）</div>
+        <div class="step-item"><strong>看：</strong>视线正对刻度线，不能斜视（视线与尺面垂直）</div>
+        <div class="step-item"><strong>读：</strong>估读到分度值的下一位</div>
+        <div class="step-item"><strong>记：</strong>数值 + 单位</div>
+    </div>
+</div>
+
+<div class="subsection-title">(3) 时间的测量</div>
+<div class="knowledge-point">
+    <p>• <span class="highlight">国际单位：秒（s）</span></p>
+    <p>• 常用单位：小时（h）、分钟（min）</p>
+    <p>• 换算：1 h = 60 min = 3600 s</p>
+    <p>• 测量工具：停表、钟表、石英钟</p>
+</div>
+
+<div class="subsection-title">(4) 误差</div>
+<div class="knowledge-point">
+    <p>• <strong>误差：</strong>测量值与真实值之间的差异</p>
+    <p>• 误差<span class="highlight">不可避免</span>，只能减小；错误是可以避免的</p>
+    <p>• <strong>减小误差的方法：</strong></p>
+    <ul>
+        <li>多次测量求平均值</li>
+        <li>选用精密的测量工具</li>
+        <li>改进测量方法</li>
+    </ul>
+    <div class="note-box">
+        <div class="note-title">⚠️ 易混辨析</div>
+        <p>误差不是错误！错误是由于不遵守测量规则、读数粗心造成的，是可以避免的；误差是不可避免的，只能尽量减小。</p>
+    </div>
+</div>
+
+<div class="section-title page-break">2. 运动的描述</div>
+
+<div class="subsection-title">(1) 机械运动</div>
+<div class="knowledge-point">
+    <p>• <strong>定义：</strong>物体<span class="highlight">位置随时间的变化</span>叫做机械运动</p>
+    <p>• 机械运动是宇宙中最普遍的现象，一切物体都在运动</p>
+</div>
+
+<div class="subsection-title">(2) 参照物</div>
+<div class="knowledge-point">
+    <p>• <strong>定义：</strong>判断物体运动和静止时，被选作<span class="highlight">标准</span>的物体</p>
+    <p>• <strong>特点：</strong></p>
+    <ul>
+        <li>参照物一旦选定，就假定它是<span class="highlight">静止</span>的</li>
+        <li>参照物的选择<span class="highlight">任意</span>，但不能选研究对象本身</li>
+        <li>一般默认以<span class="highlight">地面</span>为参照物</li>
+    </ul>
+    <p>• <strong>运动和静止的相对性：</strong>同一物体，选取的参照物不同，运动状态可能不同</p>
+</div>
+
+<div class="subsection-title">(3) 判断物体运动/静止的方法</div>
+<div class="knowledge-point">
+    <div class="formula">看研究对象相对于参照物的位置是否发生变化</div>
+    <p>位置变了 → 运动；位置没变 → 静止</p>
+</div>
+
+<div class="section-title">3. 运动的快慢</div>
+
+<div class="subsection-title">(1) 比较运动快慢的方法</div>
+<div class="knowledge-point">
+    <ul>
+        <li>相同时间，比较路程（路程越长，运动越快）</li>
+        <li>相同路程，比较时间（时间越短，运动越快）</li>
+    </ul>
+</div>
+
+<div class="subsection-title">(2) 速度</div>
+<div class="knowledge-point">
+    <p>• <strong>定义：</strong>路程与时间之比叫做速度</p>
+    <p>• <strong>物理意义：</strong>表示物体<span class="highlight">运动快慢</span>的物理量</p>
+    <p>• <strong>公式：</strong><span class="formula">v = s/t</span></p>
+    <p>• <strong>变形公式：</strong>s = vt ； t = s/v</p>
+    <p>• <strong>国际单位：</strong>m/s（米每秒）</p>
+    <p>• <strong>常用单位：</strong>km/h（千米每小时）</p>
+    <p>• <strong>换算关系：</strong></p>
+    <div class="unit-box">
+        <div class="content">
+            <div>1 m/s = <span class="highlight">3.6</span> km/h</div>
+            <div>1 km/h = 1/3.6 m/s ≈ 0.278 m/s</div>
+        </div>
+    </div>
+    <div class="note-box">
+        <div class="note-title">💡 记忆技巧</div>
+        <p>m/s → km/h：乘以3.6（大化小，乘3.6）<br>
+        km/h → m/s：除以3.6（小化大，除以3.6）</p>
+    </div>
+</div>
+
+<div class="subsection-title">(3) 匀速直线运动</div>
+<div class="knowledge-point">
+    <p>• <strong>定义：</strong>物体沿直线且速度<span class="highlight">保持不变</span>的运动</p>
+    <p>• <strong>特点：</strong>在任何相等的时间内，通过的路程都相等</p>
+    <p>• <strong>图像：</strong></p>
+    <ul>
+        <li>v-t图像：水平直线（速度恒定不变）</li>
+        <li>s-t图像：过原点的倾斜直线（斜率表示速度大小）</li>
+    </ul>
+</div>
+
+<div class="subsection-title">(4) 变速直线运动</div>
+<div class="knowledge-point">
+    <p>• <strong>定义：</strong>速度<span class="highlight">变化</span>的直线运动</p>
+    <p>• <strong>平均速度：</strong>总路程 ÷ 总时间，<span class="formula">v = s<sub>总</sub>/t<sub>总</sub></span></p>
+    <p>• <strong>注意：</strong>说平均速度必须指明是哪一段路程或哪一段时间内的</p>
+    <div class="note-box">
+        <div class="note-title">⚠️ 重要提醒</div>
+        <p>平均速度 ≠ 速度的平均值！必须用总路程除以总时间来计算。</p>
+    </div>
+</div>
+
+<div class="section-title">4. 速度的测量</div>
+
+<div class="knowledge-point">
+    <p>• <strong>实验原理：</strong><span class="formula">v = s/t</span></p>
+    <p>• <strong>测量工具：</strong>刻度尺（测路程）、停表（测时间）</p>
+    <p>• <strong>实验步骤（斜面小车实验）：</strong></p>
+    <div class="steps">
+        <div class="step-item">用刻度尺测出小车运动的路程s</div>
+        <div class="step-item">用停表测出小车通过这段路程的时间t</div>
+        <div class="step-item">代入公式计算速度 v = s/t</div>
+        <div class="step-item">多次测量求平均值减小误差</div>
+    </div>
+    <p>• <strong>注意事项：</strong></p>
+    <ul>
+        <li>斜面坡度要<span class="highlight">较小</span>，便于计时（坡度大则速度快，计时困难）</li>
+        <li>金属片放在斜面底端，便于确定终点位置和听到撞击声</li>
+        <li>测量下半程速度时，<span class="highlight">不能</span>从中点释放小车（因为此时小车已有初速度），应全程测量后减去上半程数据</li>
+    </ul>
+</div>
+
+<div class="section-title">5. 常见解题要点</div>
+
+<table class="error-table">
+    <thead>
+        <tr>
+            <th width="35%">易错点</th>
+            <th width="30%">错误做法</th>
+            <th width="35%">正确做法</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>平均速度的计算</td>
+            <td class="wrong">把各段速度取算术平均值</td>
+            <td class="correct">用总路程 ÷ 总时间</td>
+        </tr>
+        <tr>
+            <td>单位换算</td>
+            <td class="wrong">忘记统一单位直接代入计算</td>
+            <td class="correct">计算前统一单位（建议全部化为m和s）</td>
+        </tr>
+        <tr>
+            <td>1 m/s = 3.6 km/h 记反</td>
+            <td class="wrong">m/s转km/h时除以3.6</td>
+            <td class="correct">大单位→小单位乘3.6；小单位→大单位除以3.6</td>
+        </tr>
+        <tr>
+            <td>参照物选择</td>
+            <td class="wrong">凭感觉判断，不看位置关系</td>
+            <td class="correct">看"相对于谁"，位置变了就是运动</td>
+        </tr>
+        <tr>
+            <td>刻度尺读数</td>
+            <td class="wrong">只读到分度值那一位</td>
+            <td class="correct">估读到分度值的下一位（如分度值1mm，读数应为x.xxx cm）</td>
+        </tr>
+        <tr>
+            <td>火车过桥/过隧道</td>
+            <td class="wrong">只用桥长或隧道长</td>
+            <td class="correct">总路程 = 车长 + 桥长（或隧道长）</td>
+        </tr>
+    </tbody>
+</table>
+
+<!-- 练习题 -->
+<div class="exercise-section page-break">
+    <div class="exercise-title">二、50道练习题</div>
+    
+    <div class="subsection-title">【填空题】（1～30题）</div>
+    
+    <div class="question"><span class="question-number">第1题</span> 在国际单位制中，长度的基本单位是______，时间的基本单位是______。</div>
+    
+    <div class="question"><span class="question-number">第2题</span> 完成下列单位换算：<br>
+    ① 5.4 km = ______ m；② 2 h = ______ s；③ 36 km/h = ______ m/s。</div>
+    
+    <div class="question"><span class="question-number">第3题</span> 刻度尺的分度值是指________________________，测量结果应由______、______和______组成。</div>
+    
+    <div class="question"><span class="question-number">第4题</span> 用刻度尺测得一物体长度为18.52 cm，其中准确值是______cm，估计值是______cm，该刻度尺的分度值是______。</div>
+    
+    <div class="question"><span class="question-number">第5题</span> 误差是________________________的差异，误差______（选填"能"或"不能"）完全消除。</div>
+    
+    <div class="question"><span class="question-number">第6题</span> 减小误差的常用方法有__________________、__________________、__________________。</div>
+    
+    <div class="question"><span class="question-number">第7题</span> 一名同学对同一物体测量了四次，结果分别是1.24 cm、1.25 cm、1.24 cm、1.26 cm，则该物体的长度应记为______cm。</div>
+    
+    <div class="question"><span class="question-number">第8题</span> 坐在行驶汽车中的乘客，以______为参照物是静止的，以______为参照物是运动的。</div>
+    
+    <div class="question"><span class="question-number">第9题</span> "月亮在云中穿行"，所选的参照物是______；"太阳东升西落"，所选的参照物是______。</div>
+    
+    <div class="question"><span class="question-number">第10题</span> 诗句"小小竹排江中游，巍巍青山两岸走"中，"竹排江中游"是以______为参照物，"青山两岸走"是以______为参照物。</div>
+    
+    <div class="question"><span class="question-number">第11题</span> 速度是表示物体____________的物理量，其国际单位是______，符号是______。</div>
+    
+    <div class="question"><span class="question-number">第12题</span> 1 m/s = ______ km/h，72 km/h = ______ m/s。</div>
+    
+    <div class="question"><span class="question-number">第13题</span> 一个做匀速直线运动的物体，在4 s内通过了20 m的路程，则它的速度为______m/s，合______km/h。</div>
+    
+    <div class="question"><span class="question-number">第14题</span> 甲、乙两物体都做匀速直线运动，甲的速度是乙的两倍，甲运动的时间是乙的一半，则甲通过的路程是乙的______倍。</div>
+    
+    <div class="question"><span class="question-number">第15题</span> 某物体在前一半路程的平均速度为v₁，后一半路程的平均速度为v₂，则全程的平均速度为______（用v₁、v₂表示）。</div>
+    
+    <div class="question"><span class="question-number">第16题</span> 某物体在前一半时间的平均速度为v₁，后一半时间的平均速度为v₂，则全程的平均速度为______（用v₁、v₂表示）。</div>
+    
+    <div class="question"><span class="question-number">第17题</span> 一辆小汽车在平直公路上匀速行驶，5 min通过了6 km的路程，则汽车的速度为______km/h，合______m/s。</div>
+    
+    <div class="question"><span class="question-number">第18题</span> 某同学骑自行车下坡，在第1 s内通过了1 m，第2 s内通过了3 m，第3 s内通过了5 m，则他在前2 s内的平均速度是______m/s，全程的平均速度是______m/s。</div>
+    
+    <div class="question"><span class="question-number">第19题</span> 超声波在海水中传播速度为1500 m/s，从海面向海底发射超声波经4 s后返回海面，则此处海水的深度为______m。</div>
+    
+    <div class="question"><span class="question-number">第20题</span> 甲乙两辆车都向东行驶，甲车速度为54 km/h，乙车速度为15 m/s，则______车行驶较快，两车相对速度为______m/s。</div>
+    
+    <div class="question"><span class="question-number">第21题</span> 在匀速直线运动中，v-t图像是一条______的直线，s-t图像是一条______的直线。</div>
+    
+    <div class="question"><span class="question-number">第22题</span> 测量平均速度的实验原理是______，需要的测量工具有______和______。</div>
+    
+    <div class="question"><span class="question-number">第23题</span> 在"测量小车平均速度"的实验中，斜面的坡度应该较______（选填"大"或"小"），目的是__________________。</div>
+    
+    <div class="question"><span class="question-number">第24题</span> 某物体做匀速直线运动，其s-t图像如图所示，若图像斜率为3，则表示该物体的速度为______m/s。</div>
+    
+    <div class="question"><span class="question-number">第25题</span> 一列火车长200 m，以20 m/s的速度通过一座长1800 m的大桥，则火车完全通过大桥所需的时间为______s。</div>
+    
+    <div class="question"><span class="question-number">第26题</span> 甲、乙两人相距100 m，相向而行，甲的速度为5 m/s，乙的速度为3 m/s，则经过______s两人相遇。</div>
+    
+    <div class="question"><span class="question-number">第27题</span> 声音在空气中的传播速度约为340 m/s，某人看到闪电后3 s听到雷声，则打雷处距离此人约______m。</div>
+    
+    <div class="question"><span class="question-number">第28题</span> 某物体从静止开始运动，第1 s内走了2 m，第2 s内走了4 m，第3 s内走了6 m，则前3 s内的平均速度为______m/s。</div>
+    
+    <div class="question"><span class="question-number">第29题</span> 一架飞机在空中水平飞行，某同学坐在飞机上看到地面上的房屋向后运动，他选择的参照物是______。</div>
+    
+    <div class="question"><span class="question-number">第30题</span> 若以地球为参照物，同步卫星是______的；若以太阳为参照物，同步卫星是______的。（均选填"运动"或"静止"）</div>
+    
+    <div class="subsection-title page-break">【计算题】（31～50题，要求写出计算过程）</div>
+    
+    <div class="question"><span class="question-number">第31题</span> 小明用刻度尺先后四次测量同一本书的厚度，记录数据分别为1.22 cm、1.23 cm、1.22 cm、1.24 cm。求这本书厚度的平均值是多少？</div>
+    
+    <div class="question"><span class="question-number">第32题</span> 一列长300 m的火车，以72 km/h的速度匀速通过一条长1700 m的隧道，求火车完全通过隧道需要多少秒？</div>
+    
+    <div class="question"><span class="question-number">第33题</span> 一辆汽车在平直公路上匀速行驶，10 min内通过了12 km的路程。求：<br>
+    （1）汽车行驶的速度是多少km/h？<br>
+    （2）汽车以此速度行驶30 min，能通过多少km的路程？</div>
+    
+    <div class="question"><span class="question-number">第34题</span> 声音在海水中的传播速度约为1500 m/s。为了探测海底的深度，向海底垂直发射超声波，经过6 s后收到回波信号。求此处海水的深度。</div>
+    
+    <div class="question"><span class="question-number">第35题</span> 甲、乙两地的距离是120 km，一辆汽车从甲地开往乙地用了2 h，求：<br>
+    （1）汽车的平均速度是多少km/h？合多少m/s？<br>
+    （2）若汽车返回时用了2.5 h，则全程往返的平均速度是多少？</div>
+    
+    <div class="question"><span class="question-number">第36题</span> 某同学跑100 m用了16 s，接着又以5 m/s的速度匀速跑了400 m。求：<br>
+    （1）该同学跑100 m的平均速度；<br>
+    （2）该同学在400 m路程中所用的时间；<br>
+    （3）该同学在整个500 m过程中的平均速度。</div>
+    
+    <div class="question"><span class="question-number">第37题</span> 一辆汽车在高速公路上先以108 km/h的速度行驶了2 h，又以90 km/h的速度行驶了1.5 h。求：<br>
+    （1）汽车一共行驶了多少km？<br>
+    （2）全程的平均速度是多少km/h？</div>
+    
+    <div class="question"><span class="question-number">第38题</span> 甲、乙两物体做匀速直线运动，甲的速度为15 m/s，乙的速度为54 km/h。问：<br>
+    （1）哪个物体运动得快？<br>
+    （2）若两物体同时同地向同一方向运动，经过多长时间甲比乙多走600 m？</div>
+    
+    <div class="question"><span class="question-number">第39题</span> 某同学骑自行车上学，前5 min内行驶了1200 m，后10 min内行驶了2400 m。求：<br>
+    （1）前5 min的平均速度；<br>
+    （2）后10 min的平均速度；<br>
+    （3）全程的平均速度。</div>
+    
+    <div class="question"><span class="question-number">第40题</span> 一只小船在静水中的速度为5 m/s，水流速度为3 m/s。求：<br>
+    （1）小船顺流而下时的实际速度；<br>
+    （2）小船逆流而上时的实际速度；<br>
+    （3）若河宽为800 m，小船以最短时间渡河，需要多长时间？</div>
+    
+    <div class="question"><span class="question-number">第41题</span> 一辆小汽车在平直公路上做匀速直线运动，司机发现前方有障碍物，立即刹车，汽车在4 s内滑行了40 m后停下。求：<br>
+    （1）刹车过程中汽车的平均速度；<br>
+    （2）若汽车原速度为25 m/s，试估算刹车前的反应距离为多少（假设反应时间为0.5 s）？</div>
+    
+    <div class="question"><span class="question-number">第42题</span> 甲、乙两人同时从同一起点出发，甲以6 m/s的速度匀速跑步，乙以4 m/s的速度匀速跑步。问：<br>
+    （1）10 s后两人相距多远？<br>
+    （2）若乙先出发5 s，甲再出发追赶乙，甲需要多少时间才能追上乙？</div>
+    
+    <div class="question"><span class="question-number">第43题</span> 某物体在前一半路程的平均速度为4 m/s，在后一半路程的平均速度为6 m/s。求全程的平均速度。</div>
+    
+    <div class="question"><span class="question-number">第44题</span> 某物体在前一半时间的平均速度为4 m/s，在后一半时间的平均速度为6 m/s。求全程的平均速度。</div>
+    
+    <div class="question"><span class="question-number">第45题</span> 一辆救护车以20 m/s的速度匀速行驶，鸣笛后经过3 s司机听到前方峭壁反射回来的回声。已知声音在空气中的传播速度为340 m/s，求听到回声时救护车距离峭壁有多远？</div>
+    
+    <div class="question"><span class="question-number">第46题</span> 一列火车全长200 m，以20 m/s的速度匀速通过一座铁路桥，从车头上桥到车尾离桥共用了70 s。求这座桥的长度。</div>
+    
+    <div class="question"><span class="question-number">第47题</span> 甲、乙两地相距540 km，一列慢车从甲地开往乙地，速度为60 km/h；一列快车从乙地开往甲地，速度为90 km/h。若两车同时出发，问：<br>
+    （1）经过多长时间两车相遇？<br>
+    （2）相遇时距离甲地多远？</div>
+    
+    <div class="question"><span class="question-number">第48题</span> 某同学乘坐电梯从1楼上升到10楼，每层楼高3 m，电梯运行时间为18 s（不含停靠时间）。求电梯上升的平均速度是多少米/秒？合多少千米/小时？</div>
+    
+    <div class="question"><span class="question-number">第49题</span> A、B两地相距180 km，一辆汽车从A地开往B地，前一半时间的平均速度为60 km/h，后一半时间的平均速度为90 km/h。求：<br>
+    （1）汽车全程所用的时间；<br>
+    （2）全程的平均速度。</div>
+    
+    <div class="question"><span class="question-number">第50题</span> 在一次爆破中，用一条96 cm长的导火索引爆炸药。导火索燃烧的速度为0.8 cm/s，点火者点燃导火索后以5 m/s的速度跑开。问：点火者能否在爆炸前跑到离爆炸点500 m以外的安全区？</div>
+</div>
+
+<!-- 参考答案 -->
+<div class="answer-section page-break">
+    <div class="answer-title">三、参考答案</div>
+    
+    <div class="subsection-title">填空题答案</div>
+    
+    <table class="answer-table">
+        <thead>
+            <tr>
+                <th width="10%">题号</th>
+                <th>答案</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>1</td><td>米（m）；秒（s）</td></tr>
+            <tr><td>2</td><td>① 5400；② 7200；③ 10</td></tr>
+            <tr><td>3</td><td>相邻两条刻度线之间的距离；准确值；估计值；单位</td></tr>
+            <tr><td>4</td><td>18.5；0.02；1 mm</td></tr>
+            <tr><td>5</td><td>测量值与真实值之间；不能</td></tr>
+            <tr><td>6</td><td>多次测量求平均值；选用精密的测量工具；改进测量方法</td></tr>
+            <tr><td>7</td><td>1.25</td></tr>
+            <tr><td>8</td><td>座椅（或车厢）；地面（或路边的树）</td></tr>
+            <tr><td>9</td><td>云；地面</td></tr>
+            <tr><td>10</td><td>青山（或河岸）；竹排</td></tr>
+            <tr><td>11</td><td>运动快慢；m/s；米每秒</td></tr>
+            <tr><td>12</td><td>3.6；20</td></tr>
+            <tr><td>13</td><td>5；18</td></tr>
+            <tr><td>14</td><td>1</td></tr>
+            <tr><td>15</td><td>2v₁v₂/(v₁+v₂)</td></tr>
+            <tr><td>16</td><td>(v₁+v₂)/2</td></tr>
+            <tr><td>17</td><td>72；20</td></tr>
+            <tr><td>18</td><td>2；3</td></tr>
+            <tr><td>19</td><td>3000</td></tr>
+            <tr><td>20</td><td>乙；2.5</td></tr>
+            <tr><td>21</td><td>平行于时间轴（水平）；过原点倾斜</td></tr>
+            <tr><td>22</td><td>v=s/t；刻度尺；停表</td></tr>
+            <tr><td>23</td><td>小；使小车运动速度较慢，便于计时</td></tr>
+            <tr><td>24</td><td>3</td></tr>
+            <tr><td>25</td><td>100</td></tr>
+            <tr><td>26</td><td>12.5</td></tr>
+            <tr><td>27</td><td>1020</td></tr>
+            <tr><td>28</td><td>4</td></tr>
+            <tr><td>29</td><td>飞机（或自己）</td></tr>
+            <tr><td>30</td><td>静止；运动</td></tr>
+        </tbody>
+    </table>
+    
+    <div class="subsection-title page-break">计算题答案（含简要过程）</div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第31题</div>
+        <div class="process">平均值 = (1.22 + 1.23 + 1.22 + 1.24) cm ÷ 4 = 1.23 cm</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第32题</div>
+        <div class="process">火车完全通过路程 s = 300 m + 1700 m = 2000 m
+v = 72 km/h = 20 m/s
+t = s/v = 2000 m ÷ 20 m/s = 100 s</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第33题</div>
+        <div class="process">（1）t = 10 min = 1/6 h，v = s/t = 12 km ÷ (1/6 h) = 72 km/h
+（2）t = 30 min = 0.5 h，s = vt = 72 km/h × 0.5 h = 36 km</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第34题</div>
+        <div class="process">t = 6 s ÷ 2 = 3 s（单程）
+s = vt = 1500 m/s × 3 s = 4500 m</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第35题</div>
+        <div class="process">（1）v = 120 km ÷ 2 h = 60 km/h = 16.7 m/s
+（2）总路程 = 240 km，总时间 = 4.5 h，v = 240 ÷ 4.5 ≈ 53.3 km/h</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第36题</div>
+        <div class="process">（1）v₁ = 100 m ÷ 16 s = 6.25 m/s
+（2）t₂ = 400 m ÷ 5 m/s = 80 s
+（3）v = 500 m ÷ (16 + 80) s = 500 ÷ 96 ≈ 5.21 m/s</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第37题</div>
+        <div class="process">（1）s₁ = 108×2 = 216 km，s₂ = 90×1.5 = 135 km，s总 = 351 km
+（2）t总 = 3.5 h，v = 351 ÷ 3.5 ≈ 100.3 km/h</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第38题</div>
+        <div class="process">（1）乙：54 km/h = 15 m/s，两者速度一样快
+（2）速度相同，甲永远追不上乙（或不会多走600 m）</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第39题</div>
+        <div class="process">（1）t₁ = 5 min = 300 s，v₁ = 1200 ÷ 300 = 4 m/s
+（2）t₂ = 10 min = 600 s，v₂ = 2400 ÷ 600 = 4 m/s
+（3）s总 = 3600 m，t总 = 900 s，v = 3600 ÷ 900 = 4 m/s</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第40题</div>
+        <div class="process">（1）v顺 = 5 + 3 = 8 m/s
+（2）v逆 = 5 - 3 = 2 m/s
+（3）最短时间渡河：船头垂直河岸，t = 800 ÷ 5 = 160 s</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第41题</div>
+        <div class="process">（1）v = 40 m ÷ 4 s = 10 m/s
+（2）s = vt = 25 × 0.5 = 12.5 m</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第42题</div>
+        <div class="process">（1）Δs = (6-4)×10 = 20 m
+（2）乙先跑5 s，领先s₀ = 4×5 = 20 m，追及时间 t = 20÷(6-4) = 10 s</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第43题</div>
+        <div class="process">设全程为2s，t₁ = s/4，t₂ = s/6
+t总 = s/4 + s/6 = 5s/12
+v = 2s ÷ (5s/12) = 24/5 = 4.8 m/s</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第44题</div>
+        <div class="process">设总时间为2t，s₁ = 4t，s₂ = 6t，s总 = 10t
+v = 10t ÷ 2t = (4+6)/2 = 5 m/s</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第45题</div>
+        <div class="process">设听到回声时距峭壁为s，则鸣笛时距峭壁为 s+20×3 = s+60
+声音路程：(s+60) + s = 340×3 = 1020
+2s + 60 = 1020，s = 480 m
+听到回声时距峭壁 480 m</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第46题</div>
+        <div class="process">火车通过路程 s = vt = 20×70 = 1400 m
+桥长 = 1400 - 200 = 1200 m</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第47题</div>
+        <div class="process">（1）相遇时间 t = 540÷(60+90) = 3.6 h
+（2）距甲地 s = 60×3.6 = 216 km</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第48题</div>
+        <div class="process">高度 h = 9×3 = 27 m（1楼到10楼共9层）
+v = 27÷18 = 1.5 m/s = 5.4 km/h</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第49题</div>
+        <div class="process">（1）设总时间为2t，则 60t + 90t = 180，150t = 180，t = 1.2 h
+总时间 = 2.4 h
+（2）v = 180 ÷ 2.4 = 75 km/h</div>
+    </div>
+    
+    <div class="calc-answer">
+        <div class="q-num">第50题</div>
+        <div class="process">导火索燃烧时间 t = 96 ÷ 0.8 = 120 s
+人跑的距离 s = 5 × 120 = 600 m ＞ 500 m
+∴ 能跑到安全区 ✓</div>
+    </div>
+    
+    <div style="text-align: center; margin-top: 40px; padding: 20px; color: #999; font-size: 13px; border-top: 1px solid #eee;">
+        —— 完 ——
+    </div>
+</div>
+
+</body>
+</html>
